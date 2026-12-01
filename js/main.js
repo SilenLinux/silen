@@ -126,15 +126,6 @@
 		}, 1100);
 	}
 
-	function skipIntro() {
-		sessionStorage.setItem('silen_intro_seen', '1');
-		if (!introEl) return;
-		introEl.style.display = 'none';
-		body.style.overflow = '';
-		if (heroContent) heroContent.classList.add('is-visible');
-		initReveals();
-	}
-
 	// WebGL probe
 	function hasWebGL() {
 		try {
@@ -153,7 +144,7 @@
 	if (useWebGL) {
 		body.style.overflow = 'hidden';
 		import('./vendor/three.module.js')
-			.then((THREE) => runFirstLight(THREE, introCanvas, introEl, finishIntro, skipIntro))
+			.then((THREE) => runFirstLight(THREE, introCanvas, introEl, finishIntro))
 			.catch(() => {
 				setTimeout(finishIntro, INTRO_DURATION * 1000);
 			});
@@ -407,7 +398,7 @@
 		}
 	`;
 
-	function runFirstLight(THREE, canvas, introEl, onFinish, onSkip) {
+	function runFirstLight(THREE, canvas, introEl, onFinish) {
 		let width = window.innerWidth;
 		let height = window.innerHeight;
 		const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -650,8 +641,6 @@
 			if (destroyed) return;
 			destroyed = true;
 			window.removeEventListener('resize', onResize);
-			const skipBtn = document.getElementById('intro-skip');
-			if (skipBtn) skipBtn.removeEventListener('click', handleSkip);
 			[star, atmos, beamA, beamB, beamCoreA, beamCoreB, trailA, trailB].forEach((o) => {
 				if (o && o.geometry) o.geometry.dispose();
 				if (o && o.material) o.material.dispose();
@@ -666,13 +655,6 @@
 			});
 			renderer.dispose();
 		}
-
-		function handleSkip() {
-			onSkip();
-			dispose();
-		}
-		const skipBtn = document.getElementById('intro-skip');
-		if (skipBtn) skipBtn.addEventListener('click', handleSkip);
 
 		function easeInOutCubic(t) {
 			return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
