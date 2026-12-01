@@ -950,6 +950,42 @@ footer {
 	.hero-sub { font-size: 17px; }
 	.pulsar-wrap { width: 240px; height: 240px; margin-bottom: 28px; }
 
+	.hero {
+		grid-template-columns: 1fr;
+		padding: 0 20px;
+		align-items: center;
+		justify-items: center;
+		text-align: center;
+	}
+
+	.hero-visual {
+		order: -1;
+		padding-right: 0;
+		margin-bottom: 30px;
+	}
+
+	.hero-content {
+		padding: 0 20px;
+		max-width: none;
+		align-items: center;
+		text-align: center;
+	}
+
+	.hero-actions {
+		justify-content: center;
+		margin-bottom: 30px;
+	}
+
+	.hero-spec {
+		justify-content: center;
+		gap: 24px;
+	}
+
+	.hero-scroll {
+		left: 50%;
+		transform: translateX(-50%);
+	}
+
 	.section { padding: 80px 20px; }
 	.section-head { font-size: 30px; }
 
