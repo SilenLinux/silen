@@ -112,7 +112,7 @@
 	);
 
 	// --- First Light intro ---
-	const INTRO_DURATION = 4.6;
+	const INTRO_DURATION = 6.0;
 
 	function finishIntro() {
 		sessionStorage.setItem('silen_intro_seen', '1');
@@ -146,11 +146,9 @@
 		import('./vendor/three.module.js')
 			.then((THREE) => runFirstLight(THREE, introCanvas, introEl, finishIntro))
 			.catch(() => {
-				// WebGL failed to load: keep CSS fallback visible until duration ends
 				setTimeout(finishIntro, INTRO_DURATION * 1000);
 			});
 	} else {
-		// Reduced motion or no WebGL: show CSS fallback, then finish after duration.
 		if (introEl) {
 			introCanvas.style.display = 'none';
 			introFallback.style.display = 'flex';
@@ -166,26 +164,26 @@
 		const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
 		renderer.setSize(width, height);
 		renderer.setPixelRatio(dpr);
-		renderer.setClearColor(0x020305, 1);
+		renderer.setClearColor(0x010204, 1);
 
 		const scene = new THREE.Scene();
-		const camera = new THREE.PerspectiveCamera(60, width / height, 0.1, 200);
-		camera.position.set(0, 0, 16);
+		const camera = new THREE.PerspectiveCamera(70, width / height, 0.1, 300);
+		camera.position.set(0, 0, 22);
 
-		// Neutron star core (tiny, blinding white)
+		// === Neutron star core ===
 		const core = new THREE.Mesh(
-			new THREE.SphereGeometry(0.08, 32, 32),
+			new THREE.SphereGeometry(0.06, 40, 40),
 			new THREE.MeshBasicMaterial({ color: 0xffffff })
 		);
 		scene.add(core);
 
-		// Core glare layers (chromatic light bleed)
+		// Chromatic glare layers (RGB split light bleed)
 		const glareLayers = [];
-		for (let i = 0; i < 4; i++) {
+		for (let i = 0; i < 6; i++) {
 			const g = new THREE.Mesh(
-				new THREE.SphereGeometry(0.6 + i * 0.9, 64, 64),
+				new THREE.SphereGeometry(0.5 + i * 1.1, 80, 80),
 				new THREE.MeshBasicMaterial({
-					color: 0x9fc3e6,
+					color: i % 3 === 0 ? 0xffffff : i % 3 === 1 ? 0x9fc3e6 : 0x7ea4c8,
 					transparent: true,
 					opacity: 0,
 					blending: THREE.AdditiveBlending,
@@ -195,126 +193,135 @@
 			glareLayers.push(g);
 		}
 
-		// Central flare (horizontal light streak)
-		const flareGeo = new THREE.PlaneGeometry(12, 0.12);
-		const flareMat = new THREE.MeshBasicMaterial({
-			color: 0xffffff,
+		// Central cross flare (horizontal + vertical light streaks)
+		const flareGeo = new THREE.PlaneGeometry(18, 0.08);
+		const flareMat = (c) => new THREE.MeshBasicMaterial({
+			color: c,
 			transparent: true,
 			opacity: 0,
 			blending: THREE.AdditiveBlending,
 		});
-		const flareH = new THREE.Mesh(flareGeo, flareMat);
-		const flareV = new THREE.Mesh(flareGeo, flareMat);
+		const flareH = new THREE.Mesh(flareGeo, flareMat(0xffffff));
+		const flareV = new THREE.Mesh(flareGeo, flareMat(0xffffff));
 		flareV.rotation.z = Math.PI / 2;
 		scene.add(flareH, flareV);
 
-		// Two opposing radiation beams (pulsar jets)
-		const beamGeo = new THREE.CylinderGeometry(0.012, 0.012, 14, 12);
-		const beamMat = new THREE.MeshBasicMaterial({
-			color: 0x9fc3e6,
-			transparent: true,
-			opacity: 0,
-			blending: THREE.AdditiveBlending,
-		});
-		const beamA = new THREE.Mesh(beamGeo, beamMat);
-		const beamB = new THREE.Mesh(beamGeo, beamMat);
-		beamB.rotation.z = Math.PI / 2;
-		scene.add(beamA, beamB);
+		// Diagonal flare streaks
+		const flareD1 = new THREE.Mesh(flareGeo, flareMat(0x9fc3e6));
+		const flareD2 = new THREE.Mesh(flareGeo, flareMat(0x7ea4c8));
+		flareD1.rotation.z = Math.PI / 4;
+		flareD2.rotation.z = -Math.PI / 4;
+		scene.add(flareD1, flareD2);
 
-		// Magnetic field rings (tilted, rotating)
+		// === Pulsar radiation beams (chromatic, opposing) ===
+		const beamGeo = new THREE.CylinderGeometry(0.008, 0.008, 24, 14);
+		const beamMat = (c) => new THREE.MeshBasicMaterial({
+			color: c, transparent: true, opacity: 0, blending: THREE.AdditiveBlending,
+		});
+		const beams = [];
+		for (let i = 0; i < 4; i++) {
+			const b = new THREE.Mesh(beamGeo, beamMat(i === 0 ? 0xffffff : i === 1 ? 0x9fc3e6 : i === 2 ? 0x7ea4c8 : 0x5c7a99));
+			scene.add(b);
+			beams.push(b);
+		}
+		// Initial orientations: two opposing pairs, tilted
+		beams[0].rotation.z = Math.PI / 2;
+		beams[1].rotation.x = Math.PI / 2;
+		beams[2].rotation.set(Math.PI / 2, Math.PI / 6, 0);
+		beams[3].rotation.set(Math.PI / 2, -Math.PI / 6, 0);
+
+		// === Magnetic field rings (many, tilted, counter-rotating) ===
 		const rings = [];
-		for (let i = 0; i < 5; i++) {
-			const radius = 1.2 + i * 0.95;
-			const curve = new THREE.EllipseCurve(0, 0, radius, radius * 0.5, 0, 2 * Math.PI, false, 0);
-			const pts = curve.getPoints(80).map((p) => new THREE.Vector3(p.x, p.y, 0));
+		for (let i = 0; i < 8; i++) {
+			const radius = 0.9 + i * 0.85;
+			const curve = new THREE.EllipseCurve(0, 0, radius, radius * 0.55, 0, 2 * Math.PI, false, 0);
+			const pts = curve.getPoints(96).map((p) => new THREE.Vector3(p.x, p.y, 0));
 			const geo = new THREE.BufferGeometry().setFromPoints(pts);
 			const mat = new THREE.LineBasicMaterial({
-				color: 0x5c7a99,
-				transparent: true,
-				opacity: 0,
+				color: i % 2 === 0 ? 0x5c7a99 : 0x9fc3e6,
+				transparent: true, opacity: 0,
 			});
 			const line = new THREE.LineLoop(geo, mat);
-			line.rotation.x = Math.PI / 2 + (i * 0.25);
-			line.rotation.z = (i * Math.PI) / 4;
+			line.rotation.x = Math.PI / 2 + (i * 0.18);
+			line.rotation.z = (i * Math.PI) / 5;
 			scene.add(line);
-			rings.push({ line, baseZ: line.rotation.z, speed: 0.6 + i * 0.3, delay: i * 0.12 });
+			rings.push({
+				line, baseZ: line.rotation.z, baseX: line.rotation.x,
+				speed: 0.5 + i * 0.28, dir: i % 2 === 0 ? 1 : -1,
+				delay: i * 0.09,
+			});
 		}
 
-		// Background starfield (depth, slowly drifting)
-		const starCount = MOBILE ? 300 : 700;
+		// === Background starfield (deep parallax) ===
+		const starCount = MOBILE ? 400 : 1000;
 		const starPos = new Float32Array(starCount * 3);
-		const starZ = new Float32Array(starCount);
 		for (let i = 0; i < starCount; i++) {
-			starPos[i * 3] = (Math.random() - 0.5) * 50;
-			starPos[i * 3 + 1] = (Math.random() - 0.5) * 50;
-			starPos[i * 3 + 2] = (Math.random() - 0.5) * 50 - 30;
-			starZ[i] = starPos[i * 3 + 2];
+			starPos[i * 3] = (Math.random() - 0.5) * 70;
+			starPos[i * 3 + 1] = (Math.random() - 0.5) * 70;
+			starPos[i * 3 + 2] = (Math.random() - 0.5) * 70 - 40;
 		}
 		const starGeo = new THREE.BufferGeometry();
 		starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
 		const starMat = new THREE.PointsMaterial({
-			color: 0xffffff,
-			size: 0.08,
-			transparent: true,
-			opacity: 0,
+			color: 0xffffff, size: 0.09, transparent: true, opacity: 0,
 		});
 		const stars = new THREE.Points(starGeo, starMat);
 		scene.add(stars);
 
-		// Exploding particles (violent burst)
-		const pCount = MOBILE ? 900 : 2400;
+		// === Exploding particles (violent, massive count) ===
+		const pCount = MOBILE ? 1500 : 6000;
 		const pPos = new Float32Array(pCount * 3);
 		const pDir = new Float32Array(pCount * 3);
-		const pLife = new Float32Array(pCount);
+		const pCol = new Float32Array(pCount * 3);
 		for (let i = 0; i < pCount; i++) {
 			const phi = Math.random() * Math.PI;
 			const theta = Math.random() * 2 * Math.PI;
-			const r = 0.3 + Math.random() * 2.5;
+			const r = 0.25 + Math.random() * 3.5;
 			pPos[i * 3] = r * Math.sin(phi) * Math.cos(theta);
 			pPos[i * 3 + 1] = r * Math.sin(phi) * Math.sin(theta);
 			pPos[i * 3 + 2] = r * Math.cos(phi);
 			pDir[i * 3] = Math.sin(phi) * Math.cos(theta);
 			pDir[i * 3 + 1] = Math.sin(phi) * Math.sin(theta);
 			pDir[i * 3 + 2] = Math.cos(phi);
-			pLife[i] = 0.7 + Math.random() * 0.6;
+			// Chromatic particle colors
+			const c = i % 3;
+			pCol[i * 3] = c === 0 ? 1 : c === 1 ? 0.62 : 0.49;
+			pCol[i * 3 + 1] = c === 0 ? 1 : c === 1 ? 0.77 : 0.77;
+			pCol[i * 3 + 2] = c === 0 ? 1 : c === 1 ? 0.9 : 0.78;
 		}
 		const pGeo = new THREE.BufferGeometry();
 		pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+		pGeo.setAttribute('color', new THREE.BufferAttribute(pCol, 3));
 		const pMat = new THREE.PointsMaterial({
-			color: 0x9fc3e6,
-			size: 0.04,
-			transparent: true,
-			opacity: 0,
-			blending: THREE.AdditiveBlending,
+			size: 0.035, transparent: true, opacity: 0,
+			blending: THREE.AdditiveBlending, vertexColors: true,
 		});
 		const particles = new THREE.Points(pGeo, pMat);
 		scene.add(particles);
 
-		// Expanding shockwave ring (fills screen)
-		const shockGeo = new THREE.RingGeometry(0.05, 0.07, 96);
-		const shockMat = new THREE.MeshBasicMaterial({
-			color: 0x9fc3e6,
-			transparent: true,
-			opacity: 0,
-			blending: THREE.AdditiveBlending,
-			side: THREE.DoubleSide,
-		});
-		const shockwave = new THREE.Mesh(shockGeo, shockMat);
-		shockwave.rotation.x = Math.PI / 2;
-		scene.add(shockwave);
+		// === Multiple expanding shockwave rings ===
+		const shockwaves = [];
+		for (let i = 0; i < 4; i++) {
+			const geo = new THREE.RingGeometry(0.04, 0.06, 120);
+			const mat = new THREE.MeshBasicMaterial({
+				color: i === 0 ? 0xffffff : i === 1 ? 0x9fc3e6 : i === 2 ? 0x7ea4c8 : 0x5c7a99,
+				transparent: true, opacity: 0, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+			});
+			const sw = new THREE.Mesh(geo, mat);
+			sw.rotation.x = Math.PI / 2;
+			scene.add(sw);
+			shockwaves.push({ mesh: sw, speed: 1.0 + i * 0.5, delay: i * 0.06 });
+		}
 
-		// Secondary burst ring (white, faster)
-		const shock2Geo = new THREE.RingGeometry(0.05, 0.06, 64);
-		const shock2Mat = new THREE.MeshBasicMaterial({
-			color: 0xffffff,
-			transparent: true,
-			opacity: 0,
+		// === Screen-filling light wash (covers everything at peak) ===
+		const washGeo = new THREE.PlaneGeometry(200, 200);
+		const washMat = new THREE.MeshBasicMaterial({
+			color: 0x9fc3e6, transparent: true, opacity: 0,
 			blending: THREE.AdditiveBlending,
-			side: THREE.DoubleSide,
 		});
-		const shockwave2 = new THREE.Mesh(shock2Geo, shock2Mat);
-		shockwave2.rotation.x = Math.PI / 2;
-		scene.add(shockwave2);
+		const lightWash = new THREE.Mesh(washGeo, washMat);
+		lightWash.position.z = -5;
+		scene.add(lightWash);
 
 		function onResize() {
 			width = window.innerWidth;
@@ -331,7 +338,7 @@
 			if (destroyed) return;
 			destroyed = true;
 			window.removeEventListener('resize', onResize);
-			[core, ...glareLayers, flareH, flareV, beamA, beamB, particles, shockwave, shockwave2, stars].forEach((o) => {
+			[core, ...glareLayers, flareH, flareV, flareD1, flareD2, ...beams, particles, lightWash, ...shockwaves.map(s => s.mesh), stars].forEach((o) => {
 				if (o && o.geometry) o.geometry.dispose();
 				if (o && o.material) o.material.dispose();
 			});
@@ -351,7 +358,6 @@
 			return x * x * (3 - 2 * x);
 		}
 
-		// Random shake offset
 		function shake(intensity) {
 			return (Math.random() - 0.5) * intensity;
 		}
@@ -370,121 +376,150 @@
 
 			const pr = Math.min(t / INTRO_DURATION, 1);
 
-			// === 0.0-0.6: neutron star ignites ===
-			const ignite = smoothstep(0, 0.6, t);
-			core.scale.setScalar(0.1 + 0.9 * ignite);
+			// === STAGE 1: 0.0-0.8 — neutron star ignites ===
+			const ignite = smoothstep(0, 0.8, t);
+			core.scale.setScalar(0.05 + 0.95 * ignite);
 			glareLayers.forEach((g, i) => {
-				g.opacity = 0.5 * ignite * (1 - i * 0.18);
-				g.scale.setScalar(1 + ignite * (0.5 + i * 0.4));
+				g.opacity = 0.35 * ignite * (1 - i * 0.14);
+				g.scale.setScalar(1 + ignite * (0.6 + i * 0.5));
 			});
-			flareH.opacity = 0.4 * ignite;
-			flareV.opacity = 0.4 * ignite;
+			flareH.opacity = 0.3 * ignite;
+			flareV.opacity = 0.3 * ignite;
+			flareD1.opacity = 0.2 * ignite;
+			flareD2.opacity = 0.2 * ignite;
 			core.material.color.setHex(0xffffff);
 
-			// === 0.6-1.8: shaking, beams emerge, accelerate ===
-			const shakeOn = t > 0.6;
-			const shakeAmt = Math.min((t - 0.6) / 1.2, 1) * 0.18;
+			// === STAGE 2: 0.8-2.2 — shaking, beams emerge, accelerate ===
+			const shakeOn = t > 0.8;
+			const shakeBase = Math.min((t - 0.8) / 1.4, 1);
+			const shakeAmt = shakeBase * 0.22;
 			if (shakeOn) {
-				// Core jitters
 				core.position.set(shake(shakeAmt), shake(shakeAmt), 0);
-				// Camera shakes
-				camera.position.set(shake(shakeAmt), shake(shakeAmt), 16);
+				camera.position.set(shake(shakeAmt * 0.8), shake(shakeAmt * 0.8), 22);
 			}
 
-			const beamEase = smoothstep(0.6, 1.8, t);
-			beamA.opacity = beamEase;
-			beamB.opacity = beamEase;
-			const rotSpeed = 1.2 + 4.5 * beamEase;
-			const rot = t * rotSpeed + beamEase * beamEase * 1.2;
-			beamA.rotation.y = rot;
-			beamA.rotation.z = rot * 0.3 + Math.sin(t * 3) * 0.1;
-			beamB.rotation.y = -rot;
-			beamB.rotation.z = -rot * 0.3 - Math.sin(t * 3) * 0.1;
+			const beamEase = smoothstep(0.8, 2.2, t);
+			beams.forEach((b, i) => {
+				b.opacity = beamEase * (1 - i * 0.12);
+			});
+			const rotSpeed = 1.0 + 5.0 * beamEase;
+			const rot = t * rotSpeed + beamEase * beamEase * 1.5;
+			beams[0].rotation.y = rot;
+			beams[0].rotation.z = rot * 0.35 + Math.sin(t * 4) * 0.15;
+			beams[1].rotation.x = rot;
+			beams[1].rotation.z = -rot * 0.35 - Math.sin(t * 4) * 0.15;
+			beams[2].rotation.y = -rot * 0.7;
+			beams[2].rotation.z = rot * 0.5;
+			beams[3].rotation.y = rot * 0.7;
+			beams[3].rotation.z = -rot * 0.5;
 
-			// Beams pulse with shake
-			const beamPulse = 0.5 + 0.5 * Math.sin(t * 12) * beamEase;
-			beamA.scale.setScalar(1 + beamPulse * 0.4);
-			beamB.scale.setScalar(1 + beamPulse * 0.4);
+			// Beams pulse violently
+			const beamPulse = 0.4 + 0.6 * Math.sin(t * 14) * beamEase;
+			beams.forEach((b) => {
+				b.scale.setScalar(1 + beamPulse * 0.6);
+			});
 
-			// Magnetic rings appear + rotate faster
+			// Magnetic rings appear, spin faster, counter-rotate
 			rings.forEach((r, i) => {
-				const re = smoothstep(0.6 + r.delay, 1.8, t);
-				r.line.opacity = 0.3 * re;
-				r.line.rotation.z = r.baseZ + t * r.speed;
-				r.line.rotation.y = t * 0.2 * (i + 1);
+				const re = smoothstep(0.8 + r.delay, 2.2, t);
+				r.line.opacity = 0.25 * re;
+				r.line.rotation.z = r.baseZ + t * r.speed * r.dir;
+				r.line.rotation.x = r.baseX + t * 0.12 * r.dir;
 			});
 
-			// === 1.8-2.8: luminosity builds violently ===
-			const build = smoothstep(1.8, 2.8, t);
+			// === STAGE 3: 2.2-3.6 — luminosity builds to blinding ===
+			const build = smoothstep(2.2, 3.6, t);
 			glareLayers.forEach((g, i) => {
-				g.opacity = 0.5 * ignite * (1 - i * 0.18) + 0.9 * build * (1 - i * 0.15);
+				g.opacity = 0.35 * ignite * (1 - i * 0.14) + 0.95 * build * (1 - i * 0.12);
 			});
-			flareH.opacity = 0.4 * ignite + 0.95 * build;
-			flareV.opacity = 0.4 * ignite + 0.95 * build;
-			stars.material.opacity = build * 0.85;
-			camera.position.z = 16 - build * 3;
+			flareH.opacity = 0.3 * ignite + 0.98 * build;
+			flareV.opacity = 0.3 * ignite + 0.98 * build;
+			flareD1.opacity = 0.2 * ignite + 0.85 * build;
+			flareD2.opacity = 0.2 * ignite + 0.85 * build;
+			stars.material.opacity = build * 0.9;
+			camera.position.z = 22 - build * 6;
 
-			// Slow spin before burst
-			if (t < 2.8) {
-				particles.rotation.y = t * 0.02;
-				particles.rotation.x = t * 0.01;
+			// Pre-explosion spin
+			if (t < 3.6) {
+				particles.rotation.y = t * 0.025;
+				particles.rotation.x = t * 0.012;
 			}
 
-			// === 2.8-3.4: THE EXPLOSION ===
-			if (t >= 2.8 && t < 3.4) {
-				const b = (t - 2.8) / 0.6;
+			// === STAGE 4: 3.6-4.4 — THE CATACLYSMIC EXPLOSION ===
+			if (t >= 3.6 && t < 4.4) {
+				const b = (t - 3.6) / 0.8;
 				const be = easeInOutCubic(b);
-				// Massive shockwave fills screen
-				shockwave.scale.setScalar(1 + be * 520);
-				shockwave.opacity = 0.9 * (1 - be * 0.7);
-				shockwave2.scale.setScalar(1 + be * 340);
-				shockwave2.opacity = 0.8 * (1 - be * 0.6);
+
+				// Multiple shockwaves expanding at different speeds
+				shockwaves.forEach((sw, i) => {
+					const sb = Math.min((b - i * 0.1) / 0.8, 1);
+					if (sb > 0) {
+						const sbe = easeInOutCubic(sb);
+						sw.mesh.scale.setScalar(1 + sbe * 600 * (1 + i * 0.3));
+						sw.mesh.opacity = 0.95 * (1 - sbe * 0.6);
+					}
+				});
 
 				// Violent particle explosion outward
 				for (let i = 0; i < pCount; i++) {
-					const push = 0.15 + be * 3.2;
+					const push = 0.12 + be * 4.5;
 					pPos[i * 3] += pDir[i * 3] * push;
 					pPos[i * 3 + 1] += pDir[i * 3 + 1] * push;
 					pPos[i * 3 + 2] += pDir[i * 3 + 2] * push;
 				}
 				pGeo.attributes.position.needsUpdate = true;
-				particles.opacity = 0.6 + 0.5 * Math.sin(b * Math.PI);
+				particles.opacity = 0.5 + 0.6 * Math.sin(b * Math.PI);
 
 				// Intense camera shake during explosion
-				const explShake = Math.sin(t * 40) * be * 0.35;
-				camera.position.set(explShake, explShake, 13 - be * 4);
+				const explShake = Math.sin(t * 50) * be * 0.5;
+				camera.position.set(explShake * 2, explShake * 2, 16 - be * 8);
 
-				// Core blinding white then expands
-				core.scale.setScalar(1 + be * 3);
+				// Core goes blinding white then expands huge
+				core.scale.setScalar(1 + be * 6);
 				core.material.color.setHex(0xffffff);
+				core.material.opacity = 1;
+
+				// Light wash begins filling screen
+				lightWash.opacity = be * 0.5;
 			}
 
-			// === 3.4-4.6: light washes over screen, settles into homepage ===
-			if (t >= 3.4) {
-				const d = smoothstep(3.4, 4.6, t);
+			// === STAGE 5: 4.4-6.0 — light washes over everything, settles into homepage ===
+			if (t >= 4.4) {
+				const d = smoothstep(4.4, 6.0, t);
+
+				// Blinding white-blue screen flash at peak of wash
+				const flash = Math.min((t - 4.4) / 0.5, 1);
+				lightWash.opacity = 0.5 + flash * 0.7 + (1 - d) * 0.6;
+				lightWash.material.color.setHSL(0.58, 0.9, 0.95 - d * 0.4);
+
 				// Fade out explosion elements
-				particles.opacity = (1 - d) * 0.9;
-				shockwave.opacity = Math.max(0, shockwave.opacity * (1 - d));
-				shockwave2.opacity = Math.max(0, shockwave2.opacity * (1 - d));
-				beamA.opacity = beamEase * (1 - d);
-				beamB.opacity = beamEase * (1 - d);
+				particles.opacity = (1 - d) * 1.0;
+				shockwaves.forEach((sw) => {
+					sw.mesh.opacity = Math.max(0, sw.mesh.opacity * (1 - d));
+				});
+				beams.forEach((b) => {
+					b.opacity = beamEase * (1 - d);
+				});
 				rings.forEach((r) => {
-					r.line.opacity = 0.3 * (1 - d);
+					r.line.opacity = 0.25 * (1 - d);
 				});
-				stars.material.opacity = (1 - d) * 0.85;
+				stars.material.opacity = (1 - d) * 0.9;
 				glareLayers.forEach((g) => {
-					g.opacity *= (1 - d * 0.9);
+					g.opacity *= (1 - d * 0.85);
 				});
-				flareH.opacity = (0.4 * ignite + 0.95 * build) * (1 - d * 0.95);
-				flareV.opacity = (0.4 * ignite + 0.95 * build) * (1 - d * 0.95);
+				flareH.opacity = (0.3 * ignite + 0.98 * build) * (1 - d * 0.9);
+				flareV.opacity = (0.3 * ignite + 0.98 * build) * (1 - d * 0.9);
+				flareD1.opacity = (0.2 * ignite + 0.85 * build) * (1 - d * 0.9);
+				flareD2.opacity = (0.2 * ignite + 0.85 * build) * (1 - d * 0.9);
 
 				// Residual glow settles
-				core.scale.setScalar(4 - d * 3.5);
+				core.scale.setScalar(8 - d * 7);
 				core.material.color.setHex(0x9fc3e6);
-				core.opacity = 1 - d;
+				core.material.opacity = 1 - d;
+				core.position.set(0, 0, 0);
 
 				// Camera pulls back smoothly, shake ends
-				camera.position.set(0, 0, 16 - d * 2);
+				camera.position.set(0, 0, 22 - d * 4);
 			}
 
 			renderer.render(scene, camera);
