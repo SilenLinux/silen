@@ -112,7 +112,7 @@
 	);
 
 	// --- First Light intro ---
-	const INTRO_DURATION = 4.6;
+	const INTRO_DURATION = 5.0;
 
 	function finishIntro() {
 		sessionStorage.setItem('silen_intro_seen', '1');
@@ -252,9 +252,9 @@
 			// Taper: thinner toward tip
 			float taper = 1.0 - vAlong * 0.7;
 
-			// Volumetric falloff - soft edges, no hard borders
-			float edge = smoothstep(0.85, 0.0, 1.0 - dist);
-			edge = pow(edge, 2.0) * taper;
+			// Volumetric falloff - center brightest, soft edges
+			float edge = 1.0 - smoothstep(0.0, 0.85, dist);
+			edge = pow(edge, 1.5) * taper;
 
 			// Internal energy patterns using noise
 			float energy = fbm(vec3(vAlong * 3.0, vSide * 4.0, uTime * 1.5));
@@ -827,80 +827,114 @@
 			camera.position.z = 14 - build * 3;
 			camera.position.x = 6 - build * 1;
 
-			// === STAGE 4: 3.2-3.9 — THE CINEMATIC BURST ===
-			if (t >= 3.2 && t < 3.9) {
-				const b = (t - 3.2) / 0.7;
+			// === STAGE 4: 3.0-3.3 — THE CINEMATIC EXPLOSION ===
+			if (t >= 3.0 && t < 3.3) {
+				const b = (t - 3.0) / 0.3;
 				const be = easeInOutCubic(b);
 
-				// Beams flare then dissolve
-				beamA.material.uniforms.uOpacity.value = beamEase * (1 - be * 0.8);
-				beamB.material.uniforms.uOpacity.value = beamEase * (1 - be * 0.8);
-				beamA.scale.setScalar(1 + be * 2);
-				beamB.scale.setScalar(1 + be * 2);
+				// Beams flare then dissolve into particle streams
+				beamA.material.uniforms.uOpacity.value = beamEase * (1.0 - be);
+				beamB.material.uniforms.uOpacity.value = beamEase * (1.0 - be);
+				beamA.material.uniforms.uGlow.value = beamEase * (1.0 - be * 0.5);
+				beamB.material.uniforms.uGlow.value = beamEase * (1.0 - be * 0.5);
+				beamA.scale.setScalar(1.0 + be * 3.0);
+				beamB.scale.setScalar(1.0 + be * 3.0);
 
-				// Dual expanding shockwaves
-				shockwaves.forEach((sw, i) => {
-					const sb = Math.max(0, (b - i * 0.1) / 0.7);
-					const sbe = easeInOutCubic(sb);
-					sw.mesh.scale.setScalar(1 + sbe * 800 * (1 + i * 0.4));
-					sw.mesh.opacity = 0.95 * (1 - sbe * 0.6);
-				});
+				// Primary expanding shockwave (spherical, translucent)
+				shockwaves[0].mesh.scale.setScalar(1.0 + be * 1200);
+				shockwaves[0].mesh.opacity = 0.9 * (1.0 - be * 0.6);
+				shockwaves[1].mesh.scale.setScalar(1.0 + be * 700);
+				shockwaves[1].mesh.opacity = 0.6 * (1.0 - be * 0.5);
 
-				// Explode particles outward from center
-				particles.material.uniforms.uExplode.value = 1;
+				// Star dissolves rapidly into luminous fragments
+				star.material.opacity = Math.max(0.0, 1.0 - be * 1.4);
+				star.scale.setScalar(1.0 + be * 6.0);
+				atmos.material.opacity = Math.max(0.0, 1.0 - be * 1.2);
+				atmos.scale.setScalar(1.0 + be * 4.0);
+
+				// Explode particles outward from star surface in all directions
+				particles.material.uniforms.uExplode.value = 1.0;
 				for (let i = 0; i < pCount; i++) {
-					const push = 0.05 + be * 6.0;
-					pPos[i * 3] = pDir[i * 3] * push;
-					pPos[i * 3 + 1] = pDir[i * 3 + 1] * push;
-					pPos[i * 3 + 2] = pDir[i * 3 + 2] * push;
+					const push = 0.1 + be * 9.0;
+					// Add slight random variation to velocity
+					const jitter = 1.0 + (Math.sin(i * 17.3) * 0.3);
+					pPos[i * 3] = pDir[i * 3] * push * jitter;
+					pPos[i * 3 + 1] = pDir[i * 3 + 1] * push * jitter;
+					pPos[i * 3 + 2] = pDir[i * 3 + 2] * push * jitter;
 				}
 				pGeo.attributes.position.needsUpdate = true;
-				particles.material.opacity = 0.4 + 0.6 * Math.sin(b * Math.PI);
+				particles.material.opacity = 0.5 + 0.5 * Math.sin(b * Math.PI);
 
-				// Camera slams forward through particles
-				const explShake = Math.sin(t * 70) * be * 0.8;
-				camera.position.set(explShake * 3, explShake * 2, 11 - be * 9);
+				// Camera slams forward through the particle field
+				const explShake = Math.sin(t * 80) * be * 0.9;
+				camera.position.set(explShake * 4, explShake * 3, 11 - be * 11);
 				camera.lookAt(0, 0, 0);
 
-				// Core goes blinding then dissolves
-				star.material.opacity = 1.0;
-				star.scale.setScalar(1 + be * 10);
-				atmos.material.opacity = be * 0.6;
-
-				lightWash.opacity = be * 0.5;
+				// Brief illuminating flash
+				lightWash.opacity = be * 0.6;
+				lightWash.material.color.setHSL(0.58, 0.9, 0.95 - be * 0.3);
 			}
 
-			// === STAGE 5: 3.9-4.6 — particles disperse, website emerges ===
-			if (t >= 3.9) {
-				const d = smoothstep(3.9, 4.6, t);
+			// === STAGE 5: 3.3-4.5 — shockwave expands, fragments disperse ===
+			if (t >= 3.3 && t < 4.5) {
+				const d = smoothstep(3.3, 4.5, t);
 
-				// Light wash peaks then settles
-				lightWash.opacity = Math.max(0, 0.5 - d * 0.6);
-				lightWash.material.color.setHSL(0.58, 0.9, 0.9 - d * 0.3);
-
-				// Fade explosion elements
-				particles.material.opacity = Math.max(0, particles.material.opacity * (1 - d * 1.3));
-				shockwaves.forEach((sw) => {
-					sw.mesh.opacity = Math.max(0, sw.mesh.opacity * (1 - d));
+				// Shockwaves continue expanding and fading
+				shockwaves.forEach((sw, i) => {
+					const remaining = Math.max(0.0, sw.mesh.opacity);
+					sw.mesh.opacity = Math.max(0.0, remaining * (1.0 - d * 0.8));
 				});
-				beamA.material.uniforms.uOpacity.value = Math.max(0, beamA.material.uniforms.uOpacity.value * (1 - d));
-				beamB.material.uniforms.uOpacity.value = Math.max(0, beamB.material.uniforms.uOpacity.value * (1 - d));
-				beamCoreA.material.uniforms.uOpacity.value = Math.max(0, beamCoreA.material.uniforms.uOpacity.value * (1 - d));
-				beamCoreB.material.uniforms.uOpacity.value = Math.max(0, beamCoreB.material.uniforms.uOpacity.value * (1 - d));
+
+				// Beams fully dissolved
+				beamA.material.uniforms.uOpacity.value = 0;
+				beamB.material.uniforms.uOpacity.value = 0;
+				beamCoreA.material.uniforms.uOpacity.value = 0;
+				beamCoreB.material.uniforms.uOpacity.value = 0;
+
+				// Particles disperse and cool
+				particles.material.opacity = Math.max(0.0, particles.material.opacity * (1.0 - d * 1.1));
+
+				// Star is gone
+				star.material.opacity = 0;
+				atmos.material.opacity = 0;
+
+				// Field lines fade
 				fieldLines.forEach((f) => {
-					f.line.opacity = Math.max(0, f.line.opacity * (1 - d));
+					f.line.opacity = Math.max(0.0, f.line.opacity * (1.0 - d * 1.2));
 				});
+
+				// Starfield dims as light wash takes over
 				starLayers.forEach((l) => {
-					l.points.material.opacity = Math.max(0, l.points.material.opacity * (1 - d));
+					l.points.material.opacity = Math.max(0.0, l.points.material.opacity * (1.0 - d));
 				});
 
-				// Core dissolves
-				star.material.opacity = Math.max(0, 1 - d * 1.5);
-				atmos.material.opacity = Math.max(0, atmos.material.opacity * (1 - d));
-				star.scale.setScalar(10 - d * 9);
+				// Light wash: bright flash then settles into website background
+				const flashPeak = Math.min((t - 3.3) / 0.4, 1.0);
+				lightWash.opacity = 0.6 * (1.0 - flashPeak * 0.5) * (1.0 - d * 0.7);
+				lightWash.material.color.setHSL(0.58, 0.9, 0.9 - d * 0.4);
 
-				// Camera settles behind pulsar position
-				camera.position.set(6 - d * 0.5, 0, 11 - d * 2);
+				// Camera pulls back smoothly through dispersing particles
+				camera.position.set(
+					6 * (1.0 - d * 0.5),
+					0,
+					11 * (1.0 - d * 0.3) + d * 2
+				);
+				camera.lookAt(0, 0, 0);
+			}
+
+			// === STAGE 6: 4.5-5.0 — particles fade, website emerges seamlessly ===
+			if (t >= 4.5) {
+				const d = smoothstep(4.5, 5.0, t);
+
+				// Final fade of all explosion elements
+				particles.material.opacity = Math.max(0.0, particles.material.opacity * (1.0 - d * 2.0));
+				shockwaves.forEach((sw) => {
+					sw.mesh.opacity = Math.max(0.0, sw.mesh.opacity * (1.0 - d * 2.0));
+				});
+				lightWash.opacity = Math.max(0.0, lightWash.opacity * (1.0 - d * 1.5));
+
+				// Camera settles into final position for website reveal
+				camera.position.set(0, 0, 16);
 				camera.lookAt(0, 0, 0);
 			}
 
