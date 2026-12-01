@@ -1,24 +1,18 @@
-import * as THREE from './vendor/three.module.js';
-
 (() => {
 	const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 	const MOBILE = window.innerWidth < 768;
-	const INTRO_SEEN = sessionStorage.getItem('silen_intro_seen') === '1';
 
 	// --- Elements ---
 	const introEl = document.getElementById('intro');
 	const introCanvas = document.getElementById('intro-canvas');
-	const introSkip = document.getElementById('intro-skip');
+	const introFallback = document.getElementById('intro-fallback');
 	const nav = document.getElementById('nav');
 	const navLinks = document.getElementById('nav-links');
 	const navToggle = document.getElementById('nav-toggle');
 	const heroContent = document.getElementById('hero-content');
 	const body = document.body;
 
-	// --- Navigation (fixed) ---
-	// Bug was: inline style="display: none" set on link click overrode CSS display:flex on desktop.
-	// Use a class-based toggle instead so desktop links always remain visible.
-
+	// --- Navigation (kept visible at all times) ---
 	function initNav() {
 		let menuOpen = false;
 
@@ -29,7 +23,6 @@ import * as THREE from './vendor/three.module.js';
 				navToggle.setAttribute('aria-expanded', String(menuOpen));
 			});
 
-			// Closing the mobile menu on link click must not touch inline display.
 			navLinks.querySelectorAll('a').forEach((a) => {
 				a.addEventListener('click', () => {
 					menuOpen = false;
@@ -38,7 +31,7 @@ import * as THREE from './vendor/three.module.js';
 			});
 		}
 
-		// Sticky tint + active section highlighting
+		// Active section highlighting
 		const sectionObserver = new IntersectionObserver(
 			(entries) => {
 				entries.forEach((entry) => {
@@ -57,13 +50,8 @@ import * as THREE from './vendor/three.module.js';
 		let ticking = false;
 		function updateNav() {
 			const y = window.scrollY;
-			if (y > 40) {
-				nav.style.background = 'rgba(4, 6, 10, 0.85)';
-				nav.style.borderBottomColor = 'var(--line)';
-			} else {
-				nav.style.background = 'rgba(4, 6, 10, 0.6)';
-				nav.style.borderBottomColor = 'var(--line-dim)';
-			}
+			nav.style.background = y > 40 ? 'rgba(4, 6, 10, 0.85)' : 'rgba(4, 6, 10, 0.6)';
+			nav.style.borderBottomColor = y > 40 ? 'var(--line)' : 'var(--line-dim)';
 			ticking = false;
 		}
 		window.addEventListener('scroll', () => {
@@ -71,7 +59,7 @@ import * as THREE from './vendor/three.module.js';
 				window.requestAnimationFrame(updateNav);
 				ticking = true;
 			}
-		});
+		}, { passive: true });
 	}
 
 	initNav();
@@ -89,7 +77,7 @@ import * as THREE from './vendor/three.module.js';
 		});
 	});
 
-	// --- Reveals (scroll-based) ---
+	// --- Scroll reveals ---
 	function initReveals() {
 		const observer = new IntersectionObserver(
 			(entries) => {
@@ -114,8 +102,7 @@ import * as THREE from './vendor/three.module.js';
 			if (REDUCED || !starsEl) return;
 			if (!scrollTicking) {
 				window.requestAnimationFrame(() => {
-					const y = window.scrollY;
-					starsEl.style.transform = `translate3d(0, ${y * 0.12}px, 0)`;
+					starsEl.style.transform = `translate3d(0, ${window.scrollY * 0.12}px, 0)`;
 					scrollTicking = false;
 				});
 				scrollTicking = true;
@@ -126,17 +113,6 @@ import * as THREE from './vendor/three.module.js';
 
 	// --- First Light intro ---
 	const INTRO_DURATION = 3.2;
-
-	function hasWebGL() {
-		try {
-			const c = document.createElement('canvas');
-			return !!(c.getContext('webgl') || c.getContext('experimental-webgl'));
-		} catch (e) {
-			return false;
-		}
-	}
-
-	const SUPPORTS_WEBGL = hasWebGL();
 
 	function finishIntro() {
 		sessionStorage.setItem('silen_intro_seen', '1');
@@ -150,23 +126,39 @@ import * as THREE from './vendor/three.module.js';
 		}, 1100);
 	}
 
-	function skipIntro() {
-		sessionStorage.setItem('silen_intro_seen', '1');
-		if (!introEl) return;
-		introEl.style.display = 'none';
-		body.style.overflow = '';
-		if (heroContent) heroContent.classList.add('is-visible');
-		initReveals();
+	// WebGL probe
+	function hasWebGL() {
+		try {
+			const c = document.createElement('canvas');
+			return !!(c.getContext('webgl') || c.getContext('experimental-webgl'));
+		} catch (e) {
+			return false;
+		}
 	}
 
-	if (INTRO_SEEN || REDUCED || !SUPPORTS_WEBGL || !introEl || !introCanvas) {
-		skipIntro();
-	} else {
+	const SUPPORTS_WEBGL = hasWebGL();
+
+	// Decide whether to attempt WebGL intro.
+	const useWebGL = introEl && introCanvas && !REDUCED && SUPPORTS_WEBGL;
+
+	if (useWebGL) {
 		body.style.overflow = 'hidden';
-		runFirstLight(introCanvas, introEl, introSkip, finishIntro, skipIntro);
+		import('./vendor/three.module.js')
+			.then((THREE) => runFirstLight(THREE, introCanvas, introEl, finishIntro))
+			.catch(() => {
+				// WebGL failed to load: keep CSS fallback visible until duration ends
+				setTimeout(finishIntro, INTRO_DURATION * 1000);
+			});
+	} else {
+		// Reduced motion or no WebGL: show CSS fallback, then finish after duration.
+		if (introEl) {
+			introCanvas.style.display = 'none';
+			introFallback.style.display = 'flex';
+		}
+		setTimeout(finishIntro, INTRO_DURATION * 1000);
 	}
 
-	function runFirstLight(canvas, introEl, skipBtn, onFinish, onSkip) {
+	function runFirstLight(THREE, canvas, introEl, onFinish) {
 		let width = window.innerWidth;
 		let height = window.innerHeight;
 		const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -265,7 +257,6 @@ import * as THREE from './vendor/three.module.js';
 		// Exploding particles
 		const pCount = MOBILE ? 700 : 1600;
 		const pPos = new Float32Array(pCount * 3);
-		const pVel = new Float32Array(pCount * 3);
 		const pDir = new Float32Array(pCount * 3);
 		for (let i = 0; i < pCount; i++) {
 			const phi = Math.random() * Math.PI;
@@ -277,9 +268,6 @@ import * as THREE from './vendor/three.module.js';
 			pDir[i * 3] = Math.sin(phi) * Math.cos(theta);
 			pDir[i * 3 + 1] = Math.sin(phi) * Math.sin(theta);
 			pDir[i * 3 + 2] = Math.cos(phi);
-			pVel[i * 3] = (Math.random() - 0.5) * 0.015;
-			pVel[i * 3 + 1] = (Math.random() - 0.5) * 0.015;
-			pVel[i * 3 + 2] = (Math.random() - 0.5) * 0.015;
 		}
 		const pGeo = new THREE.BufferGeometry();
 		pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
@@ -306,7 +294,6 @@ import * as THREE from './vendor/three.module.js';
 		shockwave.rotation.x = Math.PI / 2;
 		scene.add(shockwave);
 
-		// Resize handler
 		function onResize() {
 			width = window.innerWidth;
 			height = window.innerHeight;
@@ -316,15 +303,12 @@ import * as THREE from './vendor/three.module.js';
 		}
 		window.addEventListener('resize', onResize);
 
-		let started = false;
 		let destroyed = false;
-		let skipRequested = false;
 
 		function dispose() {
 			if (destroyed) return;
 			destroyed = true;
 			window.removeEventListener('resize', onResize);
-			skipBtn.removeEventListener('click', handleSkip);
 			[core, innerGlow, outerGlow, beamA, beamB, particles, shockwave, stars].forEach((o) => {
 				if (o && o.geometry) o.geometry.dispose();
 				if (o && o.material) o.material.dispose();
@@ -336,13 +320,6 @@ import * as THREE from './vendor/three.module.js';
 			renderer.dispose();
 		}
 
-		function handleSkip() {
-			skipRequested = true;
-			onSkip();
-			dispose();
-		}
-		skipBtn.addEventListener('click', handleSkip);
-
 		function easeInOutCubic(t) {
 			return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 		}
@@ -352,30 +329,18 @@ import * as THREE from './vendor/three.module.js';
 			return x * x * (3 - 2 * x);
 		}
 
+		const startTime = performance.now();
+
 		function animate(now) {
 			if (destroyed) return;
-			if (!started) {
-				started = true;
-				render(now);
-				requestAnimationFrame(animate);
-				return;
-			}
 
 			const t = (now - startTime) / 1000;
-			if (t >= INTRO_DURATION || skipRequested) {
+			if (t >= INTRO_DURATION) {
 				onFinish();
 				dispose();
 				return;
 			}
 
-			update(t);
-			render(now);
-			requestAnimationFrame(animate);
-		}
-
-		const startTime = performance.now();
-
-		function update(t) {
 			const pr = Math.min(t / INTRO_DURATION, 1);
 
 			// 0.0-0.5 neutron star appears
@@ -410,7 +375,6 @@ import * as THREE from './vendor/three.module.js';
 			innerGlow.opacity = 0.3 * starApp + 0.25 * build;
 			stars.material.opacity = build * 0.75;
 
-			// slow particle drift before burst
 			if (t < 2.2) {
 				const drift = t * 0.012;
 				particles.rotation.y = drift;
@@ -423,7 +387,6 @@ import * as THREE from './vendor/three.module.js';
 				const be = easeInOutCubic(b);
 				shockwave.scale.setScalar(1 + be * 260);
 				shockwave.opacity = 0.85 * (1 - be);
-				// explode particles outward
 				for (let i = 0; i < pCount; i++) {
 					pPos[i * 3] += pDir[i * 3] * (0.12 + be * 1.6);
 					pPos[i * 3 + 1] += pDir[i * 3 + 1] * (0.12 + be * 1.6);
@@ -449,10 +412,9 @@ import * as THREE from './vendor/three.module.js';
 			}
 
 			camera.position.z = 14 - Math.sin(pr * Math.PI) * 0.5;
-		}
 
-		function render(now) {
 			renderer.render(scene, camera);
+			requestAnimationFrame(animate);
 		}
 
 		requestAnimationFrame(animate);

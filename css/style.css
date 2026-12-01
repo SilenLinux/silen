@@ -396,27 +396,47 @@ img {
 	display: block;
 }
 
-.intro-skip {
-	position: absolute;
-	top: 26px;
-	right: 36px;
-	z-index: 1001;
-	background: rgba(4, 6, 10, 0.45);
-	border: 1px solid var(--line);
-	color: var(--text-dim);
-	padding: 8px 16px;
-	border-radius: 6px;
-	font-size: 13px;
-	font-weight: 500;
-	cursor: pointer;
-	backdrop-filter: blur(6px);
-	transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+.intro-fallback {
+	position: relative;
+	width: 260px;
+	height: 260px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
 }
 
-.intro-skip:hover {
-	color: var(--text);
-	border-color: var(--accent);
-	background: rgba(4, 6, 10, 0.6);
+.fallback-pulsar {
+	position: relative;
+	width: 90px;
+	height: 90px;
+	border-radius: 50%;
+	background: radial-gradient(circle, #e8eef6 0%, #9fc3e6 35%, transparent 70%);
+	box-shadow: 0 0 40px rgba(159, 195, 230, 0.6), 0 0 90px rgba(126, 164, 200, 0.35);
+	animation: pulse-breathe 2.2s ease-in-out infinite;
+}
+
+.fallback-pulsar::before,
+.fallback-pulsar::after {
+	content: "";
+	position: absolute;
+	inset: 50%;
+	border-radius: 50%;
+	border: 1px solid rgba(126, 164, 200, 0.35);
+	transform: translate(-50%, -50%);
+}
+
+.fallback-pulsar::before { width: 140px; height: 140px; animation: ring-pulse 3s ease-in-out infinite 0.4s; }
+.fallback-pulsar::after { width: 220px; height: 220px; border-color: rgba(126, 164, 200, 0.15); animation: ring-pulse 4s ease-in-out infinite 0.8s; }
+
+@keyframes pulse-breathe {
+	0%, 100% { transform: scale(1); opacity: 1; }
+	50% { transform: scale(1.15); opacity: 0.8; }
+}
+
+@keyframes ring-pulse {
+	0% { transform: translate(-50%, -50%) scale(0.8); opacity: 0; }
+	40% { opacity: 1; }
+	100% { transform: translate(-50%, -50%) scale(1.2); opacity: 0; }
 }
 
 .intro--finished {
