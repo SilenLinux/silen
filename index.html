@@ -42,8 +42,10 @@
 
 	<main>
 		<section class="hero" id="hero" aria-label="Introduction">
-			<div class="stars" id="stars"></div>
-			<div class="orbit-lines" id="orbit-lines"></div>
+		<div class="stars" id="stars"></div>
+		<div class="orbit-lines" id="orbit-lines"></div>
+
+		<div class="hero-visual">
 			<div class="pulsar-wrap">
 				<div class="pulsar" id="pulsar">
 					<div class="pulsar-core"></div>
@@ -56,20 +58,29 @@
 					<div class="burst" id="burst"></div>
 				</div>
 			</div>
-			<div class="hero-content reveal" id="hero-content">
-				<div class="hero-kicker">First Light</div>
-				<h1 class="hero-title">Silen Linux</h1>
-				<p class="hero-sub">A lightweight x86_64 UEFI live system built on Fedora Linux 45 RPMs. It boots straight into the InstantWM Wayland desktop and opens the Silen installer.</p>
-				<div class="hero-actions">
-					<a class="btn btn-primary" href="#download">Download 1.0 &rarr;</a>
-					<a class="btn btn-outline" href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">View on GitHub</a>
-				</div>
+			<div class="hero-glow"></div>
+		</div>
+
+		<div class="hero-content reveal" id="hero-content">
+			<div class="hero-kicker">First Light</div>
+			<h1 class="hero-title">Silen Linux</h1>
+			<p class="hero-sub">A lightweight x86_64 UEFI live system built on Fedora Linux 45 RPMs. It boots straight into the InstantWM Wayland desktop and opens the Silen installer.</p>
+			<div class="hero-actions">
+				<a class="btn btn-primary" href="#download">Download 1.0 &rarr;</a>
+				<a class="btn btn-outline" href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">View on GitHub</a>
 			</div>
-			<div class="hero-scroll reveal">
-				<div class="scroll-line"></div>
-				<span class="scroll-label">scroll</span>
+			<div class="hero-spec reveal delay-1">
+				<div class="spec-item"><span class="spec-num">Fedora 45</span><span class="spec-label">Base</span></div>
+				<div class="spec-item"><span class="spec-num">InstantWM</span><span class="spec-label">Desktop</span></div>
+				<div class="spec-item"><span class="spec-num">UEFI</span><span class="spec-label">Boot</span></div>
 			</div>
-		</section>
+		</div>
+
+		<div class="hero-scroll reveal delay-2">
+			<div class="scroll-line"></div>
+			<span class="scroll-label">scroll</span>
+		</div>
+	</section>
 
 		<section class="section" id="about" aria-labelledby="about-heading">
 			<div class="section-inner">
