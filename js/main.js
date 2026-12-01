@@ -112,7 +112,7 @@
 	);
 
 	// --- First Light intro ---
-	const INTRO_DURATION = 5.0;
+	const INTRO_DURATION = 4.0;
 
 	function finishIntro() {
 		sessionStorage.setItem('silen_intro_seen', '1');
@@ -168,7 +168,6 @@
 	// --- GLSL Shaders ---
 
 	const NOISE_SHADER = `
-		// Simple 3D noise hash
 		float hash(vec3 p) {
 			p = fract(p * 0.3183099 + vec3(0.1, 0.2, 0.3));
 			p += dot(p, p.yzx + 19.19);
@@ -198,11 +197,10 @@
 		}
 	`;
 
-	// Volumetric beam shader - tapered energy jet with internal noise
+	// Volumetric beam shader
 	const BEAM_VERTEX = NOISE_SHADER + `
 		uniform float uTime;
 		uniform float uLength;
-		uniform float uTaper;
 		uniform float uRadius;
 		attribute float uSide;
 		attribute float uAlong;
@@ -217,7 +215,7 @@
 			vNormal = normal;
 
 			// Tapered cylinder: radius shrinks toward tip
-			float taper = 1.0 - uAlong * uTaper;
+			float taper = 1.0 - uAlong * 0.6;
 			float r = uRadius * taper;
 
 			// Position along local Z axis
@@ -225,8 +223,8 @@
 			pos.z = uAlong * uLength;
 			pos.xy *= taper;
 
-			// Subtle noise displacement for organic feel
-			float n = fbm(vec3(pos.xy * 2.0, uTime * 0.5)) * 0.02;
+			// Organic turbulence displacement
+			float n = fbm(vec3(pos.xy * 3.0, uTime * 2.0)) * 0.03;
 			pos.xy += normal.xy * n;
 
 			vec4 worldPos = modelViewMatrix * vec4(pos, 1.0);
@@ -234,9 +232,8 @@
 		}
 	`;
 
-	const BEAM_FRAGMENT = NOISE_SHADER + `
+	const BEAM_FRAGMENT = `
 		uniform float uTime;
-		uniform float uLength;
 		uniform vec3 uCoreColor;
 		uniform vec3 uEdgeColor;
 		uniform float uOpacity;
@@ -246,38 +243,38 @@
 		varying vec3 vNormal;
 
 		void main() {
-			// Distance from beam center axis (0 = center, 1 = edge)
+			// Distance from beam center axis
 			float dist = abs(vSide);
 
-			// Taper: thinner toward tip
-			float taper = 1.0 - vAlong * 0.7;
+			// Taper toward tip
+			float taper = 1.0 - vAlong * 0.6;
 
 			// Volumetric falloff - center brightest, soft edges
 			float edge = 1.0 - smoothstep(0.0, 0.85, dist);
 			edge = pow(edge, 1.5) * taper;
 
-			// Internal energy patterns using noise
-			float energy = fbm(vec3(vAlong * 3.0, vSide * 4.0, uTime * 1.5));
-			energy = smoothstep(0.4, 1.0, energy);
+			// Internal plasma turbulence
+			float energy = fract(sin(dot(vec3(vAlong * 4.0, vSide * 5.0, uTime * 3.0), vec3(12.9898, 78.233, 45.164))) * 43758.5453);
+			energy = smoothstep(0.3, 1.0, energy);
 
 			// Brightness variation along length
 			float lengthGlow = sin(vAlong * 3.14159) * 0.5 + 0.5;
-			lengthGlow = pow(lengthGlow, 0.7);
+			lengthGlow = pow(lengthGlow, 0.6);
 
 			// Combine
 			float intensity = edge * energy * lengthGlow * uGlow;
 
-			// Color mix: bright core fading to edge color
+			// Color: bright core fading to edge
 			vec3 color = mix(uEdgeColor, uCoreColor, 1.0 - dist);
 			color *= intensity;
 
-			// Additive blending - alpha based on intensity
+			// Additive blending
 			float alpha = intensity * uOpacity;
 			gl_FragColor = vec4(color, alpha);
 		}
 	`;
 
-	// Star surface shader - detailed procedural surface
+	// Neutron star shader with procedural surface
 	const STAR_VERTEX = `
 		varying vec3 vNormal;
 		varying vec3 vPosition;
@@ -301,39 +298,37 @@
 		varying vec2 vUv;
 
 		void main() {
-			// Procedural surface detail using noise
-			vec3 p = vPosition * 4.0 + vec3(uTime * 0.2);
+			// Procedural surface detail
+			vec3 p = vPosition * 5.0 + vec3(uTime * 0.3);
 			float surf = fbm(p);
-			surf = fbm(vec3(surf * 10.0, vPosition.x * 3.0, uTime * 0.3));
+			surf = fbm(vec3(surf * 15.0, vPosition.x * 4.0, uTime * 0.2));
 
-			// Surface variation - brighter patches
-			float surface = 0.4 + 0.6 * surf;
-			surface = pow(surface, 1.2);
+			// Surface variation
+			float surface = 0.35 + 0.65 * surf;
+			surface = pow(surface, 1.3);
 
-			// Lighting from camera direction (approximate)
+			// Lighting from camera direction
 			vec3 viewDir = normalize(-vPosition);
 			float light = max(0.0, dot(vNormal, viewDir));
-			light = pow(light, 0.5);
+			light = pow(light, 0.6);
 
 			// Combine surface colors
 			vec3 color = mix(uSurfaceColor, uCoreColor, surf);
-			color *= (0.3 + 0.7 * light) * surface;
+			color *= (0.25 + 0.75 * light) * surface;
 			color *= uGlow;
 
-			// Atmosphere glow at edges (rim light)
+			// Atmosphere rim glow
 			float rim = 1.0 - max(0.0, dot(vNormal, viewDir));
 			rim = pow(rim, 3.0);
-			vec3 atmosphere = mix(uCoreColor, uSurfaceColor, 0.5) * rim * 0.6;
+			vec3 atmosphere = mix(uCoreColor, uSurfaceColor, 0.5) * rim * 0.5;
 
 			vec3 finalColor = color + atmosphere;
-
-			// Soft alpha at very edges
-			float alpha = 1.0 - rim * 0.3;
+			float alpha = 1.0 - rim * 0.2;
 			gl_FragColor = vec4(finalColor, alpha);
 		}
 	`;
 
-	// Beam core shader - bright narrow center
+	// Beam core - bright narrow center
 	const CORE_VERTEX = `
 		uniform float uTime;
 		uniform float uLength;
@@ -356,14 +351,12 @@
 		varying float vAlong;
 
 		void main() {
-			// Distance from center (2D in the quad)
 			float dist = length(gl_PointCoord - vec2(0.5));
-			// Soft circular core
 			float core = 1.0 - smoothstep(0.0, 0.5, dist);
 			core = pow(core, 3.0);
 
 			// Subtle flicker
-			float flicker = 0.9 + 0.1 * sin(uTime * 20.0 + vAlong * 10.0);
+			float flicker = 0.92 + 0.08 * sin(uTime * 25.0 + vAlong * 12.0);
 			core *= flicker;
 
 			// Brightness along length - brightest in middle
@@ -376,40 +369,41 @@
 		}
 	`;
 
-	// Particle shader for explosion
-	const PARTICLE_VERTEX = `
+	// Fast-moving particles along beams
+	const TRAIL_VERTEX = `
 		uniform float uTime;
-		uniform float uExplode;
-		attribute vec3 pDir;
-		attribute float pSpeed;
-		attribute float pLife;
-		varying float pAlpha;
+		uniform float uLength;
+		attribute float tIndex;
+		attribute float tOffset;
+		varying float tAlpha;
 
 		void main() {
+			// Particle travels along beam length over time
+			float phase = mod(uTime * 4.0 + tOffset, 1.0);
+			float z = phase * uLength;
+
 			vec3 pos = position;
-			float t = 0.0;
-			if (uExplode > 0.5) {
-				t = uTime * pSpeed;
-				pos += pDir * t * 12.0;
-				// Drag slows particles over time
-				pos *= 1.0 - smoothstep(0.0, 1.0, t * 0.3);
-			}
-			pAlpha = pLife;
-			gl_PointSize = 2.0 * (1.0 - t * 0.4) * pLife;
+			pos.z = z;
+			pos.xy *= 0.15;
+
+			// Small lateral jitter
+			pos.x += sin(uTime * 5.0 + tIndex * 7.0) * 0.02;
+			pos.y += cos(uTime * 4.0 + tIndex * 5.0) * 0.02;
+
+			tAlpha = 1.0 - phase;
+			gl_PointSize = 2.5 * (1.0 - phase * 0.5);
 			gl_Position = projectionMatrix * modelViewMatrix * vec4(pos, 1.0);
 		}
 	`;
 
-	const PARTICLE_FRAGMENT = `
-		uniform float uTime;
-		varying float pAlpha;
+	const TRAIL_FRAGMENT = `
+		varying float tAlpha;
 
 		void main() {
 			float r = length(gl_PointCoord - vec2(0.5));
-			float alpha = pAlpha * (1.0 - smoothstep(0.0, 0.7, r));
-			alpha = pow(alpha, 1.5);
+			float alpha = tAlpha * (1.0 - smoothstep(0.0, 0.7, r));
 			if (alpha <= 0.0) discard;
-			gl_FragColor = vec4(0.9, 0.95, 1.0, alpha);
+			gl_FragColor = vec4(1.0, 1.0, 1.0, alpha);
 		}
 	`;
 
@@ -425,7 +419,7 @@
 
 		const scene = new THREE.Scene();
 		const camera = new THREE.PerspectiveCamera(55, width / height, 0.1, 400);
-		camera.position.set(8, 0, 18);
+		camera.position.set(6, 0, 20);
 		camera.lookAt(0, 0, 0);
 
 		// === Neutron star ===
@@ -447,15 +441,19 @@
 		);
 		scene.add(star);
 
+		// === Pulsar group (rotates as a unit) ===
+		const pulsarGroup = new THREE.Group();
+		scene.add(pulsarGroup);
+
 		// Star atmosphere
 		const atmos = new THREE.Mesh(
-			new THREE.SphereGeometry(1.5, 64, 64),
+			new THREE.SphereGeometry(1.8, 64, 64),
 			new THREE.ShaderMaterial({
 				uniforms: {
 					uTime: { value: 0 },
 					uCoreColor: { value: new THREE.Color(0x7ea4c8) },
 					uSurfaceColor: { value: new THREE.Color(0x5c7a99) },
-					uGlow: { value: 0.5 },
+					uGlow: { value: 0.6 },
 				},
 				vertexShader: STAR_VERTEX,
 				fragmentShader: STAR_FRAGMENT,
@@ -464,12 +462,11 @@
 				depthWrite: false,
 			})
 		);
-		atmos.scale.setScalar(1.0);
 		scene.add(atmos);
 
 		// === Volumetric radiation beams ===
-		const beamLen = 26;
-		const beamRad = 0.5;
+		const beamLen = 28;
+		const beamRad = 0.45;
 
 		function makeBeam(colorHex) {
 			const segments = 24;
@@ -483,7 +480,7 @@
 
 			for (let r = 0; r <= rings; r++) {
 				const along = r / rings;
-				const radius = beamRad * (1.0 - along * 0.6);
+				const radius = beamRad * (1.0 - along * 0.5);
 				for (let s = 0; s <= segments; s++) {
 					const side = s / segments;
 					const angle = side * Math.PI * 2;
@@ -520,7 +517,6 @@
 				uniforms: {
 					uTime: { value: 0 },
 					uLength: { value: beamLen },
-					uTaper: { value: 0.6 },
 					uRadius: { value: beamRad },
 					uCoreColor: { value: new THREE.Color(colorHex) },
 					uEdgeColor: { value: new THREE.Color(colorHex) },
@@ -541,10 +537,10 @@
 
 		const beamA = makeBeam(0x9fc3e6);
 		const beamB = makeBeam(0x9fc3e6);
-		scene.add(beamA, beamB);
+		pulsarGroup.add(beamA, beamB);
 
-		// Beam cores - bright narrow centers
-		const coreGeo = new THREE.PlaneGeometry(0.08, beamLen, 4, 48);
+		// Beam cores
+		const coreGeo = new THREE.PlaneGeometry(0.06, beamLen, 4, 48);
 		const corePos = coreGeo.attributes.position;
 		for (let i = 0; i < corePos.count; i++) {
 			const z = corePos.getZ(i);
@@ -566,7 +562,39 @@
 		});
 		const beamCoreA = new THREE.Mesh(coreGeo, coreMat);
 		const beamCoreB = new THREE.Mesh(coreGeo, coreMat);
-		scene.add(beamCoreA, beamCoreB);
+		pulsarGroup.add(beamCoreA, beamCoreB);
+
+		// Trail particles along beams
+		const trailCount = MOBILE ? 60 : 120;
+		const trailPos = new Float32Array(trailCount * 3);
+		const trailIdx = new Float32Array(trailCount);
+		const trailOff = new Float32Array(trailCount);
+		for (let i = 0; i < trailCount; i++) {
+			trailPos[i * 3] = 0;
+			trailPos[i * 3 + 1] = 0;
+			trailPos[i * 3 + 2] = 0;
+			trailIdx[i] = i / trailCount;
+			trailOff[i] = Math.random();
+		}
+		const trailGeo = new THREE.BufferGeometry();
+		trailGeo.setAttribute('position', new THREE.BufferAttribute(trailPos, 3));
+		trailGeo.setAttribute('tIndex', new THREE.BufferAttribute(trailIdx, 1));
+		trailGeo.setAttribute('tOffset', new THREE.BufferAttribute(trailOff, 1));
+		const trailMat = new THREE.ShaderMaterial({
+			uniforms: {
+				uTime: { value: 0 },
+				uLength: { value: beamLen },
+			},
+			vertexShader: TRAIL_VERTEX,
+			fragmentShader: TRAIL_FRAGMENT,
+			transparent: true,
+			blending: THREE.AdditiveBlending,
+			depthWrite: false,
+		});
+		const trailA = new THREE.Points(trailGeo, trailMat);
+		const trailB = new THREE.Points(trailGeo, trailMat);
+		pulsarGroup.add(trailA, trailB);
+		trailB.rotation.z = Math.PI;
 
 		// === Curved magnetic field lines ===
 		const fieldLines = [];
@@ -580,22 +608,22 @@
 				transparent: true, opacity: 0,
 			});
 			const line = new THREE.LineLoop(geo, mat);
-			line.rotation.x = 0.42;
-			scene.add(line);
-			fieldLines.push({ line, speed: 0.5 + i * 0.2, dir: i % 2 === 0 ? 1 : -1, delay: i * 0.08 });
+			line.rotation.x = 0.45;
+			pulsarGroup.add(line);
+			fieldLines.push({ line, speed: 0.6 + i * 0.2, dir: i % 2 === 0 ? 1 : -1, delay: i * 0.08 });
 		}
 
 		// === Multi-layer starfield ===
 		const starLayers = [];
 		for (let layer = 0; layer < 3; layer++) {
 			const count = layer === 0 ? (MOBILE ? 200 : 500) : layer === 1 ? (MOBILE ? 100 : 300) : (MOBILE ? 50 : 150);
-			const depth = layer === 0 ? -20 : layer === 1 ? -50 : -90;
-			const scale = layer === 0 ? 0.12 : layer === 1 ? 0.07 : 0.04;
+			const depth = layer === 0 ? -30 : layer === 1 ? -70 : -120;
+			const scale = layer === 0 ? 0.14 : layer === 1 ? 0.08 : 0.05;
 			const pos = new Float32Array(count * 3);
 			for (let i = 0; i < count; i++) {
-				pos[i * 3] = (Math.random() - 0.5) * 120;
-				pos[i * 3 + 1] = (Math.random() - 0.5) * 120;
-				pos[i * 3 + 2] = depth + (Math.random() - 0.5) * 20;
+				pos[i * 3] = (Math.random() - 0.5) * 140;
+				pos[i * 3 + 1] = (Math.random() - 0.5) * 140;
+				pos[i * 3 + 2] = depth + (Math.random() - 0.5) * 30;
 			}
 			const geo = new THREE.BufferGeometry();
 			geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
@@ -604,75 +632,8 @@
 			});
 			const pts = new THREE.Points(geo, mat);
 			scene.add(pts);
-			starLayers.push({ points: pts, speed: 0.02 * (layer + 1), depth });
+			starLayers.push({ points: pts, speed: 0.03 * (layer + 1), depth });
 		}
-
-		// === Explosion particles ===
-		const pCount = MOBILE ? 1000 : 4000;
-		const pPos = new Float32Array(pCount * 3);
-		const pDir = new Float32Array(pCount * 3);
-		const pSpeed = new Float32Array(pCount);
-		const pLife = new Float32Array(pCount);
-		const pCol = new Float32Array(pCount * 3);
-		for (let i = 0; i < pCount; i++) {
-			const phi = Math.random() * Math.PI;
-			const theta = Math.random() * 2 * Math.PI;
-			pPos[i * 3] = 0;
-			pPos[i * 3 + 1] = 0;
-			pPos[i * 3 + 2] = 0;
-			pDir[i * 3] = Math.sin(phi) * Math.cos(theta);
-			pDir[i * 3 + 1] = Math.sin(phi) * Math.sin(theta);
-			pDir[i * 3 + 2] = Math.cos(phi);
-			pSpeed[i] = 0.5 + Math.random() * 1.5;
-			pLife[i] = 0.6 + Math.random() * 0.8;
-			const c = i % 3;
-			pCol[i * 3] = c === 0 ? 1 : c === 1 ? 0.62 : 0.49;
-			pCol[i * 3 + 1] = c === 0 ? 1 : c === 1 ? 0.77 : 0.77;
-			pCol[i * 3 + 2] = c === 0 ? 1 : c === 1 ? 0.9 : 0.78;
-		}
-		const pGeo = new THREE.BufferGeometry();
-		pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
-		pGeo.setAttribute('pDir', new THREE.BufferAttribute(pDir, 3));
-		pGeo.setAttribute('pSpeed', new THREE.BufferAttribute(pSpeed, 1));
-		pGeo.setAttribute('pLife', new THREE.BufferAttribute(pLife, 1));
-		pGeo.setAttribute('color', new THREE.BufferAttribute(pCol, 3));
-		const pMat = new THREE.ShaderMaterial({
-			uniforms: {
-				uTime: { value: 0 },
-				uExplode: { value: 0 },
-			},
-			vertexShader: PARTICLE_VERTEX,
-			fragmentShader: PARTICLE_FRAGMENT,
-			transparent: true,
-			blending: THREE.AdditiveBlending,
-			depthWrite: false,
-			vertexColors: true,
-		});
-		const particles = new THREE.Points(pGeo, pMat);
-		scene.add(particles);
-
-		// === Expanding shockwaves ===
-		const shockwaves = [];
-		for (let i = 0; i < 3; i++) {
-			const geo = new THREE.RingGeometry(0.05, 0.08, 120);
-			const mat = new THREE.MeshBasicMaterial({
-				color: i === 0 ? 0xffffff : i === 1 ? 0x9fc3e6 : 0x7ea4c8,
-				transparent: true, opacity: 0, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
-			});
-			const sw = new THREE.Mesh(geo, mat);
-			sw.rotation.x = Math.PI / 2;
-			scene.add(sw);
-			shockwaves.push({ mesh: sw, delay: i * 0.05 });
-		}
-
-		// === Screen light wash ===
-		const washGeo = new THREE.PlaneGeometry(400, 400);
-		const washMat = new THREE.MeshBasicMaterial({
-			color: 0x9fc3e6, transparent: true, opacity: 0, blending: THREE.AdditiveBlending,
-		});
-		const lightWash = new THREE.Mesh(washGeo, washMat);
-		lightWash.position.z = -10;
-		scene.add(lightWash);
 
 		function onResize() {
 			width = window.innerWidth;
@@ -691,17 +652,13 @@
 			window.removeEventListener('resize', onResize);
 			const skipBtn = document.getElementById('intro-skip');
 			if (skipBtn) skipBtn.removeEventListener('click', handleSkip);
-			[star, atmos, beamA, beamB, beamCoreA, beamCoreB, particles, lightWash].forEach((o) => {
+			[star, atmos, beamA, beamB, beamCoreA, beamCoreB, trailA, trailB].forEach((o) => {
 				if (o && o.geometry) o.geometry.dispose();
 				if (o && o.material) o.material.dispose();
 			});
 			fieldLines.forEach((f) => {
 				if (f.line && f.line.geometry) f.line.geometry.dispose();
 				if (f.line && f.line.material) f.line.material.dispose();
-			});
-			shockwaves.forEach((s) => {
-				if (s.mesh && s.mesh.geometry) s.mesh.geometry.dispose();
-				if (s.mesh && s.mesh.material) s.mesh.material.dispose();
 			});
 			starLayers.forEach((l) => {
 				if (l.points && l.points.geometry) l.points.geometry.dispose();
@@ -740,49 +697,50 @@
 
 			const pr = Math.min(t / INTRO_DURATION, 1);
 
-			// Update star shader time
+			// Update shader time
 			star.material.uniforms.uTime.value = t;
 			atmos.material.uniforms.uTime.value = t;
 			beamA.material.uniforms.uTime.value = t;
 			beamB.material.uniforms.uTime.value = t;
 			beamCoreA.material.uniforms.uTime.value = t;
 			beamCoreB.material.uniforms.uTime.value = t;
-			particles.material.uniforms.uTime.value = t;
+			trailA.material.uniforms.uTime.value = t;
+			trailB.material.uniforms.uTime.value = t;
 
-			// === STAGE 1: 0.0-0.6 — star emerges from darkness ===
-			const ignite = smoothstep(0, 0.6, t);
+			// === STAGE 1: 0.0-0.5 — star emerges from darkness ===
+			const ignite = smoothstep(0, 0.5, t);
 			star.material.uniforms.uGlow.value = ignite;
-			atmos.material.uniforms.uGlow.value = ignite * 0.4;
+			atmos.material.uniforms.uGlow.value = ignite * 0.5;
 			star.scale.setScalar(0.1 + 0.9 * ignite);
 			atmos.scale.setScalar(0.5 + 0.5 * ignite);
 			star.material.opacity = ignite;
 			atmos.material.opacity = ignite * 0.5;
 
 			// Camera slowly approaches
-			camera.position.z = 18 - ignite * 4;
-			camera.position.x = 8 - ignite * 2;
+			camera.position.z = 20 - ignite * 3;
+			camera.position.x = 6 - ignite * 1.5;
 			camera.lookAt(0, 0, 0);
 
-			// === STAGE 2: 0.6-2.2 — beams emerge, rotation accelerates ===
-			const beamEase = smoothstep(0.6, 2.2, t);
-			beamA.material.uniforms.uOpacity.value = beamEase * 0.8;
-			beamB.material.uniforms.uOpacity.value = beamEase * 0.8;
+			// === STAGE 2: 0.5-1.5 — beams emerge ===
+			const beamEase = smoothstep(0.5, 1.5, t);
+			beamA.material.uniforms.uOpacity.value = beamEase * 0.85;
+			beamB.material.uniforms.uOpacity.value = beamEase * 0.85;
 			beamA.material.uniforms.uGlow.value = beamEase;
 			beamB.material.uniforms.uGlow.value = beamEase;
 			beamCoreA.material.uniforms.uOpacity.value = beamEase;
 			beamCoreB.material.uniforms.uOpacity.value = beamEase;
 
-			// Rotation around Y (rotation axis) - accelerates
-			const rotSpeed = 0.6 + 3.0 * beamEase;
-			const rot = t * rotSpeed + beamEase * beamEase * 1.0;
-			beamA.rotation.y = rot;
-			beamB.rotation.y = rot;
+			// === STAGE 3: 1.5-2.8 — rapid rotation, accelerating ===
+			const rotEase = smoothstep(1.5, 2.8, t);
+			const rotSpeed = 2.0 + 8.0 * rotEase;
+			const rot = t * rotSpeed + rotEase * rotEase * 2.0;
+			pulsarGroup.rotation.y = rot;
+			pulsarGroup.rotation.z = Math.sin(t * 3) * 0.15 * rotEase;
 
-			// Tilted magnetic axis - beams offset from rotation axis
-			const magneticTilt = 0.45;
-			const beamZ = beamLen / 2;
-			beamA.position.set(Math.sin(magneticTilt) * 0.3, Math.cos(magneticTilt) * 0.1, beamZ);
-			beamB.position.set(-Math.sin(magneticTilt) * 0.3, -Math.cos(magneticTilt) * 0.1, -beamZ);
+			// Tilted magnetic axis - beams extend from star center outward
+			const magneticTilt = 0.5;
+			beamA.position.set(0, 0, 0);
+			beamB.position.set(0, 0, 0);
 			beamA.rotation.x = magneticTilt;
 			beamB.rotation.x = magneticTilt;
 			beamB.rotation.z = Math.PI;
@@ -793,148 +751,88 @@
 			beamCoreA.rotation.copy(beamA.rotation);
 			beamCoreB.rotation.copy(beamB.rotation);
 
-			// Field lines rotate with magnetic axis
+			// Beam pulse turbulence
+			const beamPulse = 0.6 + 0.4 * Math.sin(t * 20) * rotEase;
+			beamA.scale.setScalar(1 + beamPulse * 0.2);
+			beamB.scale.setScalar(1 + beamPulse * 0.2);
+
+			// Field lines spin with magnetic axis
 			fieldLines.forEach((f, i) => {
-				const re = smoothstep(0.6 + f.delay, 2.2, t);
-				f.line.opacity = 0.25 * re;
+				const re = smoothstep(0.5 + f.delay, 1.5, t);
+				f.line.opacity = 0.28 * re;
 				f.line.rotation.y = rot * f.dir;
 				f.line.rotation.x = magneticTilt;
-				f.line.rotation.z = t * 0.1 * f.dir;
+				f.line.rotation.z = t * 0.12 * f.dir;
 			});
 
-			// Beam pulse
-			const beamPulse = 0.6 + 0.4 * Math.sin(t * 18) * beamEase;
-			beamA.scale.setScalar(1 + beamPulse * 0.15);
-			beamB.scale.setScalar(1 + beamPulse * 0.15);
-
-			// === STAGE 3: 2.2-3.2 — luminosity builds to blinding ===
-			const build = smoothstep(2.2, 3.2, t);
-			star.material.uniforms.uGlow.value = ignite + build * 0.6;
-			atmos.material.uniforms.uGlow.value = ignite * 0.4 + build * 0.4;
-			star.material.opacity = Math.min(1.0, ignite + build * 0.4);
-			atmos.material.opacity = Math.min(1.0, (ignite + build * 0.4) * 0.5);
-			star.scale.setScalar(1.2 + build * 0.3);
-
 			// Star plasma swirl
-			star.rotation.y = t * 0.5;
+			star.rotation.y = t * 0.8;
 
 			// Stars brighten
 			starLayers.forEach((l) => {
-				l.points.material.opacity = build * 0.7;
+				l.points.material.opacity = rotEase * 0.75;
 			});
 
-			// Camera moves subtly around
-			camera.position.z = 14 - build * 3;
-			camera.position.x = 6 - build * 1;
+			// Camera circles subtly around pulsar
+			camera.position.z = 17 - rotEase * 4;
+			camera.position.x = 4.5 * Math.cos(t * 0.8) + 1.5;
+			camera.position.y = 2 * Math.sin(t * 0.6);
+			camera.lookAt(0, 0, 0);
 
-			// === STAGE 4: 3.0-3.3 — THE CINEMATIC EXPLOSION ===
-			if (t >= 3.0 && t < 3.3) {
-				const b = (t - 3.0) / 0.3;
-				const be = easeInOutCubic(b);
+			// === STAGE 4: 2.8-3.5 — camera accelerates toward pulsar ===
+			if (t >= 2.8) {
+				const camEase = smoothstep(2.8, 3.5, t);
 
-				// Beams flare then dissolve into particle streams
-				beamA.material.uniforms.uOpacity.value = beamEase * (1.0 - be);
-				beamB.material.uniforms.uOpacity.value = beamEase * (1.0 - be);
-				beamA.material.uniforms.uGlow.value = beamEase * (1.0 - be * 0.5);
-				beamB.material.uniforms.uGlow.value = beamEase * (1.0 - be * 0.5);
-				beamA.scale.setScalar(1.0 + be * 3.0);
-				beamB.scale.setScalar(1.0 + be * 3.0);
+				// Beams flare intensely
+				beamA.material.uniforms.uOpacity.value = beamEase * (1.0 + camEase * 0.3);
+				beamB.material.uniforms.uOpacity.value = beamEase * (1.0 + camEase * 0.3);
+				beamA.material.uniforms.uGlow.value = beamEase * (1.0 + camEase * 0.5);
+				beamB.material.uniforms.uGlow.value = beamEase * (1.0 + camEase * 0.5);
 
-				// Primary expanding shockwave (spherical, translucent)
-				shockwaves[0].mesh.scale.setScalar(1.0 + be * 1200);
-				shockwaves[0].mesh.opacity = 0.9 * (1.0 - be * 0.6);
-				shockwaves[1].mesh.scale.setScalar(1.0 + be * 700);
-				shockwaves[1].mesh.opacity = 0.6 * (1.0 - be * 0.5);
+				// Rapid rotation peaks
+				const finalRot = t * (2.0 + 12.0) + 4.0;
+				pulsarGroup.rotation.y = finalRot;
 
-				// Star dissolves rapidly into luminous fragments
-				star.material.opacity = Math.max(0.0, 1.0 - be * 1.4);
-				star.scale.setScalar(1.0 + be * 6.0);
-				atmos.material.opacity = Math.max(0.0, 1.0 - be * 1.2);
-				atmos.scale.setScalar(1.0 + be * 4.0);
-
-				// Explode particles outward from star surface in all directions
-				particles.material.uniforms.uExplode.value = 1.0;
-				for (let i = 0; i < pCount; i++) {
-					const push = 0.1 + be * 9.0;
-					// Add slight random variation to velocity
-					const jitter = 1.0 + (Math.sin(i * 17.3) * 0.3);
-					pPos[i * 3] = pDir[i * 3] * push * jitter;
-					pPos[i * 3 + 1] = pDir[i * 3 + 1] * push * jitter;
-					pPos[i * 3 + 2] = pDir[i * 3 + 2] * push * jitter;
-				}
-				pGeo.attributes.position.needsUpdate = true;
-				particles.material.opacity = 0.5 + 0.5 * Math.sin(b * Math.PI);
-
-				// Camera slams forward through the particle field
-				const explShake = Math.sin(t * 80) * be * 0.9;
-				camera.position.set(explShake * 4, explShake * 3, 11 - be * 11);
+				// Camera slams forward through beams toward star
+				const camZ = 13 - camEase * 11; // from 13 to 2
+				const camX = camera.position.x * (1.0 - camEase * 0.7);
+				const camY = camera.position.y * (1.0 - camEase * 0.7);
+				camera.position.set(camX, camY, camZ);
 				camera.lookAt(0, 0, 0);
 
-				// Brief illuminating flash
-				lightWash.opacity = be * 0.6;
-				lightWash.material.color.setHSL(0.58, 0.9, 0.95 - be * 0.3);
-			}
+				// Star grows in screen space
+				star.scale.setScalar(1.0 + camEase * 1.5);
+				atmos.scale.setScalar(1.0 + camEase * 2.0);
+				atmos.material.opacity = Math.min(1.0, 0.5 + camEase * 0.6);
 
-			// === STAGE 5: 3.3-4.5 — shockwave expands, fragments disperse ===
-			if (t >= 3.3 && t < 4.5) {
-				const d = smoothstep(3.3, 4.5, t);
-
-				// Shockwaves continue expanding and fading
-				shockwaves.forEach((sw, i) => {
-					const remaining = Math.max(0.0, sw.mesh.opacity);
-					sw.mesh.opacity = Math.max(0.0, remaining * (1.0 - d * 0.8));
-				});
-
-				// Beams fully dissolved
-				beamA.material.uniforms.uOpacity.value = 0;
-				beamB.material.uniforms.uOpacity.value = 0;
-				beamCoreA.material.uniforms.uOpacity.value = 0;
-				beamCoreB.material.uniforms.uOpacity.value = 0;
-
-				// Particles disperse and cool
-				particles.material.opacity = Math.max(0.0, particles.material.opacity * (1.0 - d * 1.1));
-
-				// Star is gone
-				star.material.opacity = 0;
-				atmos.material.opacity = 0;
-
-				// Field lines fade
-				fieldLines.forEach((f) => {
-					f.line.opacity = Math.max(0.0, f.line.opacity * (1.0 - d * 1.2));
-				});
-
-				// Starfield dims as light wash takes over
+				// Streaking starfield effect
 				starLayers.forEach((l) => {
-					l.points.material.opacity = Math.max(0.0, l.points.material.opacity * (1.0 - d));
+					l.points.material.opacity = Math.min(1.0, rotEase * 0.75 + camEase * 0.3);
 				});
-
-				// Light wash: bright flash then settles into website background
-				const flashPeak = Math.min((t - 3.3) / 0.4, 1.0);
-				lightWash.opacity = 0.6 * (1.0 - flashPeak * 0.5) * (1.0 - d * 0.7);
-				lightWash.material.color.setHSL(0.58, 0.9, 0.9 - d * 0.4);
-
-				// Camera pulls back smoothly through dispersing particles
-				camera.position.set(
-					6 * (1.0 - d * 0.5),
-					0,
-					11 * (1.0 - d * 0.3) + d * 2
-				);
-				camera.lookAt(0, 0, 0);
 			}
 
-			// === STAGE 6: 4.5-5.0 — particles fade, website emerges seamlessly ===
-			if (t >= 4.5) {
-				const d = smoothstep(4.5, 5.0, t);
+			// === STAGE 5: 3.5-4.0 — seamless transition into website ===
+			if (t >= 3.5) {
+				const d = smoothstep(3.5, 4.0, t);
 
-				// Final fade of all explosion elements
-				particles.material.opacity = Math.max(0.0, particles.material.opacity * (1.0 - d * 2.0));
-				shockwaves.forEach((sw) => {
-					sw.mesh.opacity = Math.max(0.0, sw.mesh.opacity * (1.0 - d * 2.0));
+				// Pulsar fades into light wash
+				star.material.opacity = Math.max(0, 1 - d * 1.5);
+				atmos.material.opacity = Math.max(0, atmos.material.opacity * (1 - d * 1.2));
+				beamA.material.uniforms.uOpacity.value = Math.max(0, beamA.material.uniforms.uOpacity.value * (1 - d * 1.5));
+				beamB.material.uniforms.uOpacity.value = Math.max(0, beamB.material.uniforms.uOpacity.value * (1 - d * 1.5));
+				beamCoreA.material.uniforms.uOpacity.value = Math.max(0, beamCoreA.material.uniforms.uOpacity.value * (1 - d * 1.5));
+				beamCoreB.material.uniforms.uOpacity.value = Math.max(0, beamCoreB.material.uniforms.uOpacity.value * (1 - d * 1.5));
+				trailA.material.opacity = Math.max(0, trailA.material.opacity * (1 - d * 1.5));
+				trailB.material.opacity = Math.max(0, trailB.material.opacity * (1 - d * 1.5));
+				fieldLines.forEach((f) => {
+					f.line.opacity = Math.max(0, f.line.opacity * (1 - d * 1.5));
 				});
-				lightWash.opacity = Math.max(0.0, lightWash.opacity * (1.0 - d * 1.5));
+				starLayers.forEach((l) => {
+					l.points.material.opacity = Math.max(0, l.points.material.opacity * (1 - d));
+				});
 
-				// Camera settles into final position for website reveal
-				camera.position.set(0, 0, 16);
+				// Camera arrives at pulsar position
+				camera.position.set(0, 0, 2);
 				camera.lookAt(0, 0, 0);
 			}
 
