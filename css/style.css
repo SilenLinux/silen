@@ -433,6 +433,29 @@ img {
 	display: block;
 }
 
+.intro-skip {
+	position: absolute;
+	top: 30px;
+	right: 40px;
+	z-index: 1001;
+	background: rgba(4, 6, 10, 0.4);
+	border: 1px solid var(--line);
+	color: var(--text-dim);
+	padding: 8px 18px;
+	border-radius: 6px;
+	font-size: 13px;
+	font-weight: 500;
+	cursor: pointer;
+	backdrop-filter: blur(6px);
+	transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.intro-skip:hover {
+	color: var(--text);
+	border-color: var(--accent);
+	background: rgba(4, 6, 10, 0.6);
+}
+
 .intro-fallback {
 	position: relative;
 	width: 260px;
