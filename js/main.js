@@ -10,7 +10,6 @@
 	// --- Elements ---
 	const introEl = document.getElementById('intro');
 	const introCanvas = document.getElementById('intro-canvas');
-	const introSkip = document.getElementById('intro-skip');
 	const nav = document.getElementById('nav');
 	const navLinks = document.getElementById('nav-links');
 	const navToggle = document.getElementById('nav-toggle');
@@ -246,11 +245,6 @@
 			revealSite(true);
 			settle(true);
 		}
-	}
-
-	if (introSkip) {
-		introSkip.hidden = false;
-		introSkip.addEventListener('click', requestSkip);
 	}
 
 	keyHandler = (event) => {
