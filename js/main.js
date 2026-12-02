@@ -163,6 +163,14 @@
 		if (heroContent) heroContent.classList.add('is-visible');
 		if (introEl) introEl.classList.add(immediate ? 'intro--skip' : 'intro--releasing');
 		initReveals();
+		activateHeroPulsar();
+	}
+
+	function activateHeroPulsar() {
+		const pulsar = document.getElementById('pulsar');
+		if (pulsar && !pulsar.classList.contains('active')) {
+			pulsar.classList.add('active');
+		}
 	}
 
 	function finishIntro(controller, immediate) {
@@ -207,6 +215,7 @@
 		}
 		if (heroContent) heroContent.classList.add('is-visible');
 		initReveals();
+		activateHeroPulsar();
 		return;
 	}
 
