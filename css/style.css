@@ -409,12 +409,6 @@ img {
 	inset: 0;
 	background: var(--accent);
 	transform: scaleY(0.35);
-	animation: scroll-dot 2s ease-in-out infinite;
-}
-
-@keyframes scroll-dot {
-	0%, 100% { transform: scaleY(0.35); translate: 0 0; }
-	50% { transform: scaleY(0.35); translate: 0 38px; }
 }
 
 /* First Light cinematic introduction */
@@ -1065,7 +1059,6 @@ footer {
 		animation: none;
 		opacity: 0;
 	}
-	.scroll-line::after { animation: none; display: none; }
 
 	body.intro-pending .nav,
 	body.intro-pending .hero-content,
