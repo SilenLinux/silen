@@ -4,8 +4,8 @@
 	"description": "A lightweight x86_64 UEFI live system built on Fedora Linux 45, booting into the InstantWM Wayland desktop.",
 	"start_url": "/",
 	"display": "standalone",
-	"background_color": "#04060a",
-	"theme_color": "#04060a",
+	"background_color": "#050607",
+	"theme_color": "#050607",
 	"orientation": "portrait",
 	"icons": [
 		{
@@ -15,7 +15,7 @@
 			"purpose": "any maskable"
 		},
 		{
-			"src": "assets/silen-icon.png",
+			"src": "assets/silen-icon-192.png",
 			"sizes": "192x192",
 			"type": "image/png",
 			"purpose": "any"
