@@ -3,7 +3,7 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Silen Linux — a lightweight x86_64 UEFI live system built on Fedora Linux 45, booting into the InstantWM Wayland desktop.">
+	<meta name="description" content="Silen Linux is a Fedora-based Linux distribution using InstantWM as its default desktop. It includes a custom graphical installer and uses DNF5 for package management.">
 	<meta name="theme-color" content="#050607">
 	<meta name="color-scheme" content="dark">
 	<link rel="icon" type="image/png" sizes="16x16" href="assets/silen-icon-16.png">
@@ -15,7 +15,7 @@
 	<meta property="og:title" content="Silen Linux">
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="https://silenlinux.org/">
-	<meta property="og:description" content="A lightweight x86_64 UEFI live system built on Fedora Linux 45, booting into the InstantWM Wayland desktop.">
+	<meta property="og:description" content="Silen Linux is a Fedora-based Linux distribution with InstantWM, a custom graphical installer, and DNF5.">
 	<meta property="og:image" content="https://silenlinux.org/assets/silen-desktop.png">
 	<meta property="og:image:width" content="1280">
 	<meta property="og:image:height" content="800">
@@ -23,7 +23,7 @@
 	<meta property="og:site_name" content="Silen Linux">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="Silen Linux">
-	<meta name="twitter:description" content="A lightweight x86_64 UEFI live system built on Fedora Linux 45.">
+	<meta name="twitter:description" content="Silen Linux is a Fedora-based Linux distribution with InstantWM and a custom graphical installer.">
 	<meta name="twitter:image" content="https://silenlinux.org/assets/silen-desktop.png">
 	<meta name="twitter:image:alt" content="Silen Linux live desktop running InstantWM on Wayland">
 	<script>
@@ -67,7 +67,6 @@
 					overflow: visible;
 				}
 				.nav-links a { height: auto; padding: 4px 0; border: 0; font-size: 13px; }
-				.nav-links a::before { display: none; }
 				.hero { padding-top: 48px; }
 			}
 		</style>
@@ -105,7 +104,7 @@
 				<a href="#about">About</a>
 				<a href="#why">Why Silen</a>
 				<a href="#desktop">Desktop</a>
-				<a href="#features">Experience</a>
+				<a href="#features">System</a>
 				<a href="#download">Downloads</a>
 				<a href="#community">Community</a>
 			</nav>
@@ -115,227 +114,95 @@
 	<main id="main">
 		<section class="hero" id="top" aria-labelledby="hero-title">
 			<span class="anchor-alias" id="hero" aria-hidden="true"></span>
-			<svg class="hero-stars" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-				<g fill="currentColor">
-					<circle cx="118" cy="142" r="1"></circle>
-					<circle cx="214" cy="76" r="0.7" opacity="0.6"></circle>
-					<circle cx="382" cy="188" r="0.8" opacity="0.5"></circle>
-					<circle cx="486" cy="92" r="1.1"></circle>
-					<circle cx="626" cy="164" r="0.6" opacity="0.55"></circle>
-					<circle cx="742" cy="58" r="0.9" opacity="0.7"></circle>
-					<circle cx="912" cy="128" r="0.7" opacity="0.5"></circle>
-					<circle cx="1086" cy="82" r="1"></circle>
-					<circle cx="1234" cy="176" r="0.6" opacity="0.55"></circle>
-					<circle cx="1418" cy="104" r="0.9" opacity="0.75"></circle>
-					<circle cx="1522" cy="232" r="0.7" opacity="0.5"></circle>
-					<circle cx="96" cy="404" r="0.7" opacity="0.45"></circle>
-					<circle cx="268" cy="512" r="1"></circle>
-					<circle cx="438" cy="398" r="0.6" opacity="0.5"></circle>
-					<circle cx="588" cy="482" r="0.8" opacity="0.65"></circle>
-					<circle cx="724" cy="356" r="0.7" opacity="0.5"></circle>
-					<circle cx="882" cy="446" r="1.1"></circle>
-					<circle cx="1042" cy="372" r="0.6" opacity="0.5"></circle>
-					<circle cx="1188" cy="498" r="0.8" opacity="0.7"></circle>
-					<circle cx="1348" cy="402" r="0.7" opacity="0.5"></circle>
-					<circle cx="1496" cy="486" r="1"></circle>
-					<circle cx="162" cy="748" r="0.8" opacity="0.6"></circle>
-					<circle cx="342" cy="842" r="0.6" opacity="0.5"></circle>
-					<circle cx="512" cy="716" r="1"></circle>
-					<circle cx="678" cy="868" r="0.7" opacity="0.55"></circle>
-					<circle cx="846" cy="762" r="0.8" opacity="0.6"></circle>
-					<circle cx="1016" cy="884" r="0.6" opacity="0.45"></circle>
-					<circle cx="1196" cy="742" r="1"></circle>
-					<circle cx="1372" cy="846" r="0.7" opacity="0.55"></circle>
-					<circle cx="1544" cy="718" r="0.8" opacity="0.65"></circle>
-				</g>
-			</svg>
 
 			<div class="container hero-inner">
 				<div class="hero-copy">
-					<p class="eyebrow">First Light <span class="eyebrow-slash">/</span> v1.0</p>
 					<h1 class="hero-title" id="hero-title">Silen Linux</h1>
-					<p class="hero-sub">A lightweight x86_64 UEFI live system built on Fedora Linux 45 RPMs. It boots straight into the InstantWM Wayland desktop and opens the Silen installer.</p>
+					<p class="hero-sub">A Fedora-based Linux distribution using InstantWM as its default desktop. It includes a custom graphical installer and uses DNF5 for package management. The live ISO lets you try Silen before installing it.</p>
 					<div class="hero-actions">
-						<a class="btn btn-primary" href="#download">Download 1.0 <span class="arrow" aria-hidden="true">&rarr;</span></a>
-						<a class="btn btn-outline" href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">View on GitHub <span class="arrow" aria-hidden="true">&#8599;</span></a>
+						<a class="btn btn-primary" href="#download">Download First Light</a>
+						<a class="btn btn-outline" href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">Source on GitHub</a>
 					</div>
-					<dl class="hero-spec">
-						<div class="spec-item">
-							<dt class="spec-label">Base</dt>
-							<dd class="spec-value">Fedora 45</dd>
-						</div>
-						<div class="spec-item">
-							<dt class="spec-label">Desktop</dt>
-							<dd class="spec-value">InstantWM</dd>
-						</div>
-						<div class="spec-item">
-							<dt class="spec-label">Boot</dt>
-							<dd class="spec-value">UEFI</dd>
-						</div>
-					</dl>
 				</div>
 
-				<figure class="hero-figure" aria-hidden="true">
-					<div class="figure-bar">
-						<span>Fig. 01</span>
-						<span>Pulsar / First Light</span>
-					</div>
-					<svg class="pulsar-diagram" viewBox="0 0 400 400" focusable="false">
-						<g class="diagram-guides">
-							<path d="M200 24v18 M200 358v18 M24 200h18 M358 200h18"></path>
-							<path d="M38 38h18 M38 38v18 M362 38h-18 M362 38v18 M38 362h18 M38 362v-18 M362 362h-18 M362 362v-18"></path>
+				<div class="hero-mark" aria-hidden="true">
+					<svg class="pulsar-mark" viewBox="0 0 400 400" focusable="false">
+						<ellipse class="pulsar-orbit" cx="200" cy="200" rx="154" ry="54" transform="rotate(-24 200 200)"></ellipse>
+						<g class="pulsar-rotor">
+							<path class="pulsar-beam" d="M200 200 L192 56 L208 56 Z"></path>
+							<path class="pulsar-beam" d="M200 200 L192 344 L208 344 Z"></path>
 						</g>
-						<ellipse class="diagram-orbit" cx="200" cy="200" rx="154" ry="54" transform="rotate(-24 200 200)"></ellipse>
-						<g class="diagram-rotor">
-							<path class="diagram-beam" d="M200 200 L192 56 L208 56 Z"></path>
-							<path class="diagram-beam" d="M200 200 L192 344 L208 344 Z"></path>
-						</g>
-						<circle class="diagram-core-ring" cx="200" cy="200" r="15"></circle>
-						<rect class="diagram-core" x="193" y="193" width="14" height="14" transform="rotate(45 200 200)"></rect>
+						<circle class="pulsar-core-ring" cx="200" cy="200" r="15"></circle>
+						<rect class="pulsar-core" x="193" y="193" width="14" height="14" transform="rotate(45 200 200)"></rect>
 					</svg>
-					<div class="figure-foot">
-						<span>Magnetic axis</span>
-						<span>2D / Mono</span>
-					</div>
-				</figure>
-			</div>
-
-			<div class="hero-scroll" aria-hidden="true">
-				<span>Scroll</span>
-				<span class="scroll-line"></span>
+				</div>
 			</div>
 		</section>
 
 		<section class="section" id="about" aria-labelledby="about-heading">
 			<div class="container">
-				<div class="section-head">
-					<p class="eyebrow"><span class="eyebrow-index">01</span>Overview</p>
-					<h2 id="about-heading">What is Silen</h2>
-				</div>
-				<div class="about-layout">
-					<div class="about-copy">
-						<p class="lead">Silen Linux is a focused, x86_64 UEFI live system assembled from Fedora Linux 45 packages. It starts SDDM, drops you into the InstantWM tiling window manager on native Wayland, and opens the Silen installer so you can move from live session to installed system in one guided flow.</p>
-						<p>The live session is temporary — changes last until shutdown. Bring 4 GB of RAM, a UEFI system with Secure Boot disabled, and an internet connection for installation. Everything else is already there.</p>
-					</div>
-					<dl class="data-list">
-						<div class="data-row">
-							<dt>Base</dt>
-							<dd>Fedora 45</dd>
-						</div>
-						<div class="data-row">
-							<dt>Desktop</dt>
-							<dd>InstantWM 0.9.0</dd>
-						</div>
-						<div class="data-row">
-							<dt>Packages</dt>
-							<dd>RPM &amp; DNF5</dd>
-						</div>
-						<div class="data-row">
-							<dt>Boot</dt>
-							<dd>UEFI &amp; GRUB</dd>
-						</div>
-					</dl>
+				<h2 id="about-heading">About Silen</h2>
+				<div class="prose">
+					<p>The live session starts at SDDM and logs in to InstantWM automatically. It includes a terminal, browser, file manager, and the installer.</p>
+					<p>You can test Wi-Fi, sound, and graphics before installing. Nothing is written to disk until you confirm, and changes are discarded at shutdown.</p>
 				</div>
 			</div>
 		</section>
 
 		<section class="section" id="why" aria-labelledby="why-heading">
 			<div class="container">
-				<div class="section-head">
-					<p class="eyebrow"><span class="eyebrow-index">02</span>Rationale</p>
-					<h2 id="why-heading">Why Silen</h2>
-				</div>
-				<div class="why-layout">
-					<p class="why-lead">Not everything needs to be everything. Silen keeps the base small and the path to a working system direct.</p>
-					<div class="principle-list">
-						<article class="principle">
-							<span class="principle-index" aria-hidden="true">01</span>
-							<div>
-								<h3>A maintained base</h3>
-								<p>Built on Fedora Linux 45 with DNF5. You get a current, signed package base and the full Fedora tooling underneath the live session.</p>
-							</div>
-						</article>
-						<article class="principle">
-							<span class="principle-index" aria-hidden="true">02</span>
-							<div>
-								<h3>A desktop that stays out of the way</h3>
-								<p>InstantWM is a keyboard-driven, tag-based tiling window manager. Super+D opens the launcher, Super+Return a terminal. No panels fighting for attention.</p>
-							</div>
-						</article>
-						<article class="principle">
-							<span class="principle-index" aria-hidden="true">03</span>
-							<div>
-								<h3>One guided installer</h3>
-								<p>The Silen Qt installer walks through network, localization, account creation, and disk selection. Storage writes stay disabled until you confirm.</p>
-							</div>
-						</article>
-						<article class="principle">
-							<span class="principle-index" aria-hidden="true">04</span>
-							<div>
-								<h3>Test before you install</h3>
-								<p>Boot the ISO, use the desktop, then run the installer when you are ready. Live changes are discarded at shutdown.</p>
-							</div>
-						</article>
-					</div>
+				<h2 id="why-heading">Why Silen</h2>
+				<div class="prose">
+					<p>Silen uses Fedora Linux 45 as its base. Packages, updates, and security fixes come from Fedora. Silen adds the InstantWM configuration, live session, and installer, so you do not have to assemble the desktop yourself.</p>
+					<p>InstantWM uses tags instead of workspaces. Super+Return opens a terminal and Super+D opens the launcher. You can learn the shortcuts in the live session before installing.</p>
 				</div>
 			</div>
 		</section>
 
 		<section class="section" id="desktop" aria-labelledby="desktop-heading">
 			<div class="container">
-				<div class="section-head">
-					<p class="eyebrow"><span class="eyebrow-index">03</span>Desktop</p>
-					<h2 id="desktop-heading">First Light</h2>
-				</div>
-				<div class="desktop-layout">
-					<div class="desktop-copy">
-						<p class="lead">The v1.0 live desktop, running InstantWM on Wayland through SDDM. Tiled windows, tags in the top bar, and the Silen installer ready to go.</p>
-					</div>
-					<figure class="desktop-figure">
-						<div class="figure-bar">
-							<span>Silen Linux 1.0</span>
-							<span>InstantWM / Wayland</span>
-						</div>
-						<picture>
-							<source srcset="assets/silen-desktop.webp" type="image/webp">
-							<img src="assets/silen-desktop.png" alt="Silen Linux live desktop showing InstantWM on Wayland" width="1280" height="800" loading="lazy" decoding="async">
-						</picture>
-						<figcaption>Live session running InstantWM on Wayland.</figcaption>
-					</figure>
-				</div>
+				<h2 id="desktop-heading">Desktop</h2>
+				<figure class="desktop-figure">
+					<picture>
+						<source srcset="assets/silen-desktop.webp" type="image/webp">
+						<img src="assets/silen-desktop.png" alt="Silen Linux live desktop showing InstantWM on Wayland" width="1280" height="800" loading="lazy" decoding="async">
+					</picture>
+					<figcaption>The First Light live session with InstantWM on Wayland.</figcaption>
+				</figure>
 			</div>
 		</section>
 
 		<section class="section" id="features" aria-labelledby="features-heading">
 			<div class="container">
-				<div class="section-head">
-					<p class="eyebrow"><span class="eyebrow-index">04</span>System</p>
-					<h2 id="features-heading">The experience</h2>
-				</div>
+				<h2 id="features-heading">System</h2>
 				<dl class="spec-list">
 					<div class="spec-row">
 						<dt>Live session</dt>
-						<dd>SDDM autologs into InstantWM. A terminal, browser, and file manager open the session; the installer launches on the first screen.</dd>
+						<dd>SDDM starts InstantWM on Wayland with a terminal, browser, file manager, and the installer.</dd>
 					</div>
 					<div class="spec-row">
 						<dt>Installer</dt>
-						<dd>A Qt installer with validation at each step — connectivity, localization, account, and destination disk — before anything is written.</dd>
+						<dd>The Silen installer handles network, language, account, and disk selection.</dd>
 					</div>
 					<div class="spec-row">
 						<dt>Package base</dt>
-						<dd>Fedora 45 RPMs resolved through DNF5, with signature checking inside an isolated build namespace.</dd>
+						<dd>Fedora Linux 45 packages, managed with DNF5.</dd>
 					</div>
 					<div class="spec-row">
 						<dt>Graphics</dt>
-						<dd>Native DRM Wayland through SDDM, PipeWire audio, and XWayland for legacy tooling.</dd>
+						<dd>Wayland through SDDM, PipeWire for audio, and XWayland for X11 applications.</dd>
 					</div>
 					<div class="spec-row">
 						<dt>Network</dt>
-						<dd>NetworkManager manages connections, with nmtui available in the live session for Wi-Fi setup.</dd>
+						<dd>NetworkManager handles connections. nmtui is available for setting up Wi-Fi from a terminal.</dd>
+					</div>
+					<div class="spec-row">
+						<dt>Boot</dt>
+						<dd>UEFI only. Secure Boot must be disabled.</dd>
 					</div>
 					<div class="spec-row">
 						<dt>Live account</dt>
-						<dd>User <code>silen</code> with password <code>silen</code> and sudo access. Changes are discarded at shutdown — nothing persists unless you install.</dd>
+						<dd>User <code>silen</code>, password <code>silen</code>, with sudo access.</dd>
 					</div>
 				</dl>
 			</div>
@@ -343,83 +210,37 @@
 
 		<section class="section" id="download" aria-labelledby="download-heading">
 			<div class="container">
-				<div class="section-head">
-					<p class="eyebrow"><span class="eyebrow-index">05</span>Releases</p>
-					<h2 id="download-heading">Downloads</h2>
-				</div>
-				<div class="download-layout">
-					<div class="download-intro">
-						<p class="lead">Silen Linux 1.0 — First Light is available now.</p>
-						<p>Download the live ISO image below.</p>
-						<h3 class="subhead">Requirements</h3>
-						<ul class="requirements">
-							<li>x86_64 UEFI system</li>
-							<li>Secure Boot disabled</li>
-							<li>4 GB RAM minimum</li>
-							<li>Internet connection for installation</li>
-						</ul>
-						<p class="mono-note">Live account: <code>silen</code> / <code>silen</code>. Live changes are temporary and discarded at shutdown.</p>
-					</div>
-
-					<div class="releases">
-						<article class="release release-current" aria-labelledby="release-10">
-							<div class="release-head">
-								<span class="release-version">v1.0</span>
-								<span class="status status-available"><span class="status-dot" aria-hidden="true"></span>Available</span>
-							</div>
+				<h2 id="download-heading">Downloads</h2>
+				<p class="section-intro">First Light is the current release. The ISO is for x86_64 UEFI systems. Installation requires 4 GB of RAM and an internet connection. Secure Boot must be disabled.</p>
+				<div class="release-list">
+					<article class="release" aria-labelledby="release-10">
+						<div class="release-title">
 							<h3 id="release-10">First Light</h3>
-							<dl class="release-meta">
-								<div>
-									<dt>Image</dt>
-									<dd><code>Silen-Linux-First_Light-x86_64.iso</code></dd>
-								</div>
-								<div>
-									<dt>Platform</dt>
-									<dd>x86_64 UEFI / Fedora Linux 45</dd>
-								</div>
-							</dl>
-							<div class="release-actions">
-								<a class="btn btn-primary" href="https://github.com/SilenLinux/SilenLinux/releases/download/v1.0/Silen-Linux-First_Light-x86_64.iso" target="_blank" rel="noopener">Download ISO <span class="arrow" aria-hidden="true">&rarr;</span></a>
-								<a class="btn btn-outline" href="https://github.com/SilenLinux/SilenLinux/releases/tag/v1.0" target="_blank" rel="noopener">View release <span class="arrow" aria-hidden="true">&#8599;</span></a>
-							</div>
-							<p class="release-note">x86_64 UEFI live image built on Fedora Linux 45. Secure Boot must be disabled. 4 GB RAM minimum.</p>
-						</article>
+							<span class="release-version">1.0</span>
+						</div>
+						<p class="release-file"><code>Silen-Linux-First_Light-x86_64.iso</code></p>
+						<div class="release-actions">
+							<a class="btn btn-primary" href="https://github.com/SilenLinux/SilenLinux/releases/download/v1.0/Silen-Linux-First_Light-x86_64.iso" target="_blank" rel="noopener">Download ISO</a>
+							<a class="btn btn-outline" href="https://github.com/SilenLinux/SilenLinux/releases/tag/v1.0" target="_blank" rel="noopener">Release page</a>
+						</div>
+					</article>
 
-						<article class="release release-upcoming" aria-labelledby="release-15">
-							<div class="release-head">
-								<span class="release-version">v1.5</span>
-								<span class="status status-dev"><span class="status-dot" aria-hidden="true"></span>In development</span>
-							</div>
+					<article class="release release-upcoming" aria-labelledby="release-15">
+						<div class="release-title">
 							<h3 id="release-15">Beyond Light</h3>
-							<p>Beyond Light 1.5 is under active development. No image is available yet.</p>
-						</article>
-					</div>
+							<span class="release-version">1.5</span>
+						</div>
+						<p>Beyond Light 1.5 is in development. There is no image to download yet.</p>
+					</article>
 				</div>
 			</div>
 		</section>
 
 		<section class="section" id="community" aria-labelledby="community-heading">
 			<div class="container">
-				<div class="section-head">
-					<p class="eyebrow"><span class="eyebrow-index">06</span>Community</p>
-					<h2 id="community-heading">Community</h2>
-				</div>
-				<div class="community-layout">
-					<p class="community-copy">Silen develops in the open. Report issues, propose changes, and follow releases on GitHub. Join the Discord to talk with other users and contributors.</p>
-					<div class="link-list">
-						<a class="link-row" href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">
-							<span>GitHub repository</span>
-							<span class="link-arrow" aria-hidden="true">&#8599;</span>
-						</a>
-						<a class="link-row" href="https://github.com/SilenLinux/SilenLinux/releases" target="_blank" rel="noopener">
-							<span>Releases</span>
-							<span class="link-arrow" aria-hidden="true">&#8599;</span>
-						</a>
-						<a class="link-row" href="https://discord.gg/CWeHx6VJvb" target="_blank" rel="noopener">
-							<span>Discord server</span>
-							<span class="link-arrow" aria-hidden="true">&#8599;</span>
-						</a>
-					</div>
+				<h2 id="community-heading">Community</h2>
+				<div class="prose">
+					<p>Silen is a small project maintained by Avren. The <a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">source code</a> and <a href="https://github.com/SilenLinux/SilenLinux/releases" target="_blank" rel="noopener">releases</a> are on GitHub. For help or to report a problem, open an issue or ask on <a href="https://discord.gg/CWeHx6VJvb" target="_blank" rel="noopener">Discord</a>.</p>
 				</div>
 			</div>
 		</section>
@@ -427,17 +248,22 @@
 
 	<footer class="site-footer" id="footer">
 		<div class="container footer-inner">
-			<a class="brand brand-footer" href="#top" aria-label="Silen Linux home">
-				<img src="assets/silen-icon-96.png" alt="" width="24" height="24">
-				<span>Silen Linux</span>
-			</a>
+			<div class="footer-brand">
+				<a class="brand brand-footer" href="#top" aria-label="Silen Linux home">
+					<img src="assets/silen-icon-96.png" alt="" width="24" height="24">
+					<span>Silen Linux</span>
+				</a>
+				<p class="footer-slogan">Reliable by default. Powerful when you want it.</p>
+			</div>
 			<nav class="footer-nav" aria-label="Footer">
 				<a href="#about">About</a>
 				<a href="#download">Downloads</a>
 				<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">GitHub</a>
 				<a href="https://discord.gg/CWeHx6VJvb" target="_blank" rel="noopener">Discord</a>
 			</nav>
-			<p class="footer-note">&copy; Silen Linux. Built on Fedora Linux 45.</p>
+		</div>
+		<div class="container footer-meta">
+			<p>&copy; Silen Linux. Built on Fedora Linux 45.</p>
 		</div>
 	</footer>
 
