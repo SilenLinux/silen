@@ -11,8 +11,8 @@
 	--accent-strong: #d3dee7;
 	--radius: 2px;
 	--nav-h: 64px;
-	--container: 1120px;
-	--gutter: clamp(1.25rem, 4vw, 2.5rem);
+	--container: 1400px;
+	--gutter: clamp(1.25rem, 4vw, 3rem);
 	--font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 	--font-mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, monospace;
 }
@@ -456,13 +456,13 @@ html.intro-skip .intro {
 	position: relative;
 	z-index: 1;
 	display: grid;
-	grid-template-columns: minmax(0, 1.15fr) minmax(240px, 0.75fr);
-	gap: clamp(2rem, 5vw, 4.5rem);
+	grid-template-columns: minmax(0, 1.2fr) minmax(240px, 0.8fr);
+	gap: clamp(2.5rem, 7vw, 7rem);
 	align-items: center;
 }
 
 .hero-copy {
-	max-width: 620px;
+	max-width: 700px;
 }
 
 .hero-title {
@@ -489,7 +489,7 @@ html.intro-skip .intro {
 
 .hero-mark {
 	justify-self: end;
-	width: min(100%, 340px);
+	width: min(100%, 360px);
 }
 
 .pulsar-mark {
@@ -725,6 +725,31 @@ html.intro-skip .intro {
 .footer-meta p {
 	color: var(--faint);
 	font-size: 12px;
+}
+
+@media (min-width: 961px) {
+	.section .container {
+		display: grid;
+		grid-template-columns: minmax(0, 0.34fr) minmax(0, 1fr);
+		column-gap: clamp(2.5rem, 6vw, 6rem);
+		align-items: start;
+	}
+
+	.section .container > h2 {
+		grid-column: 1;
+		margin-bottom: 0;
+	}
+
+	.section .container > :not(h2) {
+		grid-column: 2;
+	}
+
+	.prose,
+	.section-intro,
+	.spec-row dd,
+	.release p {
+		max-width: 80ch;
+	}
 }
 
 @media (max-width: 960px) {
