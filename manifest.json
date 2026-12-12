@@ -1,7 +1,7 @@
 {
 	"name": "Silen Linux",
 	"short_name": "Silen Linux",
-	"description": "A lightweight x86_64 UEFI live system built on Fedora Linux 45, booting into the InstantWM Wayland desktop.",
+	"description": "Silen Linux is moving beyond Fedora toward an independent future with Event Horizon.",
 	"start_url": "/",
 	"display": "standalone",
 	"background_color": "#050607",

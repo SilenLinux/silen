@@ -612,6 +612,54 @@ html.intro-skip .intro {
 	font-size: 15px;
 }
 
+.feature-list {
+	margin-top: 1rem;
+	padding: 0;
+	list-style: none;
+}
+
+.feature-list li {
+	color: var(--text-soft);
+	font-size: 15px;
+	line-height: 1.8;
+	margin-bottom: 8px;
+	padding-left: 18px;
+	position: relative;
+}
+
+.feature-list li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 0.85em;
+	width: 6px;
+	height: 6px;
+	background: var(--accent);
+	border-radius: 0;
+}
+
+.feature-list li strong {
+	color: var(--text);
+}
+
+.terminal {
+	margin: 0;
+	background: var(--surface);
+	border: 1px solid var(--line);
+	border-radius: var(--radius);
+	padding: 16px;
+	overflow-x: auto;
+}
+
+.terminal code {
+	display: block;
+	color: var(--text-soft);
+	font-size: 14px;
+	line-height: 1.6;
+	font-family: var(--font-mono);
+	white-space: pre-wrap;
+}
+
 .release-list {
 	border-top: 1px solid var(--line);
 }
