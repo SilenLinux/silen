@@ -11,8 +11,8 @@
 	--accent-strong: #d3dee7;
 	--radius: 2px;
 	--nav-h: 64px;
-	--container: 1400px;
-	--gutter: clamp(1.25rem, 4vw, 3rem);
+	--container: 1760px;
+	--gutter: clamp(1.25rem, 2.8vw, 4.5rem);
 	--font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 	--font-mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, monospace;
 }
@@ -291,7 +291,7 @@ dl {
 	z-index: 1000;
 	display: grid;
 	place-items: center;
-	background: #030405;
+	background: var(--bg);
 	animation: intro-dismiss 1.9s ease forwards;
 }
 
@@ -310,59 +310,14 @@ html.intro-skip .intro {
 	display: none;
 }
 
+.intro-pulsar,
+.hero-mark {
+	mask-image: radial-gradient(ellipse at center, #000 68%, transparent 100%);
+}
+
 .intro-pulsar {
-	width: clamp(160px, 28vw, 280px);
-	height: auto;
-	overflow: visible;
-}
-
-.intro-orbits {
-	opacity: 0;
-	animation: intro-fade 0.4s ease-out 0.05s forwards;
-}
-
-.intro-orbits ellipse {
-	fill: none;
-	stroke: var(--line-strong);
-	stroke-width: 1;
-}
-
-.intro-rotor {
-	transform-box: fill-box;
-	transform-origin: center;
-	animation: intro-rotate 1.45s cubic-bezier(0.42, 0, 0.28, 1) both;
-}
-
-.intro-beam {
-	fill: var(--accent-strong);
-	opacity: 0;
-	animation: intro-fade 0.35s ease-out 0.1s forwards;
-}
-
-.intro-core {
-	fill: var(--text);
-	transform-box: fill-box;
-	transform-origin: center;
-	animation: intro-core 1.45s ease both;
-}
-
-.intro-core-ring {
-	fill: none;
-	stroke: var(--accent);
-	stroke-width: 1;
-	opacity: 0;
-	animation: intro-fade 0.3s ease-out 0.15s forwards;
-}
-
-.intro-pulse {
-	fill: none;
-	stroke: var(--text);
-	stroke-width: 1;
-	vector-effect: non-scaling-stroke;
-	opacity: 0;
-	transform-box: fill-box;
-	transform-origin: center;
-	animation: intro-pulse 0.6s ease-out 1.05s forwards;
+	width: clamp(180px, 32vw, 320px);
+	animation: intro-logo 0.85s ease-out both;
 }
 
 @keyframes intro-dismiss {
@@ -377,66 +332,14 @@ html.intro-skip .intro {
 	}
 }
 
-@keyframes intro-fade {
+@keyframes intro-logo {
 	from {
 		opacity: 0;
+		transform: scale(0.9);
 	}
 	to {
 		opacity: 1;
-	}
-}
-
-@keyframes intro-rotate {
-	0% {
-		transform: rotate(-24deg);
-		animation-timing-function: cubic-bezier(0.5, 0.05, 0.85, 0.5);
-	}
-	62% {
-		transform: rotate(120deg);
-		animation-timing-function: cubic-bezier(0.2, 0.35, 0.4, 1);
-	}
-	100% {
-		transform: rotate(540deg);
-	}
-}
-
-@keyframes intro-core {
-	0% {
-		opacity: 0;
-		transform: rotate(45deg) scale(0.4);
-	}
-	14% {
-		opacity: 1;
-		transform: rotate(45deg) scale(1);
-	}
-	72% {
-		opacity: 1;
-		transform: rotate(45deg) scale(1);
-	}
-	80% {
-		opacity: 1;
-		transform: rotate(45deg) scale(1.5);
-	}
-	100% {
-		opacity: 1;
-		transform: rotate(45deg) scale(1);
-	}
-}
-
-@keyframes intro-pulse {
-	0% {
-		opacity: 0;
-		transform: scale(0.5);
-	}
-	12% {
-		opacity: 0.9;
-	}
-	60% {
-		opacity: 0.25;
-	}
-	100% {
-		opacity: 0;
-		transform: scale(9);
+		transform: scale(1);
 	}
 }
 
@@ -456,8 +359,8 @@ html.intro-skip .intro {
 	position: relative;
 	z-index: 1;
 	display: grid;
-	grid-template-columns: minmax(0, 1.2fr) minmax(240px, 0.8fr);
-	gap: clamp(2.5rem, 7vw, 7rem);
+	grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+	gap: clamp(2.5rem, 5vw, 6rem);
 	align-items: center;
 }
 
@@ -467,7 +370,7 @@ html.intro-skip .intro {
 
 .hero-title {
 	margin-bottom: 16px;
-	font-size: clamp(2.25rem, 4vw, 2.75rem);
+	font-size: clamp(2.25rem, 4.5vw, 4.75rem);
 	font-weight: 600;
 	line-height: 1.06;
 	letter-spacing: -0.035em;
@@ -489,35 +392,7 @@ html.intro-skip .intro {
 
 .hero-mark {
 	justify-self: end;
-	width: min(100%, 360px);
-}
-
-.pulsar-mark {
-	width: 100%;
-	height: auto;
-	overflow: visible;
-}
-
-.pulsar-orbit {
-	fill: none;
-	stroke: var(--line-strong);
-	stroke-width: 1;
-}
-
-.pulsar-beam {
-	fill: var(--accent-strong);
-	opacity: 0.82;
-}
-
-.pulsar-core {
-	fill: var(--text);
-}
-
-.pulsar-core-ring {
-	fill: none;
-	stroke: var(--accent);
-	stroke-width: 1;
-	opacity: 0.45;
+	width: min(100%, 512px);
 }
 
 .section {
@@ -808,7 +683,7 @@ html.intro-skip .intro {
 }
 
 .search-form {
-	max-width: 760px;
+	max-width: 64rem;
 }
 
 .search-label {
@@ -1055,10 +930,6 @@ html.intro-skip .intro {
 	color: var(--faint);
 }
 
-.search-hero-engine .container {
-	max-width: 900px;
-}
-
 .search-brandmark {
 	margin-bottom: 18px;
 }
@@ -1143,8 +1014,8 @@ html.intro-skip .intro {
 @media (min-width: 961px) {
 	.section .container {
 		display: grid;
-		grid-template-columns: minmax(0, 0.34fr) minmax(0, 1fr);
-		column-gap: clamp(2.5rem, 6vw, 6rem);
+		grid-template-columns: minmax(12rem, 1fr) minmax(0, 3fr);
+		column-gap: clamp(2rem, 4vw, 5rem);
 		align-items: start;
 	}
 
@@ -1162,6 +1033,12 @@ html.intro-skip .intro {
 	.spec-row dd,
 	.release p {
 		max-width: 80ch;
+	}
+
+	.release-list {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		column-gap: clamp(1.5rem, 3vw, 3rem);
 	}
 }
 
@@ -1266,7 +1143,7 @@ html.intro-skip .intro {
 	}
 
 	.section {
-		padding: 48px 0;
+		padding-bottom: 48px;
 	}
 
 	.release-actions .btn {
@@ -1304,25 +1181,5 @@ html.intro-skip .intro {
 
 	.intro {
 		display: none;
-	}
-
-	.intro-rotor,
-	.intro-core,
-	.intro-pulse,
-	.intro-orbits,
-	.intro-beam,
-	.intro-core-ring {
-		animation: none;
-	}
-
-	.intro-core {
-		opacity: 1;
-		transform: rotate(45deg);
-	}
-
-	.intro-orbits,
-	.intro-beam,
-	.intro-core-ring {
-		opacity: 1;
 	}
 }
