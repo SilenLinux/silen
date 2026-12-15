@@ -521,7 +521,8 @@ html.intro-skip .intro {
 }
 
 .section {
-	padding: clamp(3rem, 6vw, 4.5rem) 0;
+	padding-top: calc(var(--nav-h) + 24px);
+	padding-bottom: clamp(3rem, 6vw, 4.5rem);
 }
 
 .section h2 {
