@@ -1,7 +1,7 @@
 (() => {
 	'use strict';
 
-	const BASE = 'packages/data';
+	const BASE = 'data';
 	const PAGE_SIZE = 50;
 
 	const state = {
