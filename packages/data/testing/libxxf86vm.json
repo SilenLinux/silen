@@ -1,0 +1,25 @@
+{
+	"name": "libxxf86vm",
+	"version": "1.1.7",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "libXxf86vm X11 library or utility",
+	"license": "MIT",
+	"upstream_url": "https://www.x.org/",
+	"depends": [
+		"glibc",
+		"libxext"
+	],
+	"installed_size": 41498,
+	"filename": "libxxf86vm-1.1.7-1-x86_64.spk",
+	"sha256": "63b03efe5d94dcc6809052ccd4e9ea076e5a0ca6f316dace6287f02194f8c086",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxxf86vm-1.1.7-1-x86_64.spk",
+	"download_size": 15293,
+	"archive_sha256": "63b03efe5d94dcc6809052ccd4e9ea076e5a0ca6f316dace6287f02194f8c086",
+	"reverse_depends": [
+		"mesa"
+	],
+	"file_count": 25,
+	"metadata_ok": true
+}

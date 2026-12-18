@@ -1,0 +1,21 @@
+{
+	"name": "miniserve",
+	"version": "0.35.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Serve files and directories over HTTP",
+	"license": "MIT OR Apache-2.0",
+	"upstream_url": "https://github.com/svenstaro/miniserve",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 2444479,
+	"filename": "miniserve-0.35.0-1-x86_64.spk",
+	"sha256": "ede4381999bb57e1cbbfa329dacdab4c0d2b9a2b985744ffa9f535dd6cc234bb",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/miniserve-0.35.0-1-x86_64.spk",
+	"download_size": 2446865,
+	"archive_sha256": "ede4381999bb57e1cbbfa329dacdab4c0d2b9a2b985744ffa9f535dd6cc234bb",
+	"file_count": 2,
+	"metadata_ok": true
+}

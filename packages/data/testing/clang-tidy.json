@@ -1,0 +1,29 @@
+{
+	"name": "clang-tidy",
+	"version": "23.1.8",
+	"release": 3,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Clang C and C++ lint and static analysis tool",
+	"license": "Apache-2.0 WITH LLVM-exception",
+	"upstream_url": "https://clang.llvm.org/extra/clang-tidy/",
+	"depends": [
+		"clang",
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"zlib"
+	],
+	"build_depends": [
+		"zstd"
+	],
+	"installed_size": 187905039,
+	"filename": "clang-tidy-23.1.8-3-x86_64.spk",
+	"sha256": "eef92ca34921e161b0e2542dded5d8c7c9f39cf6d95c7954218a95cffe4f9eab",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/clang-tidy-23.1.8-3-x86_64.spk",
+	"download_size": 46612485,
+	"archive_sha256": "eef92ca34921e161b0e2542dded5d8c7c9f39cf6d95c7954218a95cffe4f9eab",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/clang-tidy/SPKBUILD"
+}

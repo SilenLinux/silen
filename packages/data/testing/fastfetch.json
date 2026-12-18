@@ -1,0 +1,27 @@
+{
+	"name": "fastfetch",
+	"version": "2.72.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Show system information in the terminal",
+	"license": "MIT",
+	"upstream_url": "https://github.com/fastfetch-cli/fastfetch",
+	"depends": [
+		"glibc"
+	],
+	"build_depends": [
+		"gcc",
+		"cmake",
+		"make"
+	],
+	"installed_size": 2252085,
+	"filename": "fastfetch-2.72.0-1-x86_64.spk",
+	"sha256": "7b3a66bc332dcec6c758cd84b9b9ae0fee1af27fc55b834fc900f7ce4728bb97",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.11/fastfetch-2.72.0-1-x86_64.spk",
+	"download_size": 853943,
+	"archive_sha256": "7b3a66bc332dcec6c758cd84b9b9ae0fee1af27fc55b834fc900f7ce4728bb97",
+	"file_count": 43,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/fastfetch/SPKBUILD"
+}

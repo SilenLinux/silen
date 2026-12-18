@@ -1,0 +1,29 @@
+{
+	"name": "rust",
+	"version": "1.100.1",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "rust upstream package (preview)",
+	"license": "Apache-2.0 OR MIT",
+	"upstream_url": "https://rust-lang.org/",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates",
+		"zlib"
+	],
+	"installed_size": 1772779697,
+	"filename": "rust-1.100.1-2-x86_64.spk",
+	"sha256": "87bd65d3260d37358a6b7a330cecc377452e632dd52d79ae6bc0dd1f20c3e34b",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/rust-1.100.1-2-x86_64.spk",
+	"download_size": 344032312,
+	"archive_sha256": "87bd65d3260d37358a6b7a330cecc377452e632dd52d79ae6bc0dd1f20c3e34b",
+	"reverse_depends": [
+		"cargo"
+	],
+	"file_count": 66138,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/rust/SPKBUILD"
+}

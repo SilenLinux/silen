@@ -1,0 +1,25 @@
+{
+	"name": "shellcheck",
+	"version": "0.12.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "shellcheck upstream package (preview)",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://github.com/koalaman/shellcheck",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates"
+	],
+	"installed_size": 8398832,
+	"filename": "shellcheck-0.12.0-1-x86_64.spk",
+	"sha256": "3c8ccbf23e92e65c6d671cb4f83041f4a383bdcba2ff0e0d938cba2b17fa8fc2",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/shellcheck-0.12.0-1-x86_64.spk",
+	"download_size": 1938828,
+	"archive_sha256": "3c8ccbf23e92e65c6d671cb4f83041f4a383bdcba2ff0e0d938cba2b17fa8fc2",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/shellcheck/SPKBUILD"
+}

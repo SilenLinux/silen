@@ -1,0 +1,39 @@
+{
+	"name": "libxcb",
+	"version": "1.17.0",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "X-protocol C binding library",
+	"license": "MIT",
+	"upstream_url": "https://xcb.freedesktop.org/",
+	"depends": [
+		"glibc",
+		"libxau",
+		"libxdmcp"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf",
+		"python",
+		"xorgproto",
+		"libxau"
+	],
+	"installed_size": 6898253,
+	"filename": "libxcb-1.17.0-2-x86_64.spk",
+	"sha256": "6beae634b7736b88f621713827e72b2159724ef8a6415c5afaa4be39eb239f26",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.4/libxcb-1.17.0-2-x86_64.spk",
+	"download_size": 1445381,
+	"archive_sha256": "6beae634b7736b88f621713827e72b2159724ef8a6415c5afaa4be39eb239f26",
+	"reverse_depends": [
+		"cairo",
+		"firefox",
+		"jless",
+		"libx11",
+		"libxkbcommon",
+		"mesa"
+	],
+	"file_count": 2422,
+	"metadata_ok": true
+}

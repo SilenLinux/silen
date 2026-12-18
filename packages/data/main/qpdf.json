@@ -1,0 +1,25 @@
+{
+	"name": "qpdf",
+	"version": "12.4.3",
+	"release": 3,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Transform, inspect and repair PDF files",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/qpdf/qpdf",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"gmp",
+		"zlib"
+	],
+	"installed_size": 11333976,
+	"filename": "qpdf-12.4.3-3-x86_64.spk",
+	"sha256": "ce77ac9059c0189880475133712f28bb0b793db357e497543be51ea06052fe86",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/qpdf-12.4.3-3-x86_64.spk",
+	"download_size": 4152346,
+	"archive_sha256": "ce77ac9059c0189880475133712f28bb0b793db357e497543be51ea06052fe86",
+	"file_count": 17,
+	"metadata_ok": true
+}

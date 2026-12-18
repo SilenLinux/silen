@@ -1,0 +1,28 @@
+{
+	"name": "vim",
+	"version": "9.1.1900",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Vi Improved terminal text editor",
+	"license": "Vim",
+	"upstream_url": "https://www.vim.org/",
+	"depends": [
+		"glibc",
+		"ncurses"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"ncurses"
+	],
+	"installed_size": 31786064,
+	"filename": "vim-9.1.1900-2-x86_64.spk",
+	"sha256": "74806e1aeee1e44e093244857381be9a0d02277d0579c08105999ad75073661e",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12/vim-9.1.1900-2-x86_64.spk",
+	"download_size": 10301381,
+	"archive_sha256": "74806e1aeee1e44e093244857381be9a0d02277d0579c08105999ad75073661e",
+	"file_count": 2012,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/vim/SPKBUILD"
+}

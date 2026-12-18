@@ -1,0 +1,22 @@
+{
+	"name": "c2patool",
+	"version": "0.29.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Inspect and sign C2PA media provenance manifests",
+	"license": "MIT OR Apache-2.0",
+	"upstream_url": "https://github.com/contentauth/c2patool",
+	"depends": [
+		"glibc",
+		"libgcc"
+	],
+	"installed_size": 40724135,
+	"filename": "c2patool-0.29.1-1-x86_64.spk",
+	"sha256": "2c5c335dc0ce8400aa99b3258db419aed91241c59ae2620619e21fc38c3e3823",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/c2patool-0.29.1-1-x86_64.spk",
+	"download_size": 13258379,
+	"archive_sha256": "2c5c335dc0ce8400aa99b3258db419aed91241c59ae2620619e21fc38c3e3823",
+	"file_count": 2,
+	"metadata_ok": true
+}

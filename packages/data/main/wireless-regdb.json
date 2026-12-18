@@ -1,0 +1,22 @@
+{
+	"name": "wireless-regdb",
+	"version": "2026.09.03",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Wireless regulatory database for Linux",
+	"license": "ISC",
+	"upstream_url": "https://git.kernel.org/pub/scm/linux/kernel/git/wens/wireless-regdb.git/",
+	"build_depends": [
+		"coreutils"
+	],
+	"installed_size": 8313,
+	"filename": "wireless-regdb-2026.09.03-1-x86_64.spk",
+	"sha256": "02b2a8262ed2604b6229adea786cd8d34ba545ca70b5b5a788c972bd58cf6619",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/wireless-regdb-2026.09.03-1-x86_64.spk",
+	"download_size": 5248,
+	"archive_sha256": "02b2a8262ed2604b6229adea786cd8d34ba545ca70b5b5a788c972bd58cf6619",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/core/wireless-regdb/SPKBUILD"
+}

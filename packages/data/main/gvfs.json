@@ -1,0 +1,24 @@
+{
+	"name": "gvfs",
+	"version": "1.58.5",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "GIO virtual filesystems and trash support",
+	"license": "LGPL-2.0-or-later",
+	"upstream_url": "https://gitlab.gnome.org/GNOME/gvfs",
+	"depends": [
+		"glibc",
+		"gsettings-desktop-schemas",
+		"glib"
+	],
+	"installed_size": 1724661,
+	"filename": "gvfs-1.58.5-2-x86_64.spk",
+	"sha256": "4b4c9e3ae6ed887042f05e24974cd62370e76d69c8147086b32f93f50a0e9864",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/gvfs-1.58.5-2-x86_64.spk",
+	"download_size": 468349,
+	"archive_sha256": "4b4c9e3ae6ed887042f05e24974cd62370e76d69c8147086b32f93f50a0e9864",
+	"file_count": 26,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/gvfs/SPKBUILD"
+}

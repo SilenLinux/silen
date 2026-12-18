@@ -1,0 +1,19 @@
+{
+	"name": "jq-lsp",
+	"version": "0.1.19",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Language server for jq programs",
+	"license": "MIT",
+	"upstream_url": "https://github.com/wader/jq-lsp",
+	"installed_size": 4142298,
+	"filename": "jq-lsp-0.1.19-1-x86_64.spk",
+	"sha256": "9495a06e125d97ed6cb5a94e42ba83483bf4b080d1cf7b4000fcf477033f47c0",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/jq-lsp-0.1.19-1-x86_64.spk",
+	"download_size": 1676491,
+	"archive_sha256": "9495a06e125d97ed6cb5a94e42ba83483bf4b080d1cf7b4000fcf477033f47c0",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/jq-lsp/SPKBUILD"
+}

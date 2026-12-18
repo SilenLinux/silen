@@ -1,0 +1,25 @@
+{
+	"name": "grep",
+	"version": "3.12",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "GNU grep",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://www.gnu.org/software/grep/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 370212,
+	"filename": "grep-3.12-1-x86_64.spk",
+	"sha256": "bbb35df27d17b0488859d669019c4ff3045a07a99d473bd63b899ab088cbd597",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/grep-3.12-1-x86_64.spk",
+	"download_size": 143148,
+	"archive_sha256": "bbb35df27d17b0488859d669019c4ff3045a07a99d473bd63b899ab088cbd597",
+	"reverse_depends": [
+		"dracut",
+		"unzip"
+	],
+	"file_count": 5,
+	"metadata_ok": true
+}

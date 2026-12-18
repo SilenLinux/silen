@@ -1,0 +1,18 @@
+{
+	"name": "cloudflared",
+	"version": "2026.12.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Cloudflare Tunnel and Zero Trust networking client",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/cloudflare/cloudflared",
+	"installed_size": 40707193,
+	"filename": "cloudflared-2026.12.1-1-x86_64.spk",
+	"sha256": "f5d82f1bbda61fe5eb2797f3b80b22c3cd09961616935b9917336c34d09aa067",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cloudflared-2026.12.1-1-x86_64.spk",
+	"download_size": 20295554,
+	"archive_sha256": "f5d82f1bbda61fe5eb2797f3b80b22c3cd09961616935b9917336c34d09aa067",
+	"file_count": 2,
+	"metadata_ok": true
+}

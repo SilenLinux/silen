@@ -1,0 +1,29 @@
+{
+	"name": "m4",
+	"version": "1.4.21",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "GNU macro processor",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://www.gnu.org/software/m4/",
+	"depends": [
+		"glibc"
+	],
+	"build_depends": [
+		"gcc",
+		"make"
+	],
+	"installed_size": 1903022,
+	"filename": "m4-1.4.21-1-x86_64.spk",
+	"sha256": "d759ad645caa317363c8977a24a823ae78218ab00ba435eaa5d74820e7fd4120",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.3/m4-1.4.21-1-x86_64.spk",
+	"download_size": 697515,
+	"archive_sha256": "d759ad645caa317363c8977a24a823ae78218ab00ba435eaa5d74820e7fd4120",
+	"reverse_depends": [
+		"flex"
+	],
+	"file_count": 33,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/m4/SPKBUILD"
+}

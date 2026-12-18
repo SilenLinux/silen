@@ -1,0 +1,21 @@
+{
+	"name": "vale",
+	"version": "3.32.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Lint prose with reusable style rules",
+	"license": "MIT",
+	"upstream_url": "https://github.com/errata-ai/vale",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 35079372,
+	"filename": "vale-3.32.0-1-x86_64.spk",
+	"sha256": "f87b09a90a7a0ef579dfbfa79f0a163375b946fe04db2e63ec77d0802b296459",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/vale-3.32.0-1-x86_64.spk",
+	"download_size": 15172350,
+	"archive_sha256": "f87b09a90a7a0ef579dfbfa79f0a163375b946fe04db2e63ec77d0802b296459",
+	"file_count": 2,
+	"metadata_ok": true
+}

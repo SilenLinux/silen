@@ -1,0 +1,23 @@
+{
+	"name": "cmake",
+	"version": "4.5.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "CMake, CTest and CPack command-line build tools from Kitware",
+	"license": "BSD-3-Clause",
+	"upstream_url": "https://cmake.org/",
+	"depends": [
+		"ca-certificates",
+		"glibc"
+	],
+	"installed_size": 159502105,
+	"filename": "cmake-4.5.1-1-x86_64.spk",
+	"sha256": "07e9f8f5560927fd7c44a847de4bf1835d6c61d14802701d10b88a4ac9b0116d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.7/cmake-4.5.1-1-x86_64.spk",
+	"download_size": 51037250,
+	"archive_sha256": "07e9f8f5560927fd7c44a847de4bf1835d6c61d14802701d10b88a4ac9b0116d",
+	"file_count": 9117,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/cmake/SPKBUILD"
+}

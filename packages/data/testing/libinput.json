@@ -1,0 +1,27 @@
+{
+	"name": "libinput",
+	"version": "1.32.0",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Wayland keyboard and pointer input support",
+	"license": "MIT",
+	"upstream_url": "https://wayland.freedesktop.org/libinput/",
+	"depends": [
+		"glibc",
+		"libevdev",
+		"systemd"
+	],
+	"installed_size": 1918479,
+	"filename": "libinput-1.32.0-2-x86_64.spk",
+	"sha256": "3c0788154cadf40a57c507d70a9d3c466b8f2ae7889f251c28994fcbcb14812f",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/libinput-1.32.0-2-x86_64.spk",
+	"download_size": 473532,
+	"archive_sha256": "3c0788154cadf40a57c507d70a9d3c466b8f2ae7889f251c28994fcbcb14812f",
+	"reverse_depends": [
+		"cosmic-comp",
+		"cosmic-panel"
+	],
+	"file_count": 106,
+	"metadata_ok": true
+}

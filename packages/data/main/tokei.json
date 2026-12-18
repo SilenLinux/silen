@@ -1,0 +1,27 @@
+{
+	"name": "tokei",
+	"version": "15.0.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Count lines of code, comments and blanks by language",
+	"license": "MIT OR Apache-2.0",
+	"upstream_url": "https://github.com/XAMPPRocky/tokei",
+	"depends": [
+		"glibc",
+		"libgcc"
+	],
+	"build_depends": [
+		"gcc",
+		"rust"
+	],
+	"installed_size": 5520080,
+	"filename": "tokei-15.0.0-1-x86_64.spk",
+	"sha256": "0f31efbfe120ffaf28316d06f00470fbc044e6eb6f195a0259aa4cd3aebf8dfb",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/tokei-15.0.0-1-x86_64.spk",
+	"download_size": 1770644,
+	"archive_sha256": "0f31efbfe120ffaf28316d06f00470fbc044e6eb6f195a0259aa4cd3aebf8dfb",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/tokei/SPKBUILD"
+}

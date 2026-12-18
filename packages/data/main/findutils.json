@@ -1,0 +1,24 @@
+{
+	"name": "findutils",
+	"version": "4.10.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "GNU find and locate utilities",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://www.gnu.org/software/findutils/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 1028682,
+	"filename": "findutils-4.10.0-1-x86_64.spk",
+	"sha256": "8daae345314e673689bfa0b639ce062de4b1aa26d06551f281525d5cc8dcb7d2",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/findutils-4.10.0-1-x86_64.spk",
+	"download_size": 328508,
+	"archive_sha256": "8daae345314e673689bfa0b639ce062de4b1aa26d06551f281525d5cc8dcb7d2",
+	"reverse_depends": [
+		"dracut"
+	],
+	"file_count": 12,
+	"metadata_ok": true
+}

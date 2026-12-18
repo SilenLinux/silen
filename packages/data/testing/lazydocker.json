@@ -1,0 +1,25 @@
+{
+	"name": "lazydocker",
+	"version": "0.25.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "lazydocker upstream package (preview)",
+	"license": "MIT",
+	"upstream_url": "https://github.com/jesseduffield/lazydocker",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates"
+	],
+	"installed_size": 12877359,
+	"filename": "lazydocker-0.25.2-1-x86_64.spk",
+	"sha256": "9d3ab220460f806a5342510b84796d89022a8653f48b203cd7461afdb10c2b45",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/lazydocker-0.25.2-1-x86_64.spk",
+	"download_size": 4934848,
+	"archive_sha256": "9d3ab220460f806a5342510b84796d89022a8653f48b203cd7461afdb10c2b45",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/lazydocker/SPKBUILD"
+}

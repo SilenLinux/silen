@@ -1,0 +1,29 @@
+{
+	"name": "wayland-scanner",
+	"version": "1.26.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Generate Wayland protocol headers and C code from XML",
+	"license": "MIT",
+	"upstream_url": "https://wayland.freedesktop.org/",
+	"depends": [
+		"glibc",
+		"expat"
+	],
+	"build_depends": [
+		"gcc",
+		"meson",
+		"ninja",
+		"pkgconf"
+	],
+	"installed_size": 225312,
+	"filename": "wayland-scanner-1.26.0-1-x86_64.spk",
+	"sha256": "7b67cf8f680f971a04cc1a39b2c51b949e09cb881e564d1c73aa504561acc7a5",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/wayland-scanner-1.26.0-1-x86_64.spk",
+	"download_size": 64655,
+	"archive_sha256": "7b67cf8f680f971a04cc1a39b2c51b949e09cb881e564d1c73aa504561acc7a5",
+	"file_count": 7,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/wayland-scanner/SPKBUILD"
+}

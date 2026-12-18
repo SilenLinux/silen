@@ -1,0 +1,22 @@
+{
+	"name": "eksctl",
+	"version": "0.234.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Manage Amazon EKS Kubernetes clusters",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/eksctl-io/eksctl",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 157827837,
+	"filename": "eksctl-0.234.0-1-x86_64.spk",
+	"sha256": "a7c71c3f389260bb1157964d01d595e005d5c1a0ed94dc6d85535c3292c1556f",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/eksctl-0.234.0-1-x86_64.spk",
+	"download_size": 37259685,
+	"archive_sha256": "a7c71c3f389260bb1157964d01d595e005d5c1a0ed94dc6d85535c3292c1556f",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/eksctl/SPKBUILD"
+}

@@ -1,0 +1,21 @@
+{
+	"name": "gocryptfs",
+	"version": "2.7.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Encrypted overlay filesystem written in Go",
+	"license": "ISC",
+	"upstream_url": "https://github.com/rfjakob/gocryptfs",
+	"depends": [
+		"fuse3"
+	],
+	"installed_size": 14764492,
+	"filename": "gocryptfs-2.7.0-1-x86_64.spk",
+	"sha256": "f806e24682e9ed83e35d9a8ea85c4b7a8111e3a33584ca77abb36a9f90176fe4",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/gocryptfs-2.7.0-1-x86_64.spk",
+	"download_size": 8553252,
+	"archive_sha256": "f806e24682e9ed83e35d9a8ea85c4b7a8111e3a33584ca77abb36a9f90176fe4",
+	"file_count": 5,
+	"metadata_ok": true
+}

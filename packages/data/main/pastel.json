@@ -1,0 +1,19 @@
+{
+	"name": "pastel",
+	"version": "0.12.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Convert and inspect colors from the command line",
+	"license": "MIT OR Apache-2.0",
+	"upstream_url": "https://github.com/sharkdp/pastel",
+	"installed_size": 1326948,
+	"filename": "pastel-0.12.0-1-x86_64.spk",
+	"sha256": "9b97ad15fe3ae9659cf50aa8a68ddfafb2498451a8d53cf0905512ae26ddf53d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/pastel-0.12.0-1-x86_64.spk",
+	"download_size": 629190,
+	"archive_sha256": "9b97ad15fe3ae9659cf50aa8a68ddfafb2498451a8d53cf0905512ae26ddf53d",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/pastel/SPKBUILD"
+}

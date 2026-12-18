@@ -1,0 +1,22 @@
+{
+	"name": "sops",
+	"version": "3.13.3",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Encrypt and edit structured configuration files",
+	"license": "MPL-2.0",
+	"upstream_url": "https://github.com/getsops/sops",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 52138540,
+	"filename": "sops-3.13.3-1-x86_64.spk",
+	"sha256": "1413aabf6fa407ebf840b8e1693f01e53787c7fdceceb733cd9f3dc743587442",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/sops-3.13.3-1-x86_64.spk",
+	"download_size": 15733628,
+	"archive_sha256": "1413aabf6fa407ebf840b8e1693f01e53787c7fdceceb733cd9f3dc743587442",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/sops/SPKBUILD"
+}

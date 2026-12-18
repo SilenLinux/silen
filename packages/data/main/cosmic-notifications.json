@@ -1,0 +1,28 @@
+{
+	"name": "cosmic-notifications",
+	"version": "1.12.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "COSMIC notifications daemon",
+	"license": "GPL-3.0-only",
+	"upstream_url": "https://github.com/pop-os/cosmic-notifications",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libxkbcommon",
+		"mesa",
+		"libglvnd",
+		"wayland",
+		"vulkan-loader"
+	],
+	"installed_size": 42847174,
+	"filename": "cosmic-notifications-1.12.0-1-x86_64.spk",
+	"sha256": "dbb40a5c2dde3465f397c91b7f601f934675e8ec22751853d4de61f65e0bd39c",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-notifications-1.12.0-1-x86_64.spk",
+	"download_size": 11477096,
+	"archive_sha256": "dbb40a5c2dde3465f397c91b7f601f934675e8ec22751853d4de61f65e0bd39c",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/cosmic-notifications/SPKBUILD"
+}

@@ -1,0 +1,30 @@
+{
+	"name": "liburcu",
+	"version": "0.15.7",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Userspace read-copy-update synchronization libraries",
+	"license": "LGPL-2.1-or-later AND MIT AND Boehm-GC",
+	"upstream_url": "https://liburcu.org/",
+	"depends": [
+		"glibc"
+	],
+	"build_depends": [
+		"bzip2",
+		"gcc",
+		"make"
+	],
+	"installed_size": 1819150,
+	"filename": "liburcu-0.15.7-1-x86_64.spk",
+	"sha256": "c80be82c66f832cc6cdce7ff0d351646ac590c957a15543daaf3c70786a60dc6",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/liburcu-0.15.7-1-x86_64.spk",
+	"download_size": 452344,
+	"archive_sha256": "c80be82c66f832cc6cdce7ff0d351646ac590c957a15543daaf3c70786a60dc6",
+	"reverse_depends": [
+		"bind-tools"
+	],
+	"file_count": 215,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/liburcu/SPKBUILD"
+}

@@ -1,0 +1,22 @@
+{
+	"name": "procps-ng",
+	"version": "4.0.6",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Process and system utilities",
+	"license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+	"upstream_url": "https://gitlab.com/procps-ng/procps",
+	"depends": [
+		"glibc",
+		"ncurses"
+	],
+	"installed_size": 3230772,
+	"filename": "procps-ng-4.0.6-1-x86_64.spk",
+	"sha256": "a52c630003ae126e06facb52d09af7bdf919db55dbffa782ca73629411ed8d60",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/procps-ng-4.0.6-1-x86_64.spk",
+	"download_size": 841965,
+	"archive_sha256": "a52c630003ae126e06facb52d09af7bdf919db55dbffa782ca73629411ed8d60",
+	"file_count": 156,
+	"metadata_ok": true
+}

@@ -1,0 +1,24 @@
+{
+	"name": "lvm2",
+	"version": "2.03.31",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Logical Volume Manager",
+	"license": "GPL-2.0-only AND LGPL-2.1-only",
+	"upstream_url": "https://sourceware.org/lvm2/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 666766,
+	"filename": "lvm2-2.03.31-1-x86_64.spk",
+	"sha256": "73969f54885ab1bc83a1237b1dab007588ead41c8f870e73b87143cd461f7d8e",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/lvm2-2.03.31-1-x86_64.spk",
+	"download_size": 289100,
+	"archive_sha256": "73969f54885ab1bc83a1237b1dab007588ead41c8f870e73b87143cd461f7d8e",
+	"reverse_depends": [
+		"dracut"
+	],
+	"file_count": 6,
+	"metadata_ok": true
+}

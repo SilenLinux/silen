@@ -1,0 +1,26 @@
+{
+	"name": "lazygit",
+	"version": "0.68.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "lazygit upstream package (preview)",
+	"license": "MIT",
+	"upstream_url": "https://github.com/jesseduffield/lazygit",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates",
+		"git"
+	],
+	"installed_size": 21920923,
+	"filename": "lazygit-0.68.0-1-x86_64.spk",
+	"sha256": "d676e65579462df1d2666aa2b86f15146956532280e7fb710e502ce7a9f574bf",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/lazygit-0.68.0-1-x86_64.spk",
+	"download_size": 7886198,
+	"archive_sha256": "d676e65579462df1d2666aa2b86f15146956532280e7fb710e502ce7a9f574bf",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/lazygit/SPKBUILD"
+}

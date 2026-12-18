@@ -1,0 +1,34 @@
+{
+	"name": "libxxf86vm",
+	"version": "1.1.7",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "XFree86 Video Mode Extension library",
+	"license": "MIT",
+	"upstream_url": "https://www.x.org/",
+	"depends": [
+		"glibc",
+		"libx11",
+		"libxext"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf",
+		"xorgproto",
+		"libx11",
+		"libxext"
+	],
+	"installed_size": 114340,
+	"filename": "libxxf86vm-1.1.7-2-x86_64.spk",
+	"sha256": "25ea3aa839f37f953fa1d8342f789e289f62b4bdd870369279cf83fa292f3121",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.4/libxxf86vm-1.1.7-2-x86_64.spk",
+	"download_size": 46367,
+	"archive_sha256": "25ea3aa839f37f953fa1d8342f789e289f62b4bdd870369279cf83fa292f3121",
+	"reverse_depends": [
+		"mesa"
+	],
+	"file_count": 28,
+	"metadata_ok": true
+}

@@ -1,0 +1,29 @@
+{
+	"name": "restic",
+	"version": "0.20.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "restic upstream package (preview)",
+	"license": "BSD-2-Clause",
+	"upstream_url": "https://github.com/restic/restic",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates"
+	],
+	"build_depends": [
+		"curl",
+		"python"
+	],
+	"installed_size": 39133344,
+	"filename": "restic-0.20.0-1-x86_64.spk",
+	"sha256": "75674a146298266a8e158fb33ad545eda0b11e47d39a7c0c55436b92c50b635b",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/restic-0.20.0-1-x86_64.spk",
+	"download_size": 13672966,
+	"archive_sha256": "75674a146298266a8e158fb33ad545eda0b11e47d39a7c0c55436b92c50b635b",
+	"file_count": 1,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/restic/SPKBUILD"
+}

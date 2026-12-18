@@ -1,0 +1,18 @@
+{
+	"name": "curlie",
+	"version": "1.8.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Curl-like command-line tool with expressive syntax",
+	"license": "MIT",
+	"upstream_url": "https://github.com/rs/curlie",
+	"installed_size": 2487528,
+	"filename": "curlie-1.8.2-1-x86_64.spk",
+	"sha256": "39c7a31a5a5587c818f5ad3b741a33d43a976423540d1a18c611849e58ca2cea",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/curlie-1.8.2-1-x86_64.spk",
+	"download_size": 1113445,
+	"archive_sha256": "39c7a31a5a5587c818f5ad3b741a33d43a976423540d1a18c611849e58ca2cea",
+	"file_count": 2,
+	"metadata_ok": true
+}

@@ -1,0 +1,20 @@
+{
+	"name": "npm",
+	"version": "26.15.0",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Meta package for npm bundled with Node.js 26.15.0",
+	"license": "MIT",
+	"upstream_url": "https://nodejs.org/",
+	"depends": [
+		"nodejs"
+	],
+	"filename": "npm-26.15.0-2-x86_64.spk",
+	"sha256": "b09f7e953086f63f5e68d9b19bc9e5a22ba33f376e1ad255d2bea26e2f814665",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.3/npm-26.15.0-2-x86_64.spk",
+	"download_size": 299,
+	"archive_sha256": "b09f7e953086f63f5e68d9b19bc9e5a22ba33f376e1ad255d2bea26e2f814665",
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/npm/SPKBUILD"
+}

@@ -1,0 +1,42 @@
+{
+	"name": "libxi",
+	"version": "1.8.4",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "X11 Input extension client library",
+	"license": "MIT",
+	"upstream_url": "https://www.x.org/",
+	"depends": [
+		"glibc",
+		"libx11",
+		"libxext"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf",
+		"xorgproto",
+		"libxfixes"
+	],
+	"installed_size": 2174163,
+	"filename": "libxi-1.8.4-1-x86_64.spk",
+	"sha256": "bee16aae13e18184bf0a4d4a034d22686b845c6fb2081d8dd6eda0ddf97c8510",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxi-1.8.4-1-x86_64.spk",
+	"download_size": 378823,
+	"archive_sha256": "bee16aae13e18184bf0a4d4a034d22686b845c6fb2081d8dd6eda0ddf97c8510",
+	"reverse_depends": [
+		"at-spi2-core",
+		"firefox",
+		"godot",
+		"gst-plugins-base",
+		"gtk3",
+		"jdk21",
+		"jdk25",
+		"libxtst",
+		"sdl3"
+	],
+	"file_count": 83,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/libxi/SPKBUILD"
+}

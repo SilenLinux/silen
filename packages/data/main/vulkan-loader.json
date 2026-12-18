@@ -1,0 +1,25 @@
+{
+	"name": "vulkan-loader",
+	"version": "1.4.363",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Khronos Vulkan loader",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/KhronosGroup/Vulkan-Loader",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 772365,
+	"filename": "vulkan-loader-1.4.363-1-x86_64.spk",
+	"sha256": "29e359acf4cb9a3353173fd3bd91fe7e4498674740f6969d46ee0230f2208a11",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/vulkan-loader-1.4.363-1-x86_64.spk",
+	"download_size": 264504,
+	"archive_sha256": "29e359acf4cb9a3353173fd3bd91fe7e4498674740f6969d46ee0230f2208a11",
+	"reverse_depends": [
+		"cosmic-notifications",
+		"sdl3"
+	],
+	"file_count": 2,
+	"metadata_ok": true
+}

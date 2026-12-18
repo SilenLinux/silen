@@ -1,0 +1,32 @@
+{
+	"name": "tmux",
+	"version": "3.8a",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Terminal multiplexer with detachable sessions",
+	"license": "ISC",
+	"upstream_url": "https://github.com/tmux/tmux",
+	"depends": [
+		"glibc",
+		"glibc-locale",
+		"libevent",
+		"ncurses"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf",
+		"ncurses-devel",
+		"bison"
+	],
+	"installed_size": 1702517,
+	"filename": "tmux-3.8a-1-x86_64.spk",
+	"sha256": "0258eb848a789376fae50cad3c0fc4789794005fd842d714b67cc602ff676b67",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/tmux-3.8a-1-x86_64.spk",
+	"download_size": 728011,
+	"archive_sha256": "0258eb848a789376fae50cad3c0fc4789794005fd842d714b67cc602ff676b67",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/tmux/SPKBUILD"
+}

@@ -1,0 +1,38 @@
+{
+	"name": "openssl",
+	"version": "3.5.10",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "TLS and cryptography toolkit",
+	"license": "Apache-2.0",
+	"upstream_url": "https://www.openssl.org/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 24814273,
+	"filename": "openssl-3.5.10-1-x86_64.spk",
+	"sha256": "7cfc4d528b0e3d1f1995474fe18af9612a2d6fbe7af00535428e43bae387bb4c",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/openssl-3.5.10-1-x86_64.spk",
+	"download_size": 7366396,
+	"archive_sha256": "7cfc4d528b0e3d1f1995474fe18af9612a2d6fbe7af00535428e43bae387bb4c",
+	"reverse_depends": [
+		"aria2",
+		"bind-tools",
+		"curl",
+		"ffmpeg",
+		"git",
+		"iperf3",
+		"libarchive",
+		"libevent",
+		"openssh",
+		"rsync",
+		"systemd",
+		"wabt",
+		"wget",
+		"wpa_supplicant",
+		"xwayland"
+	],
+	"file_count": 16,
+	"metadata_ok": true
+}

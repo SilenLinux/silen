@@ -1,0 +1,22 @@
+{
+	"name": "shiori",
+	"version": "1.8.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Manage and archive bookmarks",
+	"license": "MIT",
+	"upstream_url": "https://github.com/go-shiori/shiori",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 34968784,
+	"filename": "shiori-1.8.0-1-x86_64.spk",
+	"sha256": "7ae61e92da9baf6cad2c2100bf5b95391867d50291e85d93aa2baa13d5c51216",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/shiori-1.8.0-1-x86_64.spk",
+	"download_size": 12322636,
+	"archive_sha256": "7ae61e92da9baf6cad2c2100bf5b95391867d50291e85d93aa2baa13d5c51216",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/shiori/SPKBUILD"
+}

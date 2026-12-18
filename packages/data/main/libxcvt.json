@@ -1,0 +1,24 @@
+{
+	"name": "libxcvt",
+	"version": "0.1.3",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "VESA CVT timing library",
+	"license": "MIT",
+	"upstream_url": "https://www.x.org/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 36520,
+	"filename": "libxcvt-0.1.3-1-x86_64.spk",
+	"sha256": "1c7f7f85868a9a2f2b9324da1e781ea610f856c4a27ae172772e9b2a9e253f95",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxcvt-0.1.3-1-x86_64.spk",
+	"download_size": 10186,
+	"archive_sha256": "1c7f7f85868a9a2f2b9324da1e781ea610f856c4a27ae172772e9b2a9e253f95",
+	"reverse_depends": [
+		"xwayland"
+	],
+	"file_count": 4,
+	"metadata_ok": true
+}

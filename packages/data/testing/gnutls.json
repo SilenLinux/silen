@@ -1,0 +1,28 @@
+{
+	"name": "gnutls",
+	"version": "3.8.14",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "GNU TLS library",
+	"license": "LGPL-2.1-or-later",
+	"upstream_url": "https://www.gnutls.org/",
+	"depends": [
+		"glibc",
+		"gmp",
+		"libtasn1",
+		"nettle",
+		"zlib"
+	],
+	"installed_size": 2806080,
+	"filename": "gnutls-3.8.14-1-x86_64.spk",
+	"sha256": "1a6fdc74617943150b8c42561fe90735df8093e70c8727716c2e43dbd5801528",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/gnutls-3.8.14-1-x86_64.spk",
+	"download_size": 1239198,
+	"archive_sha256": "1a6fdc74617943150b8c42561fe90735df8093e70c8727716c2e43dbd5801528",
+	"reverse_depends": [
+		"networkmanager"
+	],
+	"file_count": 3,
+	"metadata_ok": true
+}

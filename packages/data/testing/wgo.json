@@ -1,0 +1,21 @@
+{
+	"name": "wgo",
+	"version": "0.7.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Watch Go files and rebuild or rerun on changes",
+	"license": "MIT",
+	"upstream_url": "https://github.com/bokwoon95/wgo",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 2593493,
+	"filename": "wgo-0.7.2-1-x86_64.spk",
+	"sha256": "1322c6acbda8c4be95242f77e0d5231c6e836b9ae7d14dca887a6881e99d42a0",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/wgo-0.7.2-1-x86_64.spk",
+	"download_size": 1126071,
+	"archive_sha256": "1322c6acbda8c4be95242f77e0d5231c6e836b9ae7d14dca887a6881e99d42a0",
+	"file_count": 2,
+	"metadata_ok": true
+}

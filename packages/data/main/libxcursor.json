@@ -1,0 +1,37 @@
+{
+	"name": "libxcursor",
+	"version": "1.2.3",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "X11 cursor management library",
+	"license": "MIT",
+	"upstream_url": "https://www.x.org/",
+	"depends": [
+		"glibc",
+		"libx11",
+		"libxfixes",
+		"libxrender"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf",
+		"xorgproto"
+	],
+	"installed_size": 272141,
+	"filename": "libxcursor-1.2.3-1-x86_64.spk",
+	"sha256": "706913c34ee2d28a8ff769255becb9209f9a61cc889a9a1c47c3e970fee5306d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxcursor-1.2.3-1-x86_64.spk",
+	"download_size": 120716,
+	"archive_sha256": "706913c34ee2d28a8ff769255becb9209f9a61cc889a9a1c47c3e970fee5306d",
+	"reverse_depends": [
+		"firefox",
+		"godot",
+		"gtk3",
+		"sdl3"
+	],
+	"file_count": 65,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/libxcursor/SPKBUILD"
+}

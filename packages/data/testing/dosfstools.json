@@ -1,0 +1,26 @@
+{
+	"name": "dosfstools",
+	"version": "4.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Create, check and label FAT filesystems",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://github.com/dosfstools/dosfstools",
+	"depends": [
+		"glibc"
+	],
+	"build_depends": [
+		"gcc",
+		"make"
+	],
+	"installed_size": 853062,
+	"filename": "dosfstools-4.2-1-x86_64.spk",
+	"sha256": "ddfa1f46910bfa791492ab8b6bdb4f4fe14c3876e3480da7a5f60cfdef712468",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.7/dosfstools-4.2-1-x86_64.spk",
+	"download_size": 289167,
+	"archive_sha256": "ddfa1f46910bfa791492ab8b6bdb4f4fe14c3876e3480da7a5f60cfdef712468",
+	"file_count": 19,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/core/dosfstools/SPKBUILD"
+}

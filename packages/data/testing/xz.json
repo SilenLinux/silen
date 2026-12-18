@@ -1,0 +1,30 @@
+{
+	"name": "xz",
+	"version": "5.8.5",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "XZ compression utilities",
+	"license": "0BSD AND GPL-2.0-or-later",
+	"upstream_url": "https://tukaani.org/xz/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 1179946,
+	"filename": "xz-5.8.5-1-x86_64.spk",
+	"sha256": "95c11665c4bd3a3af93934378110397c74ce984ee6a327041a68d247184b7c10",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/xz-5.8.5-1-x86_64.spk",
+	"download_size": 361164,
+	"archive_sha256": "95c11665c4bd3a3af93934378110397c74ce984ee6a327041a68d247184b7c10",
+	"reverse_depends": [
+		"ffmpeg",
+		"imagemagick",
+		"libarchive",
+		"libxmlb",
+		"lldb",
+		"ostree",
+		"zstd"
+	],
+	"file_count": 37,
+	"metadata_ok": true
+}

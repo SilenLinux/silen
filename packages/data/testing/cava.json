@@ -1,0 +1,29 @@
+{
+	"name": "cava",
+	"version": "1.0.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Console audio visualizer for ALSA",
+	"license": "MIT AND GPL-2.0-or-later",
+	"upstream_url": "https://github.com/karlstav/cava",
+	"depends": [
+		"glibc",
+		"ncurses",
+		"alsa-lib"
+	],
+	"build_depends": [
+		"gcc",
+		"binutils",
+		"make"
+	],
+	"installed_size": 1534306,
+	"filename": "cava-1.0.0-1-x86_64.spk",
+	"sha256": "91cb662cb1af96fe6bdaf0a7fd648a4c7c82f0a1e8972be9db595eaf0b763054",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/cava-1.0.0-1-x86_64.spk",
+	"download_size": 723480,
+	"archive_sha256": "91cb662cb1af96fe6bdaf0a7fd648a4c7c82f0a1e8972be9db595eaf0b763054",
+	"file_count": 5,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/cava/SPKBUILD"
+}

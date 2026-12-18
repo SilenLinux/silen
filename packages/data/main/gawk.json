@@ -1,0 +1,21 @@
+{
+	"name": "gawk",
+	"version": "5.4.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "GNU awk",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://www.gnu.org/software/gawk/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 5327795,
+	"filename": "gawk-5.4.1-1-x86_64.spk",
+	"sha256": "1ecbc054b219a19f31d20687e9db7a574ae38090fdf9f4c53b69e518036ad6d1",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/gawk-5.4.1-1-x86_64.spk",
+	"download_size": 1310153,
+	"archive_sha256": "1ecbc054b219a19f31d20687e9db7a574ae38090fdf9f4c53b69e518036ad6d1",
+	"file_count": 73,
+	"metadata_ok": true
+}

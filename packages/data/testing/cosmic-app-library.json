@@ -1,0 +1,27 @@
+{
+	"name": "cosmic-app-library",
+	"version": "1.12.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "COSMIC applications menu",
+	"license": "GPL-3.0-only",
+	"upstream_url": "https://github.com/pop-os/cosmic-app-library",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libxkbcommon",
+		"mesa",
+		"libglvnd",
+		"wayland"
+	],
+	"installed_size": 43699674,
+	"filename": "cosmic-app-library-1.12.0-1-x86_64.spk",
+	"sha256": "4cd62ebf3a1b1882c5e5c7df844fd6fb72f80ae6ff33234abdb950d7d67aa5dc",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-app-library-1.12.0-1-x86_64.spk",
+	"download_size": 13155928,
+	"archive_sha256": "4cd62ebf3a1b1882c5e5c7df844fd6fb72f80ae6ff33234abdb950d7d67aa5dc",
+	"file_count": 5,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/cosmic-app-library/SPKBUILD"
+}

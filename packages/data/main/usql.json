@@ -1,0 +1,21 @@
+{
+	"name": "usql",
+	"version": "0.21.6",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Universal command-line interface for SQL databases",
+	"license": "MIT",
+	"upstream_url": "https://github.com/xo/usql",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 216926044,
+	"filename": "usql-0.21.6-1-x86_64.spk",
+	"sha256": "3252fdeed89e8151ae6eb40a42fafaa4ddf00e2fa8162d180dea97a053fdaff8",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/usql-0.21.6-1-x86_64.spk",
+	"download_size": 65717717,
+	"archive_sha256": "3252fdeed89e8151ae6eb40a42fafaa4ddf00e2fa8162d180dea97a053fdaff8",
+	"file_count": 2,
+	"metadata_ok": true
+}

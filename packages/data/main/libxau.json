@@ -1,0 +1,34 @@
+{
+	"name": "libxau",
+	"version": "1.0.12",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "X11 authorization library",
+	"license": "MIT",
+	"upstream_url": "https://www.x.org/",
+	"depends": [
+		"glibc",
+		"xorgproto"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf",
+		"xorgproto"
+	],
+	"installed_size": 52255,
+	"filename": "libxau-1.0.12-2-x86_64.spk",
+	"sha256": "10bc4cadbc2142ccbc2b30be4d3961098e4bc6a12ee9cf9e0f05636db633ee6e",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.4/libxau-1.0.12-2-x86_64.spk",
+	"download_size": 22055,
+	"archive_sha256": "10bc4cadbc2142ccbc2b30be4d3961098e4bc6a12ee9cf9e0f05636db633ee6e",
+	"reverse_depends": [
+		"flatpak",
+		"libxcb",
+		"xwayland"
+	],
+	"file_count": 14,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/libxau/SPKBUILD"
+}

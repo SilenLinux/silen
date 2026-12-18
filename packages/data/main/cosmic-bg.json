@@ -1,0 +1,32 @@
+{
+	"name": "cosmic-bg",
+	"version": "1.12.0",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Wallpaper service for COSMIC Epoch",
+	"license": "MPL-2.0",
+	"upstream_url": "https://github.com/pop-os/cosmic-bg",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libxkbcommon",
+		"mesa",
+		"wayland"
+	],
+	"build_depends": [
+		"gcc",
+		"just",
+		"pkg-config",
+		"rust"
+	],
+	"installed_size": 15178747,
+	"filename": "cosmic-bg-1.12.0-2-x86_64.spk",
+	"sha256": "1e8298abdbe956f7838750746e7627f8fd2dfdc707ed7d216189b5506f6fda64",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-bg-1.12.0-2-x86_64.spk",
+	"download_size": 3752216,
+	"archive_sha256": "1e8298abdbe956f7838750746e7627f8fd2dfdc707ed7d216189b5506f6fda64",
+	"file_count": 5,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/cosmic-bg/SPKBUILD"
+}

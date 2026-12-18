@@ -1,0 +1,19 @@
+{
+	"name": "ytt",
+	"version": "0.56.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Template and overlay YAML configuration",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/carvel-dev/ytt",
+	"installed_size": 19150863,
+	"filename": "ytt-0.56.0-1-x86_64.spk",
+	"sha256": "6894ffdf02fcbfdd358c919b9dd5302cc6a0547c111c4318c53902c6890de9f3",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/ytt-0.56.0-1-x86_64.spk",
+	"download_size": 10184021,
+	"archive_sha256": "6894ffdf02fcbfdd358c919b9dd5302cc6a0547c111c4318c53902c6890de9f3",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/ytt/SPKBUILD"
+}

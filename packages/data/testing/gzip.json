@@ -1,0 +1,24 @@
+{
+	"name": "gzip",
+	"version": "1.15",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "GNU gzip",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://www.gnu.org/software/gzip/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 319699,
+	"filename": "gzip-1.15-1-x86_64.spk",
+	"sha256": "772b508726b651b35c330b7bd41b50834cdb2e4dd34bb9ffa821874d275bd6d1",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/gzip-1.15-1-x86_64.spk",
+	"download_size": 133234,
+	"archive_sha256": "772b508726b651b35c330b7bd41b50834cdb2e4dd34bb9ffa821874d275bd6d1",
+	"reverse_depends": [
+		"dracut"
+	],
+	"file_count": 26,
+	"metadata_ok": true
+}

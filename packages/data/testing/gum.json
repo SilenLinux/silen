@@ -1,0 +1,19 @@
+{
+	"name": "gum",
+	"version": "2.0.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Interactive prompts and formatting for shell scripts",
+	"license": "MIT",
+	"upstream_url": "https://github.com/charmbracelet/gum",
+	"installed_size": 14297905,
+	"filename": "gum-2.0.2-1-x86_64.spk",
+	"sha256": "9ce02c3e13963704c3012c258355c78a897b0c2eb9d96f3903ec87a34fff88a3",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/gum-2.0.2-1-x86_64.spk",
+	"download_size": 4964196,
+	"archive_sha256": "9ce02c3e13963704c3012c258355c78a897b0c2eb9d96f3903ec87a34fff88a3",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/gum/SPKBUILD"
+}

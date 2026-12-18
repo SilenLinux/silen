@@ -1,0 +1,18 @@
+{
+	"name": "dive",
+	"version": "0.13.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Explore Docker image layers and contents",
+	"license": "MIT",
+	"upstream_url": "https://github.com/wagoodman/dive",
+	"installed_size": 9864421,
+	"filename": "dive-0.13.1-1-x86_64.spk",
+	"sha256": "b8002bebab42f68d6bdae93f5af36b59e7a4649aeed785ec8c20ea8e7282c23d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/dive-0.13.1-1-x86_64.spk",
+	"download_size": 4033387,
+	"archive_sha256": "b8002bebab42f68d6bdae93f5af36b59e7a4649aeed785ec8c20ea8e7282c23d",
+	"file_count": 2,
+	"metadata_ok": true
+}

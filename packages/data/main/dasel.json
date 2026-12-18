@@ -1,0 +1,18 @@
+{
+	"name": "dasel",
+	"version": "3.12.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Query, modify and convert JSON, YAML, TOML and CSV",
+	"license": "MIT",
+	"upstream_url": "https://github.com/TomWright/dasel",
+	"installed_size": 12895435,
+	"filename": "dasel-3.12.1-1-x86_64.spk",
+	"sha256": "3eb3151bdcefdee1c59de7364e277a21a5f6fe77be610ba000019d5cb4604530",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/dasel-3.12.1-1-x86_64.spk",
+	"download_size": 5100731,
+	"archive_sha256": "3eb3151bdcefdee1c59de7364e277a21a5f6fe77be610ba000019d5cb4604530",
+	"file_count": 2,
+	"metadata_ok": true
+}

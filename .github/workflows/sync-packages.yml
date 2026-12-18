@@ -1,0 +1,55 @@
+name: Sync package database
+
+on:
+  schedule:
+    # Regenerate the package database every 6 hours so newly published
+    # packages appear without manual website edits.
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+  repository_dispatch:
+    types: [packages-published]
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout website repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ github.token }}
+
+      - name: Checkout Silen packages repository (for SPKBUILD recipe links)
+        uses: actions/checkout@v4
+        with:
+          repository: SilenLinux/packages
+          ref: main
+          path: packages-repo
+          fetch-depth: 0
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '>=1.27'
+
+      - name: Generate package metadata
+        run: |
+          go run ./scripts/gen-packages.go -recipes packages-repo
+        env:
+          # No secrets are needed: only public, signed repository indexes are read.
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Commit and push regenerated metadata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add packages/data
+          if git diff --cached --quiet; then
+            echo "No package metadata changes."
+            exit 0
+          fi
+          git commit -m "Sync package database from signed repository index" >/dev/null
+          git push

@@ -1,0 +1,19 @@
+{
+	"name": "d2",
+	"version": "0.11.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Text-based diagram renderer",
+	"license": "MPL-2.0",
+	"upstream_url": "https://github.com/terrastruct/d2",
+	"installed_size": 47253712,
+	"filename": "d2-0.11.0-1-x86_64.spk",
+	"sha256": "4b40640930e74f3a764b23cc86f01309a01fbe8e59afb86fdeb85b926ead9f14",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/d2-0.11.0-1-x86_64.spk",
+	"download_size": 20630191,
+	"archive_sha256": "4b40640930e74f3a764b23cc86f01309a01fbe8e59afb86fdeb85b926ead9f14",
+	"file_count": 4,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/d2/SPKBUILD"
+}

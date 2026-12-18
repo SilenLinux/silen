@@ -1,0 +1,28 @@
+{
+	"name": "libxrandr",
+	"version": "1.5.5",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "libXrandr X11 library or utility",
+	"license": "MIT",
+	"upstream_url": "https://www.x.org/",
+	"depends": [
+		"glibc",
+		"libxrender",
+		"libxext"
+	],
+	"installed_size": 70329,
+	"filename": "libxrandr-1.5.5-1-x86_64.spk",
+	"sha256": "81af91bcd118e158e7c087f88499a2c6b2d035cf1b83c6b839d42eda9d04e499",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxrandr-1.5.5-1-x86_64.spk",
+	"download_size": 28053,
+	"archive_sha256": "81af91bcd118e158e7c087f88499a2c6b2d035cf1b83c6b839d42eda9d04e499",
+	"reverse_depends": [
+		"firefox",
+		"gtk3",
+		"sdl3"
+	],
+	"file_count": 17,
+	"metadata_ok": true
+}

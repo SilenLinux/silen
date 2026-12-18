@@ -1,0 +1,24 @@
+{
+	"name": "glibc-locale",
+	"version": "2.44",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "GNU C library locale data",
+	"license": "LGPL-2.1-or-later",
+	"upstream_url": "https://www.gnu.org/software/libc/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 377803,
+	"filename": "glibc-locale-2.44-1-x86_64.spk",
+	"sha256": "fde030c82a1e1ad62abbcd6d2deabb54ca442703e62bb54cc08d30200e3e8a52",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/glibc-locale-2.44-1-x86_64.spk",
+	"download_size": 72139,
+	"archive_sha256": "fde030c82a1e1ad62abbcd6d2deabb54ca442703e62bb54cc08d30200e3e8a52",
+	"reverse_depends": [
+		"tmux"
+	],
+	"file_count": 13,
+	"metadata_ok": true
+}

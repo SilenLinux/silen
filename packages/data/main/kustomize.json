@@ -1,0 +1,23 @@
+{
+	"name": "kustomize",
+	"version": "5.8.3",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Customize Kubernetes manifests using overlays",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/kubernetes-sigs/kustomize",
+	"depends": [
+		"git",
+		"ca-certificates"
+	],
+	"installed_size": 13454589,
+	"filename": "kustomize-5.8.3-1-x86_64.spk",
+	"sha256": "a39ec88d56ada47e95b05c4b6f605c97ab656b653f72e54e444d0a0a44ee6833",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/kustomize-5.8.3-1-x86_64.spk",
+	"download_size": 5116018,
+	"archive_sha256": "a39ec88d56ada47e95b05c4b6f605c97ab656b653f72e54e444d0a0a44ee6833",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/kustomize/SPKBUILD"
+}

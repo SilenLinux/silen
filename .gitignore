@@ -1,0 +1,6 @@
+# Generated package database build artifacts (intermediate cache, not served to the website)
+packages/data/cache/
+packages/data/*/files/
+
+# Go module cache
+vendor/

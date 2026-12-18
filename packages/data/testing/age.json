@@ -1,0 +1,25 @@
+{
+	"name": "age",
+	"version": "1.4.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "age upstream package (preview)",
+	"license": "BSD-3-Clause",
+	"upstream_url": "https://github.com/FiloSottile/age",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates"
+	],
+	"installed_size": 11074844,
+	"filename": "age-1.4.0-1-x86_64.spk",
+	"sha256": "5a007d55dddd18175904437825ce16791334c65411a5b311fec31196b4f0b242",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/age-1.4.0-1-x86_64.spk",
+	"download_size": 6511461,
+	"archive_sha256": "5a007d55dddd18175904437825ce16791334c65411a5b311fec31196b4f0b242",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/age/SPKBUILD"
+}

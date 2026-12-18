@@ -1,0 +1,21 @@
+{
+	"name": "checkmake",
+	"version": "0.3.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Lint and validate Makefiles",
+	"license": "MIT",
+	"upstream_url": "https://github.com/checkmake/checkmake",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 7764670,
+	"filename": "checkmake-0.3.2-1-x86_64.spk",
+	"sha256": "b7a7b5c658bfe108d1b38bc5f8ac9976fa740efe7db3e407dcccb32098ca1f23",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/checkmake-0.3.2-1-x86_64.spk",
+	"download_size": 4178893,
+	"archive_sha256": "b7a7b5c658bfe108d1b38bc5f8ac9976fa740efe7db3e407dcccb32098ca1f23",
+	"file_count": 2,
+	"metadata_ok": true
+}

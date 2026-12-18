@@ -1,0 +1,31 @@
+{
+	"name": "libxcb",
+	"version": "1.17.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "libxcb X11 library or utility",
+	"license": "MIT",
+	"upstream_url": "https://www.x.org/",
+	"depends": [
+		"glibc",
+		"libxau",
+		"libxdmcp"
+	],
+	"installed_size": 2929798,
+	"filename": "libxcb-1.17.0-1-x86_64.spk",
+	"sha256": "03ba1b29a785783c80b1edbf3ffb113cfefbf3067793b18f9480548b3e82974e",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxcb-1.17.0-1-x86_64.spk",
+	"download_size": 569461,
+	"archive_sha256": "03ba1b29a785783c80b1edbf3ffb113cfefbf3067793b18f9480548b3e82974e",
+	"reverse_depends": [
+		"cairo",
+		"firefox",
+		"jless",
+		"libx11",
+		"libxkbcommon",
+		"mesa"
+	],
+	"file_count": 2339,
+	"metadata_ok": true
+}

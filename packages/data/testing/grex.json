@@ -1,0 +1,19 @@
+{
+	"name": "grex",
+	"version": "1.4.6",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Generate regular expressions from example strings",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/pemistahl/grex",
+	"installed_size": 4039157,
+	"filename": "grex-1.4.6-1-x86_64.spk",
+	"sha256": "2ef70dfa52e785edf41dc123a9b192f031e707063a09952145874080ef91116f",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/grex-1.4.6-1-x86_64.spk",
+	"download_size": 1345600,
+	"archive_sha256": "2ef70dfa52e785edf41dc123a9b192f031e707063a09952145874080ef91116f",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/grex/SPKBUILD"
+}

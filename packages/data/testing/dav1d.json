@@ -1,0 +1,25 @@
+{
+	"name": "dav1d",
+	"version": "1.5.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "AV1 decoder",
+	"license": "BSD-2-Clause",
+	"upstream_url": "https://www.videolan.org/projects/dav1d.html",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 910029,
+	"filename": "dav1d-1.5.1-1-x86_64.spk",
+	"sha256": "f40bb0196f99ff59b7f1ffd4fdbef0741adff5cafdd0e6e2410bbe6c82f4127b",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/dav1d-1.5.1-1-x86_64.spk",
+	"download_size": 464980,
+	"archive_sha256": "f40bb0196f99ff59b7f1ffd4fdbef0741adff5cafdd0e6e2410bbe6c82f4127b",
+	"reverse_depends": [
+		"cosmic-settings"
+	],
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/dav1d/SPKBUILD"
+}

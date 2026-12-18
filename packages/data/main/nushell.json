@@ -1,0 +1,18 @@
+{
+	"name": "nushell",
+	"version": "0.117.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Cross-platform shell with structured data pipelines",
+	"license": "MIT",
+	"upstream_url": "https://github.com/nushell/nushell",
+	"installed_size": 86794614,
+	"filename": "nushell-0.117.0-1-x86_64.spk",
+	"sha256": "2ca0b01b73b9024e8d6eced5ce90c3135e3f47e49bb1ff0887d1f1dc13d913db",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/nushell-0.117.0-1-x86_64.spk",
+	"download_size": 24604323,
+	"archive_sha256": "2ca0b01b73b9024e8d6eced5ce90c3135e3f47e49bb1ff0887d1f1dc13d913db",
+	"file_count": 2,
+	"metadata_ok": true
+}

@@ -1,0 +1,22 @@
+{
+	"name": "croc",
+	"version": "11.7.3",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Transfer files between computers with a shared code",
+	"license": "MIT",
+	"upstream_url": "https://github.com/schollz/croc",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 25034118,
+	"filename": "croc-11.7.3-1-x86_64.spk",
+	"sha256": "547159a49fd69c575f0728f351ed7246352eb0221a4edf6a82f4d38d9420687d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/croc-11.7.3-1-x86_64.spk",
+	"download_size": 9878880,
+	"archive_sha256": "547159a49fd69c575f0728f351ed7246352eb0221a4edf6a82f4d38d9420687d",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/croc/SPKBUILD"
+}

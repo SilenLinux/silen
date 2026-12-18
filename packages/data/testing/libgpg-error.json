@@ -1,0 +1,35 @@
+{
+	"name": "libgpg-error",
+	"version": "1.62",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Common error library for GnuPG",
+	"license": "LGPL-2.1-or-later",
+	"upstream_url": "https://gnupg.org/",
+	"depends": [
+		"glibc"
+	],
+	"build_depends": [
+		"gcc",
+		"make"
+	],
+	"installed_size": 1242898,
+	"filename": "libgpg-error-1.62-1-x86_64.spk",
+	"sha256": "2b97d4fbbeea5188663b585de7f51be032d38cbb263bf1d7fe0bbe813576f613",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/libgpg-error-1.62-1-x86_64.spk",
+	"download_size": 470819,
+	"archive_sha256": "2b97d4fbbeea5188663b585de7f51be032d38cbb263bf1d7fe0bbe813576f613",
+	"reverse_depends": [
+		"gnupg",
+		"gpgme",
+		"libassuan",
+		"libgcrypt",
+		"libksba",
+		"ostree",
+		"pinentry"
+	],
+	"file_count": 17,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/libgpg-error/SPKBUILD"
+}

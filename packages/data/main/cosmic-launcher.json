@@ -1,0 +1,28 @@
+{
+	"name": "cosmic-launcher",
+	"version": "1.12.0",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "COSMIC application launcher",
+	"license": "GPL-3.0-only",
+	"upstream_url": "https://github.com/pop-os/cosmic-launcher",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libxkbcommon",
+		"mesa",
+		"libglvnd",
+		"wayland",
+		"pop-launcher"
+	],
+	"installed_size": 42002784,
+	"filename": "cosmic-launcher-1.12.0-2-x86_64.spk",
+	"sha256": "ea71b69d5a1897ffd95aa69822fc0a42fd91ec5f28011ae5ac0b65b71bc7e219",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-launcher-1.12.0-2-x86_64.spk",
+	"download_size": 12591258,
+	"archive_sha256": "ea71b69d5a1897ffd95aa69822fc0a42fd91ec5f28011ae5ac0b65b71bc7e219",
+	"file_count": 5,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/cosmic-launcher/SPKBUILD"
+}

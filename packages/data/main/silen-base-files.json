@@ -1,0 +1,22 @@
+{
+	"name": "silen-base-files",
+	"version": "2026.12.12",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Silen base filesystem and configuration",
+	"license": "NOASSERTION",
+	"upstream_url": "https://github.com/SilenLinux/SilenLinux",
+	"depends": [
+		"glibc",
+		"systemd"
+	],
+	"installed_size": 18821814,
+	"filename": "silen-base-files-2026.12.12-2-x86_64.spk",
+	"sha256": "e1d1ee0cc3cc9e735b959fe9d5938651ee5df9644d346951289415701878f61b",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/silen-base-files-2026.12.12-2-x86_64.spk",
+	"download_size": 7433377,
+	"archive_sha256": "e1d1ee0cc3cc9e735b959fe9d5938651ee5df9644d346951289415701878f61b",
+	"file_count": 22,
+	"metadata_ok": true
+}

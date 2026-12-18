@@ -1,0 +1,19 @@
+{
+	"name": "syncthing",
+	"version": "2.2.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Continuous file synchronization program",
+	"license": "MPL-2.0",
+	"upstream_url": "https://github.com/syncthing/syncthing",
+	"installed_size": 35391394,
+	"filename": "syncthing-2.2.0-1-x86_64.spk",
+	"sha256": "250916f80be7262be4489b1a8e22539c1601bc2e00b7f87141a57041567abbb9",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/syncthing-2.2.0-1-x86_64.spk",
+	"download_size": 14497358,
+	"archive_sha256": "250916f80be7262be4489b1a8e22539c1601bc2e00b7f87141a57041567abbb9",
+	"file_count": 6,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/syncthing/SPKBUILD"
+}

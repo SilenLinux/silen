@@ -1,0 +1,33 @@
+{
+	"name": "libassuan",
+	"version": "3.0.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "GnuPG inter-process communication library",
+	"license": "LGPL-2.1-or-later",
+	"upstream_url": "https://gnupg.org/",
+	"depends": [
+		"glibc",
+		"libgpg-error"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf"
+	],
+	"installed_size": 652381,
+	"filename": "libassuan-3.0.2-1-x86_64.spk",
+	"sha256": "77df3d524308ef3f588f5ae60eb28ba8a9e7c9f5eb0bba1e750b2feeaaef79ef",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/libassuan-3.0.2-1-x86_64.spk",
+	"download_size": 244613,
+	"archive_sha256": "77df3d524308ef3f588f5ae60eb28ba8a9e7c9f5eb0bba1e750b2feeaaef79ef",
+	"reverse_depends": [
+		"gnupg",
+		"gpgme",
+		"pinentry"
+	],
+	"file_count": 6,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/libassuan/SPKBUILD"
+}

@@ -1,0 +1,43 @@
+{
+	"name": "cosmic-comp",
+	"version": "1.12.0",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Wayland compositor for COSMIC Epoch",
+	"license": "GPL-3.0-only",
+	"upstream_url": "https://github.com/pop-os/cosmic-comp",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libinput",
+		"libseat",
+		"libxkbcommon",
+		"libdisplay-info",
+		"mesa",
+		"libglvnd",
+		"wayland",
+		"libdrm",
+		"pixman",
+		"systemd",
+		"xwayland"
+	],
+	"build_depends": [
+		"gcc",
+		"rust",
+		"clang",
+		"pkg-config"
+	],
+	"installed_size": 49868208,
+	"filename": "cosmic-comp-1.12.0-2-x86_64.spk",
+	"sha256": "8303b5c9d40c7fa4ecb65e1d108c0657b99ab3db7c2e6b1d46fab1e3bb1a1f7f",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-comp-1.12.0-2-x86_64.spk",
+	"download_size": 14701207,
+	"archive_sha256": "8303b5c9d40c7fa4ecb65e1d108c0657b99ab3db7c2e6b1d46fab1e3bb1a1f7f",
+	"reverse_depends": [
+		"cosmic-session"
+	],
+	"file_count": 4,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/cosmic-comp/SPKBUILD"
+}

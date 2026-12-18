@@ -1,0 +1,39 @@
+{
+	"name": "wayland",
+	"version": "1.26.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Wayland client, server, cursor and EGL libraries",
+	"license": "MIT",
+	"upstream_url": "https://wayland.freedesktop.org/",
+	"depends": [
+		"glibc",
+		"libffi"
+	],
+	"installed_size": 275628,
+	"filename": "wayland-1.26.0-1-x86_64.spk",
+	"sha256": "e87872f96c052f79fcd4b04dda7df1dd257f16574a51488dbfb40c7ae633365b",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/wayland-1.26.0-1-x86_64.spk",
+	"download_size": 83028,
+	"archive_sha256": "e87872f96c052f79fcd4b04dda7df1dd257f16574a51488dbfb40c7ae633365b",
+	"reverse_depends": [
+		"appstream",
+		"cosmic-app-library",
+		"cosmic-bg",
+		"cosmic-comp",
+		"cosmic-launcher",
+		"cosmic-notifications",
+		"cosmic-panel",
+		"cosmic-term",
+		"cosmic-workspaces",
+		"flatpak",
+		"gtk3",
+		"mesa",
+		"sdl3",
+		"xwayland"
+	],
+	"file_count": 5,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/wayland/SPKBUILD"
+}

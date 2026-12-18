@@ -1,0 +1,29 @@
+{
+	"name": "curl",
+	"version": "8.24.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Command line URL transfer tool",
+	"license": "curl",
+	"upstream_url": "https://curl.se/",
+	"depends": [
+		"glibc",
+		"openssl"
+	],
+	"installed_size": 5323094,
+	"filename": "curl-8.24.0-1-x86_64.spk",
+	"sha256": "1093a396f61c02d0648933984173403fad34b2e563c92fba7abc880862b11064",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/curl-8.24.0-1-x86_64.spk",
+	"download_size": 1418408,
+	"archive_sha256": "1093a396f61c02d0648933984173403fad34b2e563c92fba7abc880862b11064",
+	"reverse_depends": [
+		"appstream",
+		"flatpak",
+		"git",
+		"networkmanager",
+		"ostree"
+	],
+	"file_count": 537,
+	"metadata_ok": true
+}

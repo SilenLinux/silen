@@ -1,0 +1,49 @@
+{
+	"name": "xwayland",
+	"version": "24.1.15",
+	"release": 3,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "X11 server for Wayland sessions",
+	"license": "MIT",
+	"upstream_url": "https://www.x.org/",
+	"depends": [
+		"glibc",
+		"libdrm",
+		"libei",
+		"libepoxy",
+		"libfontenc",
+		"libglvnd",
+		"libxau",
+		"libxcvt",
+		"libxfont2",
+		"libxshmfence",
+		"mesa",
+		"openssl",
+		"pixman",
+		"wayland",
+		"xkbcomp",
+		"xkeyboard-config"
+	],
+	"build_depends": [
+		"gcc",
+		"meson",
+		"ninja",
+		"pkg-config",
+		"python",
+		"wayland-protocols",
+		"xorgproto"
+	],
+	"installed_size": 3155553,
+	"filename": "xwayland-24.1.15-3-x86_64.spk",
+	"sha256": "b0f6250f8d4ebd960e35d0bb27578520580b1e79da571829db288e6cb1e870ec",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/xwayland-24.1.15-3-x86_64.spk",
+	"download_size": 1478458,
+	"archive_sha256": "b0f6250f8d4ebd960e35d0bb27578520580b1e79da571829db288e6cb1e870ec",
+	"reverse_depends": [
+		"cosmic-comp"
+	],
+	"file_count": 6,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/xwayland/SPKBUILD"
+}

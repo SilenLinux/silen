@@ -1,0 +1,33 @@
+{
+	"name": "networkmanager",
+	"version": "1.58.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Network management daemon",
+	"license": "LGPL-2.1-or-later",
+	"upstream_url": "https://networkmanager.dev/",
+	"depends": [
+		"curl",
+		"dbus",
+		"glib",
+		"glibc",
+		"gnutls",
+		"libndp",
+		"libnl",
+		"newt",
+		"popt",
+		"readline",
+		"slang",
+		"systemd",
+		"wpa_supplicant"
+	],
+	"installed_size": 20703114,
+	"filename": "networkmanager-1.58.1-1-x86_64.spk",
+	"sha256": "aba10e308a6a3a3eb001acfb6eeadb68fb7ac84495a42f67f7e47449d0b74f6c",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/networkmanager-1.58.1-1-x86_64.spk",
+	"download_size": 5896808,
+	"archive_sha256": "aba10e308a6a3a3eb001acfb6eeadb68fb7ac84495a42f67f7e47449d0b74f6c",
+	"file_count": 151,
+	"metadata_ok": true
+}

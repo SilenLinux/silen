@@ -1,0 +1,28 @@
+{
+	"name": "bun",
+	"version": "1.4.5",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Fast JavaScript runtime, bundler, test runner and package manager",
+	"license": "MIT",
+	"upstream_url": "https://github.com/oven-sh/bun",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates"
+	],
+	"build_depends": [
+		"libarchive"
+	],
+	"installed_size": 107409730,
+	"filename": "bun-1.4.5-1-x86_64.spk",
+	"sha256": "61485ddeff2c357a8c9050722dc9d2c460e105b0897217c3542ef0c55d116c71",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/bun-1.4.5-1-x86_64.spk",
+	"download_size": 50863033,
+	"archive_sha256": "61485ddeff2c357a8c9050722dc9d2c460e105b0897217c3542ef0c55d116c71",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/bun/SPKBUILD"
+}

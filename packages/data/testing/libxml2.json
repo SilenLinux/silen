@@ -1,0 +1,35 @@
+{
+	"name": "libxml2",
+	"version": "2.15.4",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "XML parser library and command-line tools",
+	"license": "MIT",
+	"upstream_url": "https://gnome.pages.gitlab.gnome.org/libxml2/",
+	"depends": [
+		"glibc"
+	],
+	"build_depends": [
+		"gcc",
+		"make"
+	],
+	"installed_size": 5472177,
+	"filename": "libxml2-2.15.4-1-x86_64.spk",
+	"sha256": "e815645bf43ef5de9e60c2aeaaa5fe1df5b1809752a6b68d436e7020b29bc5c3",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/libxml2-2.15.4-1-x86_64.spk",
+	"download_size": 2425753,
+	"archive_sha256": "e815645bf43ef5de9e60c2aeaaa5fe1df5b1809752a6b68d436e7020b29bc5c3",
+	"reverse_depends": [
+		"appstream",
+		"aria2",
+		"at-spi2-core",
+		"flatpak",
+		"gettext",
+		"imagemagick",
+		"libarchive"
+	],
+	"file_count": 54,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/libxml2/SPKBUILD"
+}

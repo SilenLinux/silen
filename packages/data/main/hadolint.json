@@ -1,0 +1,21 @@
+{
+	"name": "hadolint",
+	"version": "2.16.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Dockerfile linter with ShellCheck integration",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://github.com/hadolint/hadolint",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 56700749,
+	"filename": "hadolint-2.16.1-1-x86_64.spk",
+	"sha256": "b5b4caad711c7901f4e3db651f798df24a05e1ee3dd5ea2a32e68970fbdb60c2",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/hadolint-2.16.1-1-x86_64.spk",
+	"download_size": 10927972,
+	"archive_sha256": "b5b4caad711c7901f4e3db651f798df24a05e1ee3dd5ea2a32e68970fbdb60c2",
+	"file_count": 2,
+	"metadata_ok": true
+}

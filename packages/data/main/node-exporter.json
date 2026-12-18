@@ -1,0 +1,19 @@
+{
+	"name": "node-exporter",
+	"version": "1.13.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Export host system metrics for Prometheus",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/prometheus/node_exporter",
+	"installed_size": 25541359,
+	"filename": "node-exporter-1.13.1-1-x86_64.spk",
+	"sha256": "e0be33578269349a08a2a30314404d8c3859b1edffdc058dd75acf45ccf220ab",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/node-exporter-1.13.1-1-x86_64.spk",
+	"download_size": 13409141,
+	"archive_sha256": "e0be33578269349a08a2a30314404d8c3859b1edffdc058dd75acf45ccf220ab",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/node-exporter/SPKBUILD"
+}

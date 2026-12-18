@@ -1,0 +1,22 @@
+{
+	"name": "stern",
+	"version": "1.35.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Tail Kubernetes logs across pods and containers",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/stern/stern",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 49872125,
+	"filename": "stern-1.35.0-1-x86_64.spk",
+	"sha256": "c69f7d3653546bd9ed3d58528240fa1554e8c6416ffba22e42212d647e821ba1",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/stern-1.35.0-1-x86_64.spk",
+	"download_size": 13600827,
+	"archive_sha256": "c69f7d3653546bd9ed3d58528240fa1554e8c6416ffba22e42212d647e821ba1",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/stern/SPKBUILD"
+}

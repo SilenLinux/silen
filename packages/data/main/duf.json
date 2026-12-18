@@ -1,0 +1,25 @@
+{
+	"name": "duf",
+	"version": "0.9.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "duf upstream package (preview)",
+	"license": "MIT",
+	"upstream_url": "https://github.com/muesli/duf",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates"
+	],
+	"installed_size": 3129528,
+	"filename": "duf-0.9.1-1-x86_64.spk",
+	"sha256": "e460b1208104b8df2e66aa93427c4756abffbf64a666defc7761a3db77c48904",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/duf-0.9.1-1-x86_64.spk",
+	"download_size": 1280958,
+	"archive_sha256": "e460b1208104b8df2e66aa93427c4756abffbf64a666defc7761a3db77c48904",
+	"file_count": 1,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/duf/SPKBUILD"
+}

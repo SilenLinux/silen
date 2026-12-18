@@ -1,0 +1,19 @@
+{
+	"name": "difftastic",
+	"version": "0.72.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Syntax-aware diff viewer",
+	"license": "MIT",
+	"upstream_url": "https://github.com/Wilfred/difftastic",
+	"installed_size": 91038116,
+	"filename": "difftastic-0.72.0-1-x86_64.spk",
+	"sha256": "aa31a1e46fd1c32eb77cade8a81978d5c4e86120dd4aedb27dd09e914b0a6b4a",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/difftastic-0.72.0-1-x86_64.spk",
+	"download_size": 9245988,
+	"archive_sha256": "aa31a1e46fd1c32eb77cade8a81978d5c4e86120dd4aedb27dd09e914b0a6b4a",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/difftastic/SPKBUILD"
+}

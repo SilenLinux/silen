@@ -1,0 +1,28 @@
+{
+	"name": "libcap",
+	"version": "2.78",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "libcap for the desktop portal",
+	"license": "BSD-3-Clause OR GPL-2.0-only",
+	"upstream_url": "https://sites.google.com/site/fullycapable/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 98830,
+	"filename": "libcap-2.78-1-x86_64.spk",
+	"sha256": "2b182971736a43e513eda17072eacbdeb12d9ec92c8ddd2e6859af00600c02f7",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/libcap-2.78-1-x86_64.spk",
+	"download_size": 39703,
+	"archive_sha256": "2b182971736a43e513eda17072eacbdeb12d9ec92c8ddd2e6859af00600c02f7",
+	"reverse_depends": [
+		"bubblewrap",
+		"flatpak",
+		"libpulse",
+		"rtkit",
+		"systemd"
+	],
+	"file_count": 3,
+	"metadata_ok": true
+}

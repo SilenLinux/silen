@@ -1,0 +1,21 @@
+{
+	"name": "websocat",
+	"version": "1.14.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Command-line WebSocket client and server",
+	"license": "MIT",
+	"upstream_url": "https://github.com/vi/websocat",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 7934471,
+	"filename": "websocat-1.14.2-1-x86_64.spk",
+	"sha256": "38f1255da2581a41f1edc9ea37b46cba80f6c7a937d7c10fd6ccc451ca54717e",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/websocat-1.14.2-1-x86_64.spk",
+	"download_size": 3206010,
+	"archive_sha256": "38f1255da2581a41f1edc9ea37b46cba80f6c7a937d7c10fd6ccc451ca54717e",
+	"file_count": 2,
+	"metadata_ok": true
+}

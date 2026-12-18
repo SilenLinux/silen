@@ -1,0 +1,25 @@
+{
+	"name": "sed",
+	"version": "4.10",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "GNU stream editor",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://www.gnu.org/software/sed/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 442154,
+	"filename": "sed-4.10-1-x86_64.spk",
+	"sha256": "d168a7ffb6d0d25478cd00ddd44d31948f613b180242e1a756e96eb2cab8c953",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/sed-4.10-1-x86_64.spk",
+	"download_size": 177407,
+	"archive_sha256": "d168a7ffb6d0d25478cd00ddd44d31948f613b180242e1a756e96eb2cab8c953",
+	"reverse_depends": [
+		"dracut",
+		"unzip"
+	],
+	"file_count": 3,
+	"metadata_ok": true
+}

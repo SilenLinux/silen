@@ -1,0 +1,32 @@
+{
+	"name": "aria2",
+	"version": "1.37.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "aria2 upstream package (preview)",
+	"license": "GPL-2.0-or-later",
+	"upstream_url": "https://aria2.github.io/",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"openssl",
+		"libxml2",
+		"zlib"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf"
+	],
+	"installed_size": 92437439,
+	"filename": "aria2-1.37.0-1-x86_64.spk",
+	"sha256": "b3586b4f4d9220b4dbab3e0bebefea9a4acc851a6c36b0b760e0c2d09bff6316",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/aria2-1.37.0-1-x86_64.spk",
+	"download_size": 34812227,
+	"archive_sha256": "b3586b4f4d9220b4dbab3e0bebefea9a4acc851a6c36b0b760e0c2d09bff6316",
+	"file_count": 59,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/aria2/SPKBUILD"
+}

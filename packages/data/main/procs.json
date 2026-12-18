@@ -1,0 +1,22 @@
+{
+	"name": "procs",
+	"version": "0.14.12",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "List and inspect processes in the terminal",
+	"license": "MIT",
+	"upstream_url": "https://github.com/dalance/procs",
+	"build_depends": [
+		"libarchive"
+	],
+	"installed_size": 6812081,
+	"filename": "procs-0.14.12-1-x86_64.spk",
+	"sha256": "4172d18e10fdba29588828b4246be6ab4bfa75e5fcc1992be3555373f5463b8c",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/procs-0.14.12-1-x86_64.spk",
+	"download_size": 2525717,
+	"archive_sha256": "4172d18e10fdba29588828b4246be6ab4bfa75e5fcc1992be3555373f5463b8c",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/procs/SPKBUILD"
+}

@@ -1,0 +1,36 @@
+{
+	"name": "alsa-lib",
+	"version": "1.2.16.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "ALSA userspace audio libraries",
+	"license": "LGPL-2.1-or-later",
+	"upstream_url": "https://www.alsa-project.org/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 2363043,
+	"filename": "alsa-lib-1.2.16.1-1-x86_64.spk",
+	"sha256": "aaecdba3eef1b29ccbdb3d992279f2b7870fb3d9a6f49f8b30ace1a9b7bee417",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/alsa-lib-1.2.16.1-1-x86_64.spk",
+	"download_size": 818907,
+	"archive_sha256": "aaecdba3eef1b29ccbdb3d992279f2b7870fb3d9a6f49f8b30ace1a9b7bee417",
+	"reverse_depends": [
+		"alsa-utils",
+		"cava",
+		"cmus",
+		"firefox",
+		"godot",
+		"gst-plugins-base",
+		"jdk21",
+		"jdk25",
+		"pipewire",
+		"raylib",
+		"sdl3",
+		"silen-live-audio"
+	],
+	"file_count": 135,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/alsa-lib/SPKBUILD"
+}

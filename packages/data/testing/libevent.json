@@ -1,0 +1,31 @@
+{
+	"name": "libevent",
+	"version": "2.1.13",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Event notification and asynchronous I/O libraries",
+	"license": "BSD-3-Clause",
+	"upstream_url": "https://libevent.org/",
+	"depends": [
+		"glibc",
+		"openssl"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf"
+	],
+	"installed_size": 3009150,
+	"filename": "libevent-2.1.13-1-x86_64.spk",
+	"sha256": "15d4ef66eb776f8df5dd3d5c23d3a3eaafbf922ca675689b4bfdce7df11b595d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/libevent-2.1.13-1-x86_64.spk",
+	"download_size": 903478,
+	"archive_sha256": "15d4ef66eb776f8df5dd3d5c23d3a3eaafbf922ca675689b4bfdce7df11b595d",
+	"reverse_depends": [
+		"tmux"
+	],
+	"file_count": 47,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/libevent/SPKBUILD"
+}

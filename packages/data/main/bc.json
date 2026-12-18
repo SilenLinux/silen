@@ -1,0 +1,26 @@
+{
+	"name": "bc",
+	"version": "1.08.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "GNU arbitrary-precision calculators bc and dc",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://www.gnu.org/software/bc/",
+	"depends": [
+		"glibc"
+	],
+	"build_depends": [
+		"gcc",
+		"make"
+	],
+	"installed_size": 565904,
+	"filename": "bc-1.08.2-1-x86_64.spk",
+	"sha256": "98e6fabfb0d44e522e8b79d72ec6565049320f77a594ece6e0144d33786b5116",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.3/bc-1.08.2-1-x86_64.spk",
+	"download_size": 232312,
+	"archive_sha256": "98e6fabfb0d44e522e8b79d72ec6565049320f77a594ece6e0144d33786b5116",
+	"file_count": 5,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/bc/SPKBUILD"
+}

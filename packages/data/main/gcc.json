@@ -1,0 +1,30 @@
+{
+	"name": "gcc",
+	"version": "16.2.0",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Native Silen GNU C and C++ compiler and standard library headers",
+	"license": "GPL-3.0-or-later WITH GCC-exception-3.1",
+	"upstream_url": "https://gcc.gnu.org/",
+	"depends": [
+		"binutils",
+		"glibc-devel",
+		"libatomic",
+		"libgcc",
+		"libstdc++",
+		"linux-headers"
+	],
+	"installed_size": 297328990,
+	"filename": "gcc-16.2.0-2-x86_64.spk",
+	"sha256": "f9bf977e378ba4e8bb8f7b4f1dc347692c2ab270a068426e4053dfd46c245444",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/gcc-16.2.0-2-x86_64.spk",
+	"download_size": 101841824,
+	"archive_sha256": "f9bf977e378ba4e8bb8f7b4f1dc347692c2ab270a068426e4053dfd46c245444",
+	"reverse_depends": [
+		"clang",
+		"g++"
+	],
+	"file_count": 1675,
+	"metadata_ok": true
+}

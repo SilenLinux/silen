@@ -1,0 +1,18 @@
+{
+	"name": "cosign",
+	"version": "3.1.6",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Container signing, verification and attestation tool",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/sigstore/cosign",
+	"installed_size": 147155171,
+	"filename": "cosign-3.1.6-1-x86_64.spk",
+	"sha256": "996d8f4de21e54ff155eb479bd150ea9ea2c3fb8e09f2e9a3899d520f57209c5",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cosign-3.1.6-1-x86_64.spk",
+	"download_size": 59768168,
+	"archive_sha256": "996d8f4de21e54ff155eb479bd150ea9ea2c3fb8e09f2e9a3899d520f57209c5",
+	"file_count": 2,
+	"metadata_ok": true
+}

@@ -1,0 +1,30 @@
+{
+	"name": "zstd",
+	"version": "1.6.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Zstandard compression tools",
+	"license": "BSD-3-Clause OR GPL-2.0-only",
+	"upstream_url": "https://facebook.github.io/zstd/",
+	"depends": [
+		"glibc",
+		"xz"
+	],
+	"installed_size": 2639611,
+	"filename": "zstd-1.6.0-1-x86_64.spk",
+	"sha256": "6d572923882259dd5f4f61e2fecf263628c39cb5771c1b53ebba008361ab268d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/zstd-1.6.0-1-x86_64.spk",
+	"download_size": 636888,
+	"archive_sha256": "6d572923882259dd5f4f61e2fecf263628c39cb5771c1b53ebba008361ab268d",
+	"reverse_depends": [
+		"appstream",
+		"flatpak",
+		"imagemagick",
+		"libarchive",
+		"libxmlb",
+		"llvm"
+	],
+	"file_count": 9,
+	"metadata_ok": true
+}

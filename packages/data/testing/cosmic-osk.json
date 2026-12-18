@@ -1,0 +1,24 @@
+{
+	"name": "cosmic-osk",
+	"version": "1.12.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "COSMIC on-screen keyboard",
+	"license": "GPL-3.0-only",
+	"upstream_url": "https://github.com/pop-os/cosmic-osk",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libxkbcommon",
+		"systemd"
+	],
+	"installed_size": 44596453,
+	"filename": "cosmic-osk-1.12.0-1-x86_64.spk",
+	"sha256": "5b98b02f0f1105eeba7075a7d7292c9ec052a7f990d72fa999daf078ebc5e1af",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cosmic-osk-1.12.0-1-x86_64.spk",
+	"download_size": 13522626,
+	"archive_sha256": "5b98b02f0f1105eeba7075a7d7292c9ec052a7f990d72fa999daf078ebc5e1af",
+	"file_count": 2,
+	"metadata_ok": true
+}

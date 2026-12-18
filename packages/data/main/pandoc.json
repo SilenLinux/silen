@@ -1,0 +1,25 @@
+{
+	"name": "pandoc",
+	"version": "3.14",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "pandoc upstream package (preview)",
+	"license": "GPL-2.0-or-later",
+	"upstream_url": "https://github.com/jgm/pandoc",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates"
+	],
+	"installed_size": 169845072,
+	"filename": "pandoc-3.14-1-x86_64.spk",
+	"sha256": "34783b8f2b1cf962d9062e9aa3f56e863f9332f17a95c0d12d485baa3b61cb17",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/pandoc-3.14-1-x86_64.spk",
+	"download_size": 31534605,
+	"archive_sha256": "34783b8f2b1cf962d9062e9aa3f56e863f9332f17a95c0d12d485baa3b61cb17",
+	"file_count": 1,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/pandoc/SPKBUILD"
+}

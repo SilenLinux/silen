@@ -1,0 +1,26 @@
+{
+	"name": "coreutils",
+	"version": "9.11",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "GNU core utilities",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://www.gnu.org/software/coreutils/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 11624000,
+	"filename": "coreutils-9.11-1-x86_64.spk",
+	"sha256": "6f28531b3c915329200d5718975d4dbd82011e5acfddce0eef81d2931f9be80d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/coreutils-9.11-1-x86_64.spk",
+	"download_size": 2136638,
+	"archive_sha256": "6f28531b3c915329200d5718975d4dbd82011e5acfddce0eef81d2931f9be80d",
+	"reverse_depends": [
+		"dracut",
+		"luarocks",
+		"nodejs"
+	],
+	"file_count": 205,
+	"metadata_ok": true
+}

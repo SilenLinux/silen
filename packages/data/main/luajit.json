@@ -1,0 +1,27 @@
+{
+	"name": "luajit",
+	"version": "2.1.1795877850",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Just-in-time compiler for Lua 5.1",
+	"license": "MIT",
+	"upstream_url": "https://luajit.org/",
+	"depends": [
+		"glibc",
+		"libgcc"
+	],
+	"build_depends": [
+		"gcc",
+		"make"
+	],
+	"installed_size": 2443997,
+	"filename": "luajit-2.1.1795877850-1-x86_64.spk",
+	"sha256": "9b87c7dd1662afd3b753d0fe1d8628a2baf8906e8314cfe84027fe2d96ae7faf",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/luajit-2.1.1795877850-1-x86_64.spk",
+	"download_size": 592402,
+	"archive_sha256": "9b87c7dd1662afd3b753d0fe1d8628a2baf8906e8314cfe84027fe2d96ae7faf",
+	"file_count": 31,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/luajit/SPKBUILD"
+}

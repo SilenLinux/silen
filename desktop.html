@@ -26,26 +26,6 @@
 	<meta name="twitter:description" content="Silen Linux Desktop - COSMIC desktop environment.">
 	<meta name="twitter:image" content="https://silenlinux.org/assets/silen-preview.png?v=2">
 	<meta name="twitter:image:alt" content="Silen Linux preview card with the pulsar logo and site summary">
-	<script>
-		(function () {
-			var root = document.documentElement;
-			try {
-				var mode = new URLSearchParams(window.location.search).get('intro');
-				var seen = false;
-				try {
-					seen = window.sessionStorage.getItem('silen_intro_seen') === '1';
-				} catch (error) {
-					seen = false;
-				}
-				var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-				if (mode === 'off' || reduced || (seen && mode !== 'force')) {
-					root.classList.add('intro-skip');
-				}
-			} catch (error) {
-				root.classList.add('intro-skip');
-			}
-		})();
-	</script>
 	<link rel="stylesheet" href="css/style.css?v=2">
 	<noscript>
 		<style>
@@ -74,9 +54,6 @@
 <body>
 	<a class="skip-link" href="#main">Skip to content</a>
 
-	<div id="intro" class="intro" aria-hidden="true">
-		<img class="intro-pulsar" src="assets/silen-icon.png?v=2" alt="" width="512" height="512">
-	</div>
 
 	<header class="site-header" id="nav">
 		<div class="nav-inner">
@@ -92,6 +69,7 @@
 				<a href="about.html">About</a>
 				<a href="event-horizon.html">Event Horizon</a>
 				<a href="download.html">Downloads</a>
+				<a href="packages/">Packages</a>
 				<a href="community.html">Community</a>
 				<a href="search.html">Search</a>
 			</nav>
@@ -131,6 +109,7 @@
 			<nav class="footer-nav" aria-label="Footer">
 				<a href="about.html">About</a>
 				<a href="download.html">Downloads</a>
+				<a href="packages/">Packages</a>
 				<a href="search.html">Search</a>
 				<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">GitHub</a>
 				<a href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Discord</a>

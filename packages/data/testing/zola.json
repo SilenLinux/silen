@@ -1,0 +1,19 @@
+{
+	"name": "zola",
+	"version": "0.23.6",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Build static sites from content and templates",
+	"license": "MIT",
+	"upstream_url": "https://github.com/getzola/zola",
+	"installed_size": 48804483,
+	"filename": "zola-0.23.6-1-x86_64.spk",
+	"sha256": "5f350202905f8c23b3bf2b346e6a47ae31fc796cd04e5605d7129f7c948580c7",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/zola-0.23.6-1-x86_64.spk",
+	"download_size": 15561046,
+	"archive_sha256": "5f350202905f8c23b3bf2b346e6a47ae31fc796cd04e5605d7129f7c948580c7",
+	"file_count": 9,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/zola/SPKBUILD"
+}

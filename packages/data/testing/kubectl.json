@@ -1,0 +1,22 @@
+{
+	"name": "kubectl",
+	"version": "1.37.4",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Command-line client for the Kubernetes API",
+	"license": "Apache-2.0",
+	"upstream_url": "https://kubernetes.io/",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 61975808,
+	"filename": "kubectl-1.37.4-1-x86_64.spk",
+	"sha256": "1e0eb5686f62e0dbcaf25f285659546bae6ba3d880c32538f4169104b545004d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/kubectl-1.37.4-1-x86_64.spk",
+	"download_size": 17038072,
+	"archive_sha256": "1e0eb5686f62e0dbcaf25f285659546bae6ba3d880c32538f4169104b545004d",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/kubectl/SPKBUILD"
+}

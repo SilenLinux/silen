@@ -1,0 +1,22 @@
+{
+	"name": "fzf",
+	"version": "0.75.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Fuzzy finder for the terminal",
+	"license": "MIT",
+	"upstream_url": "https://github.com/junegunn/fzf",
+	"build_depends": [
+		"go"
+	],
+	"installed_size": 5044744,
+	"filename": "fzf-0.75.0-1-x86_64.spk",
+	"sha256": "de0d921d264a7c1fba7877d0efba3e3e3b5bdda7a6c9f106df6746f79f3df5e6",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.11/fzf-0.75.0-1-x86_64.spk",
+	"download_size": 2006832,
+	"archive_sha256": "de0d921d264a7c1fba7877d0efba3e3e3b5bdda7a6c9f106df6746f79f3df5e6",
+	"file_count": 11,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/fzf/SPKBUILD"
+}

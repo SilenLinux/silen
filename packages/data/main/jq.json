@@ -1,0 +1,26 @@
+{
+	"name": "jq",
+	"version": "1.8.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Command-line JSON processor",
+	"license": "MIT AND BSD-2-Clause",
+	"upstream_url": "https://jqlang.org/",
+	"depends": [
+		"glibc"
+	],
+	"build_depends": [
+		"gcc",
+		"make"
+	],
+	"installed_size": 2930865,
+	"filename": "jq-1.8.2-1-x86_64.spk",
+	"sha256": "27c2f6cb665119e8f1982eb6417580647cf4e6a5737fe559b81953c8d0eca679",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/jq-1.8.2-1-x86_64.spk",
+	"download_size": 1264879,
+	"archive_sha256": "27c2f6cb665119e8f1982eb6417580647cf4e6a5737fe559b81953c8d0eca679",
+	"file_count": 4,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/jq/SPKBUILD"
+}

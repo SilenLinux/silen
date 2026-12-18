@@ -1,0 +1,24 @@
+{
+	"name": "dprint",
+	"version": "0.67.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Format files with configurable formatter plugins",
+	"license": "MIT",
+	"upstream_url": "https://github.com/dprint/dprint",
+	"depends": [
+		"ca-certificates"
+	],
+	"build_depends": [
+		"libarchive"
+	],
+	"installed_size": 43038216,
+	"filename": "dprint-0.67.1-1-x86_64.spk",
+	"sha256": "3f6ec97d221a48bf941d2b19bd30fd7833ff7f816c2cf175c536bcb3494d0759",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/dprint-0.67.1-1-x86_64.spk",
+	"download_size": 13126479,
+	"archive_sha256": "3f6ec97d221a48bf941d2b19bd30fd7833ff7f816c2cf175c536bcb3494d0759",
+	"file_count": 2,
+	"metadata_ok": true
+}

@@ -1,0 +1,18 @@
+{
+	"name": "oras",
+	"version": "1.5.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "CLI for working with OCI artifacts and registries",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/oras-project/oras",
+	"installed_size": 16727243,
+	"filename": "oras-1.5.0-1-x86_64.spk",
+	"sha256": "bcfb9e32d8f8b6411e3f0d757ce4efd6f7127541bf32eb6e4c859f6f10014065",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/oras-1.5.0-1-x86_64.spk",
+	"download_size": 6578514,
+	"archive_sha256": "bcfb9e32d8f8b6411e3f0d757ce4efd6f7127541bf32eb6e4c859f6f10014065",
+	"file_count": 2,
+	"metadata_ok": true
+}

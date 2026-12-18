@@ -1,0 +1,35 @@
+{
+	"name": "json-glib",
+	"version": "1.10.8",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "JSON library for GLib",
+	"license": "LGPL-2.1-or-later",
+	"upstream_url": "https://gitlab.gnome.org/GNOME/json-glib",
+	"depends": [
+		"glibc",
+		"glib"
+	],
+	"build_depends": [
+		"gcc",
+		"meson",
+		"ninja",
+		"pkgconf",
+		"gettext",
+		"python"
+	],
+	"installed_size": 1073953,
+	"filename": "json-glib-1.10.8-2-x86_64.spk",
+	"sha256": "c3d1bb2a1ca02bde3e78091b1b4a9d1eadf5b060a049c56d886328fadf80eb9d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/json-glib-1.10.8-2-x86_64.spk",
+	"download_size": 244646,
+	"archive_sha256": "c3d1bb2a1ca02bde3e78091b1b4a9d1eadf5b060a049c56d886328fadf80eb9d",
+	"reverse_depends": [
+		"flatpak",
+		"xdg-desktop-portal"
+	],
+	"file_count": 111,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/json-glib/SPKBUILD"
+}

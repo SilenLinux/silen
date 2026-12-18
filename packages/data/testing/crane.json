@@ -1,0 +1,21 @@
+{
+	"name": "crane",
+	"version": "0.22.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Inspect and manipulate OCI and Docker container images",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/google/go-containerregistry",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 11881727,
+	"filename": "crane-0.22.1-1-x86_64.spk",
+	"sha256": "d34b1393c00118f9327270660a142aa53964ef9e6478821331ab9e1f42f33979",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/crane-0.22.1-1-x86_64.spk",
+	"download_size": 4831981,
+	"archive_sha256": "d34b1393c00118f9327270660a142aa53964ef9e6478821331ab9e1f42f33979",
+	"file_count": 2,
+	"metadata_ok": true
+}

@@ -1,0 +1,19 @@
+{
+	"name": "editorconfig-checker",
+	"version": "4.0.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Check source files against EditorConfig rules",
+	"license": "MIT",
+	"upstream_url": "https://github.com/editorconfig-checker/editorconfig-checker",
+	"installed_size": 5596376,
+	"filename": "editorconfig-checker-4.0.2-1-x86_64.spk",
+	"sha256": "460f3172d9e125e332dd74160be7100ac7c6404d760925636fdcacbec1c1fb61",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/editorconfig-checker-4.0.2-1-x86_64.spk",
+	"download_size": 2343918,
+	"archive_sha256": "460f3172d9e125e332dd74160be7100ac7c6404d760925636fdcacbec1c1fb61",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/editorconfig-checker/SPKBUILD"
+}

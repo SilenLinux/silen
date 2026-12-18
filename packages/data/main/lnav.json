@@ -1,0 +1,21 @@
+{
+	"name": "lnav",
+	"version": "0.14.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Log file navigator with syntax highlighting and SQL queries",
+	"license": "BSD-2-Clause",
+	"upstream_url": "https://github.com/tstack/lnav",
+	"build_depends": [
+		"libarchive"
+	],
+	"installed_size": 80316542,
+	"filename": "lnav-0.14.1-1-x86_64.spk",
+	"sha256": "a0bcce5f4fe0230146cb0e1c3065e7e36af8c6367356f4aab8eab8a3a7a5d79e",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/lnav-0.14.1-1-x86_64.spk",
+	"download_size": 41315067,
+	"archive_sha256": "a0bcce5f4fe0230146cb0e1c3065e7e36af8c6367356f4aab8eab8a3a7a5d79e",
+	"file_count": 3,
+	"metadata_ok": true
+}

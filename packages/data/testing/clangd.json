@@ -1,0 +1,26 @@
+{
+	"name": "clangd",
+	"version": "23.1.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "C and C++ language server",
+	"license": "Apache-2.0 WITH LLVM-exception",
+	"upstream_url": "https://clangd.llvm.org/",
+	"depends": [
+		"glibc",
+		"clang"
+	],
+	"build_depends": [
+		"python"
+	],
+	"installed_size": 234799080,
+	"filename": "clangd-23.1.0-1-x86_64.spk",
+	"sha256": "0678e967ed725948bd242290967e4adc77fca9392f54016c0d7de0e7221737bc",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/clangd-23.1.0-1-x86_64.spk",
+	"download_size": 108629964,
+	"archive_sha256": "0678e967ed725948bd242290967e4adc77fca9392f54016c0d7de0e7221737bc",
+	"file_count": 417,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/clangd/SPKBUILD"
+}

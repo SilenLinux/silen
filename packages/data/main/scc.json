@@ -1,0 +1,19 @@
+{
+	"name": "scc",
+	"version": "4.1.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Count lines of code by language",
+	"license": "MIT",
+	"upstream_url": "https://github.com/boyter/scc",
+	"installed_size": 18019563,
+	"filename": "scc-4.1.0-1-x86_64.spk",
+	"sha256": "aac98b264d6bd693cbf86a1efa8ae89f99a1080f05c5426c97d4ca626e227bfe",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/scc-4.1.0-1-x86_64.spk",
+	"download_size": 6997723,
+	"archive_sha256": "aac98b264d6bd693cbf86a1efa8ae89f99a1080f05c5426c97d4ca626e227bfe",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/scc/SPKBUILD"
+}

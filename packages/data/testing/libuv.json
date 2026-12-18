@@ -1,0 +1,29 @@
+{
+	"name": "libuv",
+	"version": "1.53.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Asynchronous I/O and event loop library",
+	"license": "MIT",
+	"upstream_url": "https://libuv.org/",
+	"depends": [
+		"glibc"
+	],
+	"build_depends": [
+		"gcc",
+		"make"
+	],
+	"installed_size": 1098999,
+	"filename": "libuv-1.53.0-1-x86_64.spk",
+	"sha256": "e4308c9c76408d5fefc9d5e2eb1d4cf469db49e274b26bde97fbcf2b5b9ce2cb",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libuv-1.53.0-1-x86_64.spk",
+	"download_size": 463299,
+	"archive_sha256": "e4308c9c76408d5fefc9d5e2eb1d4cf469db49e274b26bde97fbcf2b5b9ce2cb",
+	"reverse_depends": [
+		"bind-tools"
+	],
+	"file_count": 10,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/libuv/SPKBUILD"
+}

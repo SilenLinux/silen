@@ -1,0 +1,31 @@
+{
+	"name": "libgcrypt",
+	"version": "1.12.5",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "General purpose cryptographic library",
+	"license": "LGPL-2.1-or-later AND GPL-2.0-or-later",
+	"upstream_url": "https://gnupg.org/",
+	"depends": [
+		"glibc",
+		"libgpg-error"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf"
+	],
+	"installed_size": 7365291,
+	"filename": "libgcrypt-1.12.5-1-x86_64.spk",
+	"sha256": "2f9818c09cf68c28154e637e7e473eaab067bc6c79a74b8dc1fffdaf6987167d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/libgcrypt-1.12.5-1-x86_64.spk",
+	"download_size": 2789832,
+	"archive_sha256": "2f9818c09cf68c28154e637e7e473eaab067bc6c79a74b8dc1fffdaf6987167d",
+	"reverse_depends": [
+		"gnupg"
+	],
+	"file_count": 12,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/libgcrypt/SPKBUILD"
+}

@@ -1,0 +1,18 @@
+{
+	"name": "golangci-lint",
+	"version": "2.16.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Fast Go linters runner",
+	"license": "GPL-3.0-only",
+	"upstream_url": "https://github.com/golangci/golangci-lint",
+	"installed_size": 41949676,
+	"filename": "golangci-lint-2.16.0-1-x86_64.spk",
+	"sha256": "40613b78f662ca02bd2165a9df5476e67446842335a65334fed14b09c838d21d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/golangci-lint-2.16.0-1-x86_64.spk",
+	"download_size": 15548695,
+	"archive_sha256": "40613b78f662ca02bd2165a9df5476e67446842335a65334fed14b09c838d21d",
+	"file_count": 2,
+	"metadata_ok": true
+}

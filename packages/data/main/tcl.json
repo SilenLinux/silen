@@ -1,0 +1,27 @@
+{
+	"name": "tcl",
+	"version": "8.6.19",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Tool Command Language interpreter and library",
+	"license": "TCL",
+	"upstream_url": "https://www.tcl-lang.org/",
+	"depends": [
+		"glibc",
+		"zlib"
+	],
+	"build_depends": [
+		"gcc",
+		"make"
+	],
+	"installed_size": 27388681,
+	"filename": "tcl-8.6.19-1-x86_64.spk",
+	"sha256": "8b1035d74717ea973fdff75cd45d936a7c732b51c68e4fed25e26aafff9cdbc6",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/tcl-8.6.19-1-x86_64.spk",
+	"download_size": 3680072,
+	"archive_sha256": "8b1035d74717ea973fdff75cd45d936a7c732b51c68e4fed25e26aafff9cdbc6",
+	"file_count": 1754,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/tcl/SPKBUILD"
+}

@@ -1,0 +1,5748 @@
+{
+	"branch": "main",
+	"count": 439,
+	"packages": [
+		{
+			"name": "7zip",
+			"version": "26.06",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "7zip-26.06-1-x86_64.spk",
+			"sha256": "0751d78bcc6587c0d19a11c8b9406b3a78ec7f98d16749166e88e470c1e1f823",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/7zip-26.06-1-x86_64.spk"
+		},
+		{
+			"name": "actionlint",
+			"version": "1.7.12",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "actionlint-1.7.12-1-x86_64.spk",
+			"sha256": "794c0cf95c695674830dc25c64790f2686a9e21eca1e4f26abe4306ad7b055a7",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/actionlint-1.7.12-1-x86_64.spk"
+		},
+		{
+			"name": "age",
+			"version": "1.4.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "age-1.4.0-1-x86_64.spk",
+			"sha256": "5a007d55dddd18175904437825ce16791334c65411a5b311fec31196b4f0b242",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/age-1.4.0-1-x86_64.spk"
+		},
+		{
+			"name": "air",
+			"version": "1.67.7",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "air-1.67.7-1-x86_64.spk",
+			"sha256": "661394e01cd6bb19c2ac47cf89a8034ea4f9574a6252ee6a03fc7fae5dcc2095",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/air-1.67.7-1-x86_64.spk"
+		},
+		{
+			"name": "alsa-lib",
+			"version": "1.2.16.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "alsa-lib-1.2.16.1-1-x86_64.spk",
+			"sha256": "aaecdba3eef1b29ccbdb3d992279f2b7870fb3d9a6f49f8b30ace1a9b7bee417",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/alsa-lib-1.2.16.1-1-x86_64.spk"
+		},
+		{
+			"name": "alsa-ucm-conf",
+			"version": "1.2.16.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "alsa-ucm-conf-1.2.16.1-1-x86_64.spk",
+			"sha256": "8180eaa1b0164b297768eeafed82ec998404a0a8f3485d4e9b34f9df35802346",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/alsa-ucm-conf-1.2.16.1-1-x86_64.spk"
+		},
+		{
+			"name": "alsa-utils",
+			"version": "1.2.16",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"alsa-lib",
+				"ncurses"
+			],
+			"filename": "alsa-utils-1.2.16-1-x86_64.spk",
+			"sha256": "4826246bdcd6b8c2522e0c203089e51a1453a708c14e33b9d0c00aefc6363c9e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/alsa-utils-1.2.16-1-x86_64.spk"
+		},
+		{
+			"name": "appstream",
+			"version": "1.2.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"curl",
+				"libxml2",
+				"libfyaml",
+				"libxmlb",
+				"zstd",
+				"systemd",
+				"wayland"
+			],
+			"filename": "appstream-1.2.3-1-x86_64.spk",
+			"sha256": "fcf4aaf0698371975a463349ee9ec964c1c1b32b416ea29cfe6660ebed66252d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/appstream-1.2.3-1-x86_64.spk"
+		},
+		{
+			"name": "argocd",
+			"version": "3.6.7",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "argocd-3.6.7-1-x86_64.spk",
+			"sha256": "801f0ea528db641bc05f4214bb3b09d64b9e046d5a636216634a86b3688fd8bb",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/argocd-3.6.7-1-x86_64.spk"
+		},
+		{
+			"name": "aria2",
+			"version": "1.37.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"openssl",
+				"libxml2",
+				"zlib"
+			],
+			"filename": "aria2-1.37.0-1-x86_64.spk",
+			"sha256": "b3586b4f4d9220b4dbab3e0bebefea9a4acc851a6c36b0b760e0c2d09bff6316",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/aria2-1.37.0-1-x86_64.spk"
+		},
+		{
+			"name": "ast-grep",
+			"version": "0.51.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "ast-grep-0.51.4-1-x86_64.spk",
+			"sha256": "d7376eb80919f9e3ad85007b0dd26175808f876549305e14ddf30ce9c0f0b7ca",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/ast-grep-0.51.4-1-x86_64.spk"
+		},
+		{
+			"name": "at-spi2-core",
+			"version": "2.60.8",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"dbus",
+				"libxml2",
+				"libx11",
+				"libxi",
+				"libxtst",
+				"libxext"
+			],
+			"filename": "at-spi2-core-2.60.8-1-x86_64.spk",
+			"sha256": "e7cbc13bad71076362a6e14a644b1f2aca24652a60f63127fa95e6c36c7f94e6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/at-spi2-core-2.60.8-1-x86_64.spk"
+		},
+		{
+			"name": "atuin",
+			"version": "18.28.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "atuin-18.28.0-1-x86_64.spk",
+			"sha256": "fd320c9ee3b7970826359817cd4e970458d39c5c02865b491529ebc0faa89e1a",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/atuin-18.28.0-1-x86_64.spk"
+		},
+		{
+			"name": "b3sum",
+			"version": "1.8.9",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "b3sum-1.8.9-1-x86_64.spk",
+			"sha256": "95742717ba17c836bf98b437066a34047dc13086c00903c4afec8f8416a3829c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/b3sum-1.8.9-1-x86_64.spk"
+		},
+		{
+			"name": "bacon",
+			"version": "3.27.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "bacon-3.27.0-1-x86_64.spk",
+			"sha256": "33a7600486369eb0402f731fbfaa09a4ad2a95e5191149b14d95bfa20828ee78",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/bacon-3.27.0-1-x86_64.spk"
+		},
+		{
+			"name": "bandwhich",
+			"version": "0.23.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "bandwhich-0.23.1-1-x86_64.spk",
+			"sha256": "e683c2cf3c9b45c1220b7346ff7d972f941bf46dc57c9e0a7e9bfa947ef9ff64",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/bandwhich-0.23.1-1-x86_64.spk"
+		},
+		{
+			"name": "bash",
+			"version": "5.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "bash-5.3-1-x86_64.spk",
+			"sha256": "e55d190d32b2193f585e0de685e59b939d347c3d18f4de91acee54ec9558ea92",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/bash-5.3-1-x86_64.spk"
+		},
+		{
+			"name": "bat",
+			"version": "0.27.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "bat-0.27.0-1-x86_64.spk",
+			"sha256": "9e49d52745035a47136c9ca4c1bda6da83e816b6fed2472e86f502cdb3c5c163",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/bat-0.27.0-1-x86_64.spk"
+		},
+		{
+			"name": "bc",
+			"version": "1.08.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "bc-1.08.2-1-x86_64.spk",
+			"sha256": "98e6fabfb0d44e522e8b79d72ec6565049320f77a594ece6e0144d33786b5116",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.3/bc-1.08.2-1-x86_64.spk"
+		},
+		{
+			"name": "bind-tools",
+			"version": "9.20.31",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"liburcu",
+				"libuv",
+				"openssl"
+			],
+			"filename": "bind-tools-9.20.31-1-x86_64.spk",
+			"sha256": "ebb59d442e1aba4c96b84ea6ddd65bf5a5ff61c74bf49cf274c2d411f0665383",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/bind-tools-9.20.31-1-x86_64.spk"
+		},
+		{
+			"name": "binutils",
+			"version": "2.47",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "binutils-2.47-1-x86_64.spk",
+			"sha256": "b1351c4f3a78a17b06d505f5e33f5607a9de5fe4c21a0476bf511c607585f4fd",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/binutils-2.47-1-x86_64.spk"
+		},
+		{
+			"name": "biome",
+			"version": "2.6.11",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "biome-2.6.11-1-x86_64.spk",
+			"sha256": "3ee29ba686444790b7384b54d9f649ec5edf541f451ddef4b67d2ff44afa369a",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/biome-2.6.11-1-x86_64.spk"
+		},
+		{
+			"name": "bottom",
+			"version": "0.15.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "bottom-0.15.0-1-x86_64.spk",
+			"sha256": "e509d1a16daf4cc9ca453721b8c1f7c017c95b63d69540485f75a94c79101977",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/bottom-0.15.0-1-x86_64.spk"
+		},
+		{
+			"name": "broot",
+			"version": "1.63.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "broot-1.63.0-1-x86_64.spk",
+			"sha256": "b4415985dd538ca702a62fca6c98f7ccc2603eec2f3ca02ea85ca81040340c6b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/broot-1.63.0-1-x86_64.spk"
+		},
+		{
+			"name": "btop",
+			"version": "1.4.8",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libstdc++",
+				"libgcc"
+			],
+			"filename": "btop-1.4.8-1-x86_64.spk",
+			"sha256": "958971c40f436587c5153770fe957686b6adb428f8ab89ea070bff91de882124",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.11/btop-1.4.8-1-x86_64.spk"
+		},
+		{
+			"name": "bubblewrap",
+			"version": "0.13.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libcap"
+			],
+			"filename": "bubblewrap-0.13.1-1-x86_64.spk",
+			"sha256": "93eb946f835de660041a8c339d300db5087b3811d3b43b81b44c94effcfc0c5b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/bubblewrap-0.13.1-1-x86_64.spk"
+		},
+		{
+			"name": "buf",
+			"version": "1.76.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "buf-1.76.0-1-x86_64.spk",
+			"sha256": "bda0339c3095e8a194b0dd758a7503922de39e69e6cd23e1ec8c6e4b8288f7af",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/buf-1.76.0-1-x86_64.spk"
+		},
+		{
+			"name": "bun",
+			"version": "1.4.5",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "bun-1.4.5-1-x86_64.spk",
+			"sha256": "61485ddeff2c357a8c9050722dc9d2c460e105b0897217c3542ef0c55d116c71",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/bun-1.4.5-1-x86_64.spk"
+		},
+		{
+			"name": "bzip2",
+			"version": "1.0.8",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "bzip2-1.0.8-1-x86_64.spk",
+			"sha256": "ea84acc380b3932b91a8d4fd4dc4648e0ff4b8fdbe5fa2bddfe8fb893cf6ecc6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/bzip2-1.0.8-1-x86_64.spk"
+		},
+		{
+			"name": "c2patool",
+			"version": "0.29.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "c2patool-0.29.1-1-x86_64.spk",
+			"sha256": "2c5c335dc0ce8400aa99b3258db419aed91241c59ae2620619e21fc38c3e3823",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/c2patool-0.29.1-1-x86_64.spk"
+		},
+		{
+			"name": "ca-certificates",
+			"version": "2026.12.03",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "ca-certificates-2026.12.03-1-x86_64.spk",
+			"sha256": "cb0726fc574050d691282125ba1923974107dd86e407be2223a28d751c11f409",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/ca-certificates-2026.12.03-1-x86_64.spk"
+		},
+		{
+			"name": "caddy",
+			"version": "2.11.9",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "caddy-2.11.9-1-x86_64.spk",
+			"sha256": "6d8cc60e3d66cd2a24db9204d7bc9539cd2525b95d755b2ba120bd6956fed215",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/caddy-2.11.9-1-x86_64.spk"
+		},
+		{
+			"name": "cairo",
+			"version": "1.18.6",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"fontconfig",
+				"freetype",
+				"libpng",
+				"libx11",
+				"libxcb",
+				"libxext",
+				"libxrender",
+				"pixman",
+				"zlib"
+			],
+			"filename": "cairo-1.18.6-1-x86_64.spk",
+			"sha256": "79f9fc78d9b3fa129eed6831b8d0890a47f01a7bc75a249beba760ea3d4286f8",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/cairo-1.18.6-1-x86_64.spk"
+		},
+		{
+			"name": "carapace",
+			"version": "1.8.6",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "carapace-1.8.6-1-x86_64.spk",
+			"sha256": "b4528689cffa44c415236673da6a8e6bccb9b9c4596b5a7bef89ba30b9149173",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/carapace-1.8.6-1-x86_64.spk"
+		},
+		{
+			"name": "cargo",
+			"version": "1.100.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"rust"
+			],
+			"filename": "cargo-1.100.1-1-x86_64.spk",
+			"sha256": "76f6243b028a902afb0cf3745e97e51fd7de5f62d12364ccb61a21de28947602",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/cargo-1.100.1-1-x86_64.spk"
+		},
+		{
+			"name": "cargo-binstall",
+			"version": "1.30.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "cargo-binstall-1.30.0-1-x86_64.spk",
+			"sha256": "97f28f80454f0623c3ba28d5a477fa294a1c778144c5cc34a574eeb287eaa1eb",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cargo-binstall-1.30.0-1-x86_64.spk"
+		},
+		{
+			"name": "cargo-nextest",
+			"version": "0.9.154",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "cargo-nextest-0.9.154-1-x86_64.spk",
+			"sha256": "476b190075cb629288df95d002bab3b43945a72f60f8c74ae4fc7a19a064939f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cargo-nextest-0.9.154-1-x86_64.spk"
+		},
+		{
+			"name": "cargo-watch",
+			"version": "8.5.3",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "cargo-watch-8.5.3-1-x86_64.spk",
+			"sha256": "21d1bd11230aeb544efe25e8c96791df188e2702651dec7a4be12aecbd1ab7e8",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cargo-watch-8.5.3-1-x86_64.spk"
+		},
+		{
+			"name": "cava",
+			"version": "1.0.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"ncurses",
+				"alsa-lib"
+			],
+			"filename": "cava-1.0.0-1-x86_64.spk",
+			"sha256": "91cb662cb1af96fe6bdaf0a7fd648a4c7c82f0a1e8972be9db595eaf0b763054",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/cava-1.0.0-1-x86_64.spk"
+		},
+		{
+			"name": "checkmake",
+			"version": "0.3.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "checkmake-0.3.2-1-x86_64.spk",
+			"sha256": "b7a7b5c658bfe108d1b38bc5f8ac9976fa740efe7db3e407dcccb32098ca1f23",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/checkmake-0.3.2-1-x86_64.spk"
+		},
+		{
+			"name": "chezmoi",
+			"version": "2.75.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"git",
+				"ca-certificates"
+			],
+			"filename": "chezmoi-2.75.0-1-x86_64.spk",
+			"sha256": "3bc794f738dceed8ae450af3f415c4085a3cab8950f10b5295d471d0c72a6f61",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/chezmoi-2.75.0-1-x86_64.spk"
+		},
+		{
+			"name": "clang",
+			"version": "23.1.8",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"llvm",
+				"gcc"
+			],
+			"filename": "clang-23.1.8-2-x86_64.spk",
+			"sha256": "7baf6a599e0da9bc93504f88bb3494ae107a86ace578ec73c61fa77946d64c72",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/clang-23.1.8-2-x86_64.spk"
+		},
+		{
+			"name": "clang-tidy",
+			"version": "23.1.8",
+			"release": "3",
+			"arch": "x86_64",
+			"depends": [
+				"clang",
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"zlib"
+			],
+			"filename": "clang-tidy-23.1.8-3-x86_64.spk",
+			"sha256": "eef92ca34921e161b0e2542dded5d8c7c9f39cf6d95c7954218a95cffe4f9eab",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/clang-tidy-23.1.8-3-x86_64.spk"
+		},
+		{
+			"name": "clangd",
+			"version": "23.1.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"clang"
+			],
+			"filename": "clangd-23.1.0-1-x86_64.spk",
+			"sha256": "0678e967ed725948bd242290967e4adc77fca9392f54016c0d7de0e7221737bc",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/clangd-23.1.0-1-x86_64.spk"
+		},
+		{
+			"name": "cloudflared",
+			"version": "2026.12.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "cloudflared-2026.12.1-1-x86_64.spk",
+			"sha256": "f5d82f1bbda61fe5eb2797f3b80b22c3cd09961616935b9917336c34d09aa067",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cloudflared-2026.12.1-1-x86_64.spk"
+		},
+		{
+			"name": "cmake",
+			"version": "4.5.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates",
+				"glibc"
+			],
+			"filename": "cmake-4.5.1-1-x86_64.spk",
+			"sha256": "07e9f8f5560927fd7c44a847de4bf1835d6c61d14802701d10b88a4ac9b0116d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.7/cmake-4.5.1-1-x86_64.spk"
+		},
+		{
+			"name": "cmatrix",
+			"version": "2.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"ncurses"
+			],
+			"filename": "cmatrix-2.0-1-x86_64.spk",
+			"sha256": "b6ba40f10365fc4a3ed0d22c32877498ed83ebc22407fa2aa6d1564fe4a6bf76",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/cmatrix-2.0-1-x86_64.spk"
+		},
+		{
+			"name": "cmus",
+			"version": "2.13.1",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"ncurses",
+				"alsa-lib",
+				"ffmpeg",
+				"systemd"
+			],
+			"filename": "cmus-2.13.1-2-x86_64.spk",
+			"sha256": "84a4501f6234aa57ae6631781f77750c4f4ad356aaecb3de8ce0a490c9751868",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cmus-2.13.1-2-x86_64.spk"
+		},
+		{
+			"name": "coreutils",
+			"version": "9.11",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "coreutils-9.11-1-x86_64.spk",
+			"sha256": "6f28531b3c915329200d5718975d4dbd82011e5acfddce0eef81d2931f9be80d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/coreutils-9.11-1-x86_64.spk"
+		},
+		{
+			"name": "cosign",
+			"version": "3.1.6",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "cosign-3.1.6-1-x86_64.spk",
+			"sha256": "996d8f4de21e54ff155eb479bd150ea9ea2c3fb8e09f2e9a3899d520f57209c5",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cosign-3.1.6-1-x86_64.spk"
+		},
+		{
+			"name": "cosmic-app-library",
+			"version": "1.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon",
+				"mesa",
+				"libglvnd",
+				"wayland"
+			],
+			"filename": "cosmic-app-library-1.12.0-1-x86_64.spk",
+			"sha256": "4cd62ebf3a1b1882c5e5c7df844fd6fb72f80ae6ff33234abdb950d7d67aa5dc",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-app-library-1.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "cosmic-applets",
+			"version": "1.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon",
+				"cosmic-panel",
+				"cosmic-settings-daemon"
+			],
+			"filename": "cosmic-applets-1.12.0-1-x86_64.spk",
+			"sha256": "839167d988676e1886b98da2a91ad030549abb34bd9841e9c3985d94f8770f9b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-applets-1.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "cosmic-bg",
+			"version": "1.12.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon",
+				"mesa",
+				"wayland"
+			],
+			"filename": "cosmic-bg-1.12.0-2-x86_64.spk",
+			"sha256": "1e8298abdbe956f7838750746e7627f8fd2dfdc707ed7d216189b5506f6fda64",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-bg-1.12.0-2-x86_64.spk"
+		},
+		{
+			"name": "cosmic-comp",
+			"version": "1.12.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libinput",
+				"libseat",
+				"libxkbcommon",
+				"libdisplay-info",
+				"mesa",
+				"libglvnd",
+				"wayland",
+				"libdrm",
+				"pixman",
+				"systemd",
+				"xwayland"
+			],
+			"filename": "cosmic-comp-1.12.0-2-x86_64.spk",
+			"sha256": "8303b5c9d40c7fa4ecb65e1d108c0657b99ab3db7c2e6b1d46fab1e3bb1a1f7f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-comp-1.12.0-2-x86_64.spk"
+		},
+		{
+			"name": "cosmic-edit",
+			"version": "1.12.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon",
+				"glib"
+			],
+			"filename": "cosmic-edit-1.12.0-2-x86_64.spk",
+			"sha256": "081e30b7d4b0d0605789138434c0907aa2c89b5444fc2f0de1f571d4dc276c65",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cosmic-edit-1.12.0-2-x86_64.spk"
+		},
+		{
+			"name": "cosmic-files",
+			"version": "1.12.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon",
+				"glib"
+			],
+			"filename": "cosmic-files-1.12.0-2-x86_64.spk",
+			"sha256": "d581e183a3f1b7373ef26a964eed83ad74db1f77c131c45e07dd5d17657fd0dd",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cosmic-files-1.12.0-2-x86_64.spk"
+		},
+		{
+			"name": "cosmic-icons",
+			"version": "1.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "cosmic-icons-1.12.0-1-x86_64.spk",
+			"sha256": "cad6a4c869944bdd63c373e7e08946aecbd3790495c7780cc0388a2d9988b802",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-icons-1.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "cosmic-launcher",
+			"version": "1.12.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon",
+				"mesa",
+				"libglvnd",
+				"wayland",
+				"pop-launcher"
+			],
+			"filename": "cosmic-launcher-1.12.0-2-x86_64.spk",
+			"sha256": "ea71b69d5a1897ffd95aa69822fc0a42fd91ec5f28011ae5ac0b65b71bc7e219",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-launcher-1.12.0-2-x86_64.spk"
+		},
+		{
+			"name": "cosmic-notifications",
+			"version": "1.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon",
+				"mesa",
+				"libglvnd",
+				"wayland",
+				"vulkan-loader"
+			],
+			"filename": "cosmic-notifications-1.12.0-1-x86_64.spk",
+			"sha256": "dbb40a5c2dde3465f397c91b7f601f934675e8ec22751853d4de61f65e0bd39c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-notifications-1.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "cosmic-osd",
+			"version": "1.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon"
+			],
+			"filename": "cosmic-osd-1.12.0-1-x86_64.spk",
+			"sha256": "86be8656bc0893d96fdff4f168ada90e82630bb3680fa2801d25c8d86691f81c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-osd-1.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "cosmic-osk",
+			"version": "1.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon",
+				"systemd"
+			],
+			"filename": "cosmic-osk-1.12.0-1-x86_64.spk",
+			"sha256": "5b98b02f0f1105eeba7075a7d7292c9ec052a7f990d72fa999daf078ebc5e1af",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cosmic-osk-1.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "cosmic-panel",
+			"version": "1.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"mesa",
+				"libglvnd",
+				"libinput",
+				"libdrm",
+				"pixman",
+				"wayland",
+				"libxkbcommon"
+			],
+			"filename": "cosmic-panel-1.12.0-1-x86_64.spk",
+			"sha256": "a1e25b44817074c4773c5ca798631ea545ccd28b99af8de4054bd810a76818b7",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-panel-1.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "cosmic-randr",
+			"version": "1.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "cosmic-randr-1.12.0-1-x86_64.spk",
+			"sha256": "9f235503a600969f52643b31b4cff4f48a649a084f30a87c80b5ccb727104a36",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-randr-1.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "cosmic-session",
+			"version": "1.12.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"cosmic-comp",
+				"systemd"
+			],
+			"filename": "cosmic-session-1.12.0-2-x86_64.spk",
+			"sha256": "9b357e6e262e7a91404fb114f4606274632593998778dfb7df705cfba88aa8c4",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-session-1.12.0-2-x86_64.spk"
+		},
+		{
+			"name": "cosmic-settings",
+			"version": "1.12.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon",
+				"cosmic-settings-daemon",
+				"dav1d",
+				"cosmic-randr",
+				"desktop-file-utils"
+			],
+			"filename": "cosmic-settings-1.12.0-2-x86_64.spk",
+			"sha256": "5cb0e6b7a63cd4aa443bf5a07c3627c79a9c6620ee28f1106572810915e26930",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-settings-1.12.0-2-x86_64.spk"
+		},
+		{
+			"name": "cosmic-settings-daemon",
+			"version": "1.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon",
+				"silen-live-audio"
+			],
+			"filename": "cosmic-settings-daemon-1.12.0-1-x86_64.spk",
+			"sha256": "01b433637e78a4f49243e0cde8a013b93df40071127a783b06927a0b80c9bf91",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cosmic-settings-daemon-1.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "cosmic-term",
+			"version": "1.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon",
+				"mesa",
+				"libglvnd",
+				"wayland"
+			],
+			"filename": "cosmic-term-1.12.0-1-x86_64.spk",
+			"sha256": "f3ea96267a3016182a821ab2d3a231937bc35904a7d8df99c7a0de5c6a27dbc7",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-term-1.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "cosmic-wallpapers",
+			"version": "1.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "cosmic-wallpapers-1.12.0-1-x86_64.spk",
+			"sha256": "c55eae694125253d7a7ed19e26c616dd89b46608d854b1642718570a02613afc",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-wallpapers-1.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "cosmic-workspaces",
+			"version": "1.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon",
+				"mesa",
+				"libglvnd",
+				"wayland"
+			],
+			"filename": "cosmic-workspaces-1.12.0-1-x86_64.spk",
+			"sha256": "7f8c0e62ba4887b649847b0a2d38e1c2101433bbc16089f16a5514f1035ca34a",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-workspaces-1.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "cpio",
+			"version": "2.15",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "cpio-2.15-1-x86_64.spk",
+			"sha256": "1a6285b0f9670964b76898e9b1e4ec8dbe4df7c7587c04f4954e2caab97e6e00",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/cpio-2.15-1-x86_64.spk"
+		},
+		{
+			"name": "crane",
+			"version": "0.22.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "crane-0.22.1-1-x86_64.spk",
+			"sha256": "d34b1393c00118f9327270660a142aa53964ef9e6478821331ab9e1f42f33979",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/crane-0.22.1-1-x86_64.spk"
+		},
+		{
+			"name": "croc",
+			"version": "11.7.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "croc-11.7.3-1-x86_64.spk",
+			"sha256": "547159a49fd69c575f0728f351ed7246352eb0221a4edf6a82f4d38d9420687d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/croc-11.7.3-1-x86_64.spk"
+		},
+		{
+			"name": "ctop",
+			"version": "0.7.7",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "ctop-0.7.7-1-x86_64.spk",
+			"sha256": "b39cd02fa50210b3152bd3564124dcbc833aadafdebc0e6e18c1e9053b96f1c0",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/ctop-0.7.7-1-x86_64.spk"
+		},
+		{
+			"name": "curl",
+			"version": "8.24.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"openssl"
+			],
+			"filename": "curl-8.24.0-1-x86_64.spk",
+			"sha256": "1093a396f61c02d0648933984173403fad34b2e563c92fba7abc880862b11064",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/curl-8.24.0-1-x86_64.spk"
+		},
+		{
+			"name": "curlie",
+			"version": "1.8.2",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "curlie-1.8.2-1-x86_64.spk",
+			"sha256": "39c7a31a5a5587c818f5ad3b741a33d43a976423540d1a18c611849e58ca2cea",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/curlie-1.8.2-1-x86_64.spk"
+		},
+		{
+			"name": "d2",
+			"version": "0.11.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "d2-0.11.0-1-x86_64.spk",
+			"sha256": "4b40640930e74f3a764b23cc86f01309a01fbe8e59afb86fdeb85b926ead9f14",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/d2-0.11.0-1-x86_64.spk"
+		},
+		{
+			"name": "dasel",
+			"version": "3.12.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "dasel-3.12.1-1-x86_64.spk",
+			"sha256": "3eb3151bdcefdee1c59de7364e277a21a5f6fe77be610ba000019d5cb4604530",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/dasel-3.12.1-1-x86_64.spk"
+		},
+		{
+			"name": "dav1d",
+			"version": "1.5.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "dav1d-1.5.1-1-x86_64.spk",
+			"sha256": "f40bb0196f99ff59b7f1ffd4fdbef0741adff5cafdd0e6e2410bbe6c82f4127b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/dav1d-1.5.1-1-x86_64.spk"
+		},
+		{
+			"name": "dbus",
+			"version": "1.16.6",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"expat",
+				"glibc",
+				"systemd"
+			],
+			"filename": "dbus-1.16.6-1-x86_64.spk",
+			"sha256": "496f4dae0baa731de4cc00da51a95a3d49a506da0dae4ddc1077d0206b972355",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/dbus-1.16.6-1-x86_64.spk"
+		},
+		{
+			"name": "dejavu-fonts",
+			"version": "2.37",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "dejavu-fonts-2.37-1-x86_64.spk",
+			"sha256": "1c7948bf03a3bfd6a2a1fb29c81853025f2189d234c94c4afba0f789f0063891",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/dejavu-fonts-2.37-1-x86_64.spk"
+		},
+		{
+			"name": "delta",
+			"version": "0.23.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates",
+				"zlib"
+			],
+			"filename": "delta-0.23.0-2-x86_64.spk",
+			"sha256": "148222b5c2794f293c0ca53a5151dd10586c0bbc9a1d705a2080516692c60b7a",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/delta-0.23.0-2-x86_64.spk"
+		},
+		{
+			"name": "deno",
+			"version": "2.9.9",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "deno-2.9.9-1-x86_64.spk",
+			"sha256": "77078b416685703ffa2c7bfca3509cac3eb60d5263a3c697410a279d254189bf",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/deno-2.9.9-1-x86_64.spk"
+		},
+		{
+			"name": "desktop-file-utils",
+			"version": "0.29",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib"
+			],
+			"filename": "desktop-file-utils-0.29-2-x86_64.spk",
+			"sha256": "1560747a341c0ec0bd2d78d14c26441a249f81caf63c869f154a38ab2b2e1933",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/desktop-file-utils-0.29-2-x86_64.spk"
+		},
+		{
+			"name": "difftastic",
+			"version": "0.72.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "difftastic-0.72.0-1-x86_64.spk",
+			"sha256": "aa31a1e46fd1c32eb77cade8a81978d5c4e86120dd4aedb27dd09e914b0a6b4a",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/difftastic-0.72.0-1-x86_64.spk"
+		},
+		{
+			"name": "diffutils",
+			"version": "3.12",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "diffutils-3.12-1-x86_64.spk",
+			"sha256": "169343bdc4da2ec3003034ca9520c0dc1c75da4054a4abfa76701fc414c959d3",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/diffutils-3.12-1-x86_64.spk"
+		},
+		{
+			"name": "direnv",
+			"version": "2.38.2",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "direnv-2.38.2-1-x86_64.spk",
+			"sha256": "a874bc50bae90c403d704b2a3df7e4a142dd77fee9b0bbcd90d6078bdcfa3ad3",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/direnv-2.38.2-1-x86_64.spk"
+		},
+		{
+			"name": "dive",
+			"version": "0.13.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "dive-0.13.1-1-x86_64.spk",
+			"sha256": "b8002bebab42f68d6bdae93f5af36b59e7a4649aeed785ec8c20ea8e7282c23d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/dive-0.13.1-1-x86_64.spk"
+		},
+		{
+			"name": "dlv",
+			"version": "1.27.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "dlv-1.27.2-1-x86_64.spk",
+			"sha256": "2f273a44480904acef9cb3d068b1cecc53a345eba2d5ec3e76b28fa05cf8b7fb",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/dlv-1.27.2-1-x86_64.spk"
+		},
+		{
+			"name": "dosfstools",
+			"version": "4.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "dosfstools-4.2-1-x86_64.spk",
+			"sha256": "ddfa1f46910bfa791492ab8b6bdb4f4fe14c3876e3480da7a5f60cfdef712468",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.7/dosfstools-4.2-1-x86_64.spk"
+		},
+		{
+			"name": "dprint",
+			"version": "0.67.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "dprint-0.67.1-1-x86_64.spk",
+			"sha256": "3f6ec97d221a48bf941d2b19bd30fd7833ff7f816c2cf175c536bcb3494d0759",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/dprint-0.67.1-1-x86_64.spk"
+		},
+		{
+			"name": "dracut",
+			"version": "113",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"bash",
+				"coreutils",
+				"cpio",
+				"findutils",
+				"grep",
+				"gzip",
+				"kmod",
+				"lvm2",
+				"sed",
+				"systemd",
+				"util-linux"
+			],
+			"filename": "dracut-113-1-x86_64.spk",
+			"sha256": "1ea27b816193b7e18daa18f34e19dd57c7a295fe87df485ac4fb8f7f142aaae0",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/dracut-113-1-x86_64.spk"
+		},
+		{
+			"name": "dua",
+			"version": "3.2.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "dua-3.2.0-1-x86_64.spk",
+			"sha256": "5803b01ef789fb7ecb005c8026dd137f6d1e6bf3d453bb8331da7ffdb636b652",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/dua-3.2.0-1-x86_64.spk"
+		},
+		{
+			"name": "duckdb",
+			"version": "2.0.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++"
+			],
+			"filename": "duckdb-2.0.1-1-x86_64.spk",
+			"sha256": "5751b2b6f4f1c23242c9a47b064490c8c37e4b2c0c2e3116b20fa2dfed453c83",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/duckdb-2.0.1-1-x86_64.spk"
+		},
+		{
+			"name": "duf",
+			"version": "0.9.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "duf-0.9.1-1-x86_64.spk",
+			"sha256": "e460b1208104b8df2e66aa93427c4756abffbf64a666defc7761a3db77c48904",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/duf-0.9.1-1-x86_64.spk"
+		},
+		{
+			"name": "dufs",
+			"version": "0.47.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "dufs-0.47.0-1-x86_64.spk",
+			"sha256": "617c2a1c73e9896b3f026d4c5717e936face42eebc04b704aca131ac16120a45",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/dufs-0.47.0-1-x86_64.spk"
+		},
+		{
+			"name": "duktape",
+			"version": "2.7.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "duktape-2.7.0-1-x86_64.spk",
+			"sha256": "0ce6f336250cc68f5f683f4148324bd18a798718f47e58079e5f73830fd5cd10",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/duktape-2.7.0-1-x86_64.spk"
+		},
+		{
+			"name": "dust",
+			"version": "1.2.8",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "dust-1.2.8-1-x86_64.spk",
+			"sha256": "ff1834d065d7aea4894e70c2776068ebee8bef11201dcde43b8aa3a3b2e147cd",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/dust-1.2.8-1-x86_64.spk"
+		},
+		{
+			"name": "e2fsprogs",
+			"version": "1.47.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"util-linux"
+			],
+			"filename": "e2fsprogs-1.47.4-1-x86_64.spk",
+			"sha256": "4b081a0a0b39cfec0e8e12c89a931dd736cea70177ba74320558d7989cd66c06",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.7/e2fsprogs-1.47.4-1-x86_64.spk"
+		},
+		{
+			"name": "editorconfig-checker",
+			"version": "4.0.2",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "editorconfig-checker-4.0.2-1-x86_64.spk",
+			"sha256": "460f3172d9e125e332dd74160be7100ac7c6404d760925636fdcacbec1c1fb61",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/editorconfig-checker-4.0.2-1-x86_64.spk"
+		},
+		{
+			"name": "eget",
+			"version": "1.3.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "eget-1.3.4-1-x86_64.spk",
+			"sha256": "8c440857063d6fac87f7b6e85f1ffb4a0c30f4a71a4a3cb834d36e31aa73165d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/eget-1.3.4-1-x86_64.spk"
+		},
+		{
+			"name": "eksctl",
+			"version": "0.234.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "eksctl-0.234.0-1-x86_64.spk",
+			"sha256": "a7c71c3f389260bb1157964d01d595e005d5c1a0ed94dc6d85535c3292c1556f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/eksctl-0.234.0-1-x86_64.spk"
+		},
+		{
+			"name": "expat",
+			"version": "2.11.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "expat-2.11.0-1-x86_64.spk",
+			"sha256": "30ead8123e429b98ddd2d9590bc4d35c00517c65540d3488f446686178159ce7",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/expat-2.11.0-1-x86_64.spk"
+		},
+		{
+			"name": "eza",
+			"version": "0.23.5",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "eza-0.23.5-1-x86_64.spk",
+			"sha256": "7d170646fe80058270c455b51c246c6aecef6d074bdec4c18fa79c034cac3249",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/eza-0.23.5-1-x86_64.spk"
+		},
+		{
+			"name": "fastfetch",
+			"version": "2.72.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "fastfetch-2.72.0-1-x86_64.spk",
+			"sha256": "7b3a66bc332dcec6c758cd84b9b9ae0fee1af27fc55b834fc900f7ce4728bb97",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.11/fastfetch-2.72.0-1-x86_64.spk"
+		},
+		{
+			"name": "fd",
+			"version": "10.5.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "fd-10.5.2-1-x86_64.spk",
+			"sha256": "8e888843c4c4b0cc74dde1ba3129bd127310acab8ef4cde4576140b5a0ad381f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/fd-10.5.2-1-x86_64.spk"
+		},
+		{
+			"name": "fdupes",
+			"version": "2.5.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"ncurses",
+				"pcre2-32",
+				"sqlite"
+			],
+			"filename": "fdupes-2.5.2-1-x86_64.spk",
+			"sha256": "8d96207798b5e07cb404d496b0bb6d46210c9a053fa7ceb06c4f6a3f6e40acfd",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/fdupes-2.5.2-1-x86_64.spk"
+		},
+		{
+			"name": "ffmpeg",
+			"version": "9.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"zlib",
+				"libbz2",
+				"xz",
+				"openssl"
+			],
+			"filename": "ffmpeg-9.1-1-x86_64.spk",
+			"sha256": "fdd633969a79a86991bd1dfede8a8dc1118d58a82739967d799d845a3d554df8",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/ffmpeg-9.1-1-x86_64.spk"
+		},
+		{
+			"name": "findutils",
+			"version": "4.10.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "findutils-4.10.0-1-x86_64.spk",
+			"sha256": "8daae345314e673689bfa0b639ce062de4b1aa26d06551f281525d5cc8dcb7d2",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/findutils-4.10.0-1-x86_64.spk"
+		},
+		{
+			"name": "firefox",
+			"version": "162.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"alsa-lib",
+				"at-spi2-core",
+				"bash",
+				"ca-certificates",
+				"cairo",
+				"dbus",
+				"dejavu-fonts",
+				"fontconfig",
+				"freetype",
+				"gdk-pixbuf",
+				"glib",
+				"glibc",
+				"gtk3",
+				"libgcc",
+				"libstdc++",
+				"libx11",
+				"libxcb",
+				"libxcomposite",
+				"libxcursor",
+				"libxdamage",
+				"libxext",
+				"libxfixes",
+				"libxi",
+				"libxrandr",
+				"libxrender",
+				"pango"
+			],
+			"filename": "firefox-162.0-1-x86_64.spk",
+			"sha256": "275811633936d065eab696beae329a1df6ab08449c3ce26a25b621ca49ddbd43",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.6/firefox-162.0-1-x86_64.spk"
+		},
+		{
+			"name": "fish",
+			"version": "4.9.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates",
+				"ncurses"
+			],
+			"filename": "fish-4.9.3-1-x86_64.spk",
+			"sha256": "315bc2f02b473c01b29c8f0f91b2db986ccf0c641b594bf0ce30c10ee73c6f50",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/fish-4.9.3-1-x86_64.spk"
+		},
+		{
+			"name": "flatpak",
+			"version": "1.18.6",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"libcap",
+				"libarchive",
+				"curl",
+				"libxml2",
+				"zstd",
+				"systemd",
+				"dbus",
+				"ostree",
+				"bubblewrap",
+				"xdg-dbus-proxy",
+				"libseccomp",
+				"json-glib",
+				"appstream",
+				"gdk-pixbuf",
+				"gpgme",
+				"fuse3",
+				"libxau",
+				"wayland",
+				"polkit"
+			],
+			"filename": "flatpak-1.18.6-2-x86_64.spk",
+			"sha256": "028332e4ea74be5503dcfe2b5138c4dd198480068538191df546a9073b875bb9",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/flatpak-1.18.6-2-x86_64.spk"
+		},
+		{
+			"name": "flex",
+			"version": "2.6.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"m4"
+			],
+			"filename": "flex-2.6.4-1-x86_64.spk",
+			"sha256": "a61d4ff0adc8963db73ab8f7acb9a9f615e633c3dba8406715abe69f2c144cd6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/flex-2.6.4-1-x86_64.spk"
+		},
+		{
+			"name": "flux",
+			"version": "2.10.2",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "flux-2.10.2-1-x86_64.spk",
+			"sha256": "1ba5d734ead994627ee50bb96b0f7ba5b7edc3d950a0af2e5be92938310dbb1f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/flux-2.10.2-1-x86_64.spk"
+		},
+		{
+			"name": "fnm",
+			"version": "1.39.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"ca-certificates"
+			],
+			"filename": "fnm-1.39.0-1-x86_64.spk",
+			"sha256": "41a5dbd3083d4c5731da5c1f41804ff05f23d9032e3dc1fecc97f6cfc5dc8034",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/fnm-1.39.0-1-x86_64.spk"
+		},
+		{
+			"name": "fontconfig",
+			"version": "2.18.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"freetype",
+				"expat"
+			],
+			"filename": "fontconfig-2.18.4-1-x86_64.spk",
+			"sha256": "29fc53d3f7edfb74df911e44f0c40b959a32050d6242b62f58566d6ee9223316",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/fontconfig-2.18.4-1-x86_64.spk"
+		},
+		{
+			"name": "freetype",
+			"version": "2.15.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"zlib"
+			],
+			"filename": "freetype-2.15.0-1-x86_64.spk",
+			"sha256": "612314467a0d7840f4bc2a29dca7a3ae00407398ea784a8a2bda3be8eb647d84",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/freetype-2.15.0-1-x86_64.spk"
+		},
+		{
+			"name": "fribidi",
+			"version": "1.0.18",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "fribidi-1.0.18-1-x86_64.spk",
+			"sha256": "caf4a9772e8282b07abbf4b0728f229bfc80888b6aea68ac784ad6fc6f40471e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/fribidi-1.0.18-1-x86_64.spk"
+		},
+		{
+			"name": "fuse3",
+			"version": "3.18.3",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "fuse3-3.18.3-2-x86_64.spk",
+			"sha256": "99e832dc7aa4221a4286ade039bf7b8365586ec81423b5f92463e705d02eb168",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/fuse3-3.18.3-2-x86_64.spk"
+		},
+		{
+			"name": "fx",
+			"version": "40.0.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "fx-40.0.2-1-x86_64.spk",
+			"sha256": "ebd8be5a15bdc3625a159e6a09cef622164b021c26c4e54507b6d93dd9332082",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/fx-40.0.2-1-x86_64.spk"
+		},
+		{
+			"name": "fzf",
+			"version": "0.75.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "fzf-0.75.0-1-x86_64.spk",
+			"sha256": "de0d921d264a7c1fba7877d0efba3e3e3b5bdda7a6c9f106df6746f79f3df5e6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.11/fzf-0.75.0-1-x86_64.spk"
+		},
+		{
+			"name": "g++",
+			"version": "16.2.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"gcc"
+			],
+			"filename": "g++-16.2.0-1-x86_64.spk",
+			"sha256": "ee2a8652492ca20d0c31d31b61416d61aa27d22a4a5bf108904e9206d4ac81a6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/g++-16.2.0-1-x86_64.spk"
+		},
+		{
+			"name": "gawk",
+			"version": "5.4.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "gawk-5.4.1-1-x86_64.spk",
+			"sha256": "1ecbc054b219a19f31d20687e9db7a574ae38090fdf9f4c53b69e518036ad6d1",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/gawk-5.4.1-1-x86_64.spk"
+		},
+		{
+			"name": "gcc",
+			"version": "16.2.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"binutils",
+				"glibc-devel",
+				"libatomic",
+				"libgcc",
+				"libstdc++",
+				"linux-headers"
+			],
+			"filename": "gcc-16.2.0-2-x86_64.spk",
+			"sha256": "f9bf977e378ba4e8bb8f7b4f1dc347692c2ab270a068426e4053dfd46c245444",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/gcc-16.2.0-2-x86_64.spk"
+		},
+		{
+			"name": "gdk-pixbuf",
+			"version": "2.44.8",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libpng",
+				"glib"
+			],
+			"filename": "gdk-pixbuf-2.44.8-2-x86_64.spk",
+			"sha256": "c8bc18197e94928bacaf41355d3bc3c7896bca46854731769ab1f18a33329d38",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/gdk-pixbuf-2.44.8-2-x86_64.spk"
+		},
+		{
+			"name": "gdu",
+			"version": "6.0.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "gdu-6.0.0-1-x86_64.spk",
+			"sha256": "f3b9008e80cfec059f49694d61fec6dc4b25fb31e1c374b9d5ee32015db4ce29",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/gdu-6.0.0-1-x86_64.spk"
+		},
+		{
+			"name": "gettext",
+			"version": "1.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"libxml2",
+				"ncurses"
+			],
+			"filename": "gettext-1.0-1-x86_64.spk",
+			"sha256": "45878d315ff6ecc1161479ef68eb02f94cfe7d5559db20eb93a73f22c689d3cc",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/gettext-1.0-1-x86_64.spk"
+		},
+		{
+			"name": "gh",
+			"version": "2.107.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates",
+				"git"
+			],
+			"filename": "gh-2.107.0-1-x86_64.spk",
+			"sha256": "a5cbf026b74132a8def94979dc99efc9913af2eecfec2ba3b4d68cefef5a03cd",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/gh-2.107.0-1-x86_64.spk"
+		},
+		{
+			"name": "git",
+			"version": "2.56.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"bash",
+				"ca-certificates",
+				"curl",
+				"expat",
+				"glibc",
+				"openssl",
+				"zlib"
+			],
+			"filename": "git-2.56.1-1-x86_64.spk",
+			"sha256": "c48466857e53253b22762c6d659c7791a7462c29e153b68d152aaece60a75539",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.7/git-2.56.1-1-x86_64.spk"
+		},
+		{
+			"name": "git-absorb",
+			"version": "0.9.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"git"
+			],
+			"filename": "git-absorb-0.9.0-1-x86_64.spk",
+			"sha256": "78f031f0129535a71f84c8bf4fcb9051ff69a09f18f957d23da167db793e0e18",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/git-absorb-0.9.0-1-x86_64.spk"
+		},
+		{
+			"name": "git-cliff",
+			"version": "2.14.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"git"
+			],
+			"filename": "git-cliff-2.14.2-1-x86_64.spk",
+			"sha256": "5ee5a1b266530e4c3f37becc7feda58bebee747471c52a80eca4a6070bc5ff0d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/git-cliff-2.14.2-1-x86_64.spk"
+		},
+		{
+			"name": "git-lfs",
+			"version": "3.8.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"git"
+			],
+			"filename": "git-lfs-3.8.1-1-x86_64.spk",
+			"sha256": "332505c66f4e7986124c4729d8cbdf46bfe0dd93f6fa9e800e1129f71efba551",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/git-lfs-3.8.1-1-x86_64.spk"
+		},
+		{
+			"name": "gitleaks",
+			"version": "8.30.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"git"
+			],
+			"filename": "gitleaks-8.30.1-1-x86_64.spk",
+			"sha256": "344a15dce6a54c8499c72215cedfc88c7b9b963c6de5321c99d57db950950e36",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/gitleaks-8.30.1-1-x86_64.spk"
+		},
+		{
+			"name": "gitui",
+			"version": "0.28.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "gitui-0.28.1-1-x86_64.spk",
+			"sha256": "edcba671a24a4f77f1908e039afc036763fde4154666445290ca2e8e14d54798",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/gitui-0.28.1-1-x86_64.spk"
+		},
+		{
+			"name": "glib",
+			"version": "2.88.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libffi",
+				"pcre2",
+				"util-linux",
+				"zlib"
+			],
+			"filename": "glib-2.88.4-1-x86_64.spk",
+			"sha256": "17b81c98b2a179dfee0afb4b3160400ce9bb3efe7ecddd12b93074927038bb97",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/glib-2.88.4-1-x86_64.spk"
+		},
+		{
+			"name": "glibc",
+			"version": "2.44",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "glibc-2.44-1-x86_64.spk",
+			"sha256": "7cf5a64a41d1894695b6f8955f6e0ce3e0c76c81a3b858b365fdd1e8b413d383",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/glibc-2.44-1-x86_64.spk"
+		},
+		{
+			"name": "glibc-devel",
+			"version": "2.44",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "glibc-devel-2.44-2-x86_64.spk",
+			"sha256": "fadd02e2b50e369dbbdb4462c2fb8af3709f1c9a54103a1c875b2a0e28645772",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/glibc-devel-2.44-2-x86_64.spk"
+		},
+		{
+			"name": "glibc-locale",
+			"version": "2.44",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "glibc-locale-2.44-1-x86_64.spk",
+			"sha256": "fde030c82a1e1ad62abbcd6d2deabb54ca442703e62bb54cc08d30200e3e8a52",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/glibc-locale-2.44-1-x86_64.spk"
+		},
+		{
+			"name": "glow",
+			"version": "3.1.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "glow-3.1.0-1-x86_64.spk",
+			"sha256": "92dfe0cc46021f0ea60ebe577dab18386619c73bf979abbc05c73a0954ed14fc",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/glow-3.1.0-1-x86_64.spk"
+		},
+		{
+			"name": "gmp",
+			"version": "6.3.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "gmp-6.3.0-1-x86_64.spk",
+			"sha256": "e2b9a6d39b1e36fa3d1988ae2f6cd2002f57a99ec3e77aaf03f4ac0b502b7ff0",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/gmp-6.3.0-1-x86_64.spk"
+		},
+		{
+			"name": "gnupg",
+			"version": "2.4.9",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgpg-error",
+				"libgcrypt",
+				"libassuan",
+				"libksba",
+				"npth",
+				"pinentry",
+				"zlib",
+				"libbz2"
+			],
+			"filename": "gnupg-2.4.9-2-x86_64.spk",
+			"sha256": "a2a23bd555c4f851cbdf09b6297b71de8f5e6c8756a806d8794515b0945e1802",
+			"url": "https://github.com/SilenLinux/packages/releases/download/index-15/gnupg-2.4.9-2-x86_64.spk"
+		},
+		{
+			"name": "gnutls",
+			"version": "3.8.14",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"gmp",
+				"libtasn1",
+				"nettle",
+				"zlib"
+			],
+			"filename": "gnutls-3.8.14-1-x86_64.spk",
+			"sha256": "1a6fdc74617943150b8c42561fe90735df8093e70c8727716c2e43dbd5801528",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/gnutls-3.8.14-1-x86_64.spk"
+		},
+		{
+			"name": "go",
+			"version": "1.27.5",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"ca-certificates"
+			],
+			"filename": "go-1.27.5-1-x86_64.spk",
+			"sha256": "188c77b8b5e43f9cefd6d7202c598753f51e1ecd1ebbb5bc251e229a160deb6b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/go-1.27.5-1-x86_64.spk"
+		},
+		{
+			"name": "gocryptfs",
+			"version": "2.7.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"fuse3"
+			],
+			"filename": "gocryptfs-2.7.0-1-x86_64.spk",
+			"sha256": "f806e24682e9ed83e35d9a8ea85c4b7a8111e3a33584ca77abb36a9f90176fe4",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/gocryptfs-2.7.0-1-x86_64.spk"
+		},
+		{
+			"name": "godot",
+			"version": "4.8",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates",
+				"libxkbcommon",
+				"libxcursor",
+				"libxi",
+				"mesa",
+				"alsa-lib"
+			],
+			"filename": "godot-4.8-1-x86_64.spk",
+			"sha256": "7f5444683221c89f3f62dd18a779dfcc5d286eb66f4b59ae6533da3ce8a29577",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/godot-4.8-1-x86_64.spk"
+		},
+		{
+			"name": "gojq",
+			"version": "0.12.21",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "gojq-0.12.21-1-x86_64.spk",
+			"sha256": "fad92786b56e5557f26feb5ac7c877b56ee9606f6a3e94ad6478d2ff6fb6fa9d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/gojq-0.12.21-1-x86_64.spk"
+		},
+		{
+			"name": "golangci-lint",
+			"version": "2.16.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "golangci-lint-2.16.0-1-x86_64.spk",
+			"sha256": "40613b78f662ca02bd2165a9df5476e67446842335a65334fed14b09c838d21d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/golangci-lint-2.16.0-1-x86_64.spk"
+		},
+		{
+			"name": "goreleaser",
+			"version": "2.20.6",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"git",
+				"ca-certificates"
+			],
+			"filename": "goreleaser-2.20.6-1-x86_64.spk",
+			"sha256": "ede58d337c916b217b8ece6d33011382b3c33c1a83cc0fa4610f5e6ea979fa5f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/goreleaser-2.20.6-1-x86_64.spk"
+		},
+		{
+			"name": "gperf",
+			"version": "3.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++"
+			],
+			"filename": "gperf-3.3-1-x86_64.spk",
+			"sha256": "032337168ddece21eb986db6e8f3126900692ebc62d407af67d87868543288d8",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/gperf-3.3-1-x86_64.spk"
+		},
+		{
+			"name": "gpgme",
+			"version": "2.3.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgpg-error",
+				"libassuan",
+				"gnupg"
+			],
+			"filename": "gpgme-2.3.1-1-x86_64.spk",
+			"sha256": "914a71daacf60d29d081d3572f14d5a4781fbc550c76beec1ad67a0dec19bc05",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/gpgme-2.3.1-1-x86_64.spk"
+		},
+		{
+			"name": "gping",
+			"version": "1.21.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"bash"
+			],
+			"filename": "gping-1.21.0-1-x86_64.spk",
+			"sha256": "b40d831d3ab0e3999cc4384993f202287fb0b7943543e16d05be5a3dce53ea66",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/gping-1.21.0-1-x86_64.spk"
+		},
+		{
+			"name": "granted",
+			"version": "0.40.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "granted-0.40.0-2-x86_64.spk",
+			"sha256": "f88627f333d0a8c929ba3f73a5166facc2d3dd60ff4806528edc2531b0243e9e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/granted-0.40.0-2-x86_64.spk"
+		},
+		{
+			"name": "grep",
+			"version": "3.12",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "grep-3.12-1-x86_64.spk",
+			"sha256": "bbb35df27d17b0488859d669019c4ff3045a07a99d473bd63b899ab088cbd597",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/grep-3.12-1-x86_64.spk"
+		},
+		{
+			"name": "grex",
+			"version": "1.4.6",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "grex-1.4.6-1-x86_64.spk",
+			"sha256": "2ef70dfa52e785edf41dc123a9b192f031e707063a09952145874080ef91116f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/grex-1.4.6-1-x86_64.spk"
+		},
+		{
+			"name": "grpcurl",
+			"version": "1.9.4",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "grpcurl-1.9.4-1-x86_64.spk",
+			"sha256": "cdfa6a847d96e407aa19d3877f744adf90b693e957424c94df5661327ce7cd23",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/grpcurl-1.9.4-1-x86_64.spk"
+		},
+		{
+			"name": "gsettings-desktop-schemas",
+			"version": "49.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "gsettings-desktop-schemas-49.1-1-x86_64.spk",
+			"sha256": "fd0cff096bbfd4b6e55053fa66300aa0c2baa1eef6f421eae74846ba07dd51ca",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/gsettings-desktop-schemas-49.1-1-x86_64.spk"
+		},
+		{
+			"name": "gst-plugins-base",
+			"version": "1.28.10",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"gstreamer",
+				"alsa-lib",
+				"pango",
+				"libx11",
+				"libxext",
+				"libxi"
+			],
+			"filename": "gst-plugins-base-1.28.10-1-x86_64.spk",
+			"sha256": "0487ab5bef78be5cc9a5339a6084389122b46636233a142304e31b6b50887c8e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/gst-plugins-base-1.28.10-1-x86_64.spk"
+		},
+		{
+			"name": "gstreamer",
+			"version": "1.28.10",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib"
+			],
+			"filename": "gstreamer-1.28.10-1-x86_64.spk",
+			"sha256": "6e92ccd5e121bbd5c128305c6f267c50b4056322faad7d4a43b2583dc2f1d8ab",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/gstreamer-1.28.10-1-x86_64.spk"
+		},
+		{
+			"name": "gtk3",
+			"version": "3.24.52",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"at-spi2-core",
+				"cairo",
+				"fontconfig",
+				"freetype",
+				"fribidi",
+				"gdk-pixbuf",
+				"harfbuzz",
+				"libepoxy",
+				"libx11",
+				"libxcomposite",
+				"libxcursor",
+				"libxdamage",
+				"libxext",
+				"libxfixes",
+				"libxi",
+				"libxkbcommon",
+				"libxrandr",
+				"libxrender",
+				"pango",
+				"wayland"
+			],
+			"filename": "gtk3-3.24.52-1-x86_64.spk",
+			"sha256": "dd5dbb783d88bb4e1b406aa5adff0ab716ec4a75d232214f2b758e28549498e4",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.6/gtk3-3.24.52-1-x86_64.spk"
+		},
+		{
+			"name": "gum",
+			"version": "2.0.2",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "gum-2.0.2-1-x86_64.spk",
+			"sha256": "9ce02c3e13963704c3012c258355c78a897b0c2eb9d96f3903ec87a34fff88a3",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/gum-2.0.2-1-x86_64.spk"
+		},
+		{
+			"name": "gvfs",
+			"version": "1.58.5",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"gsettings-desktop-schemas",
+				"glib"
+			],
+			"filename": "gvfs-1.58.5-2-x86_64.spk",
+			"sha256": "4b4c9e3ae6ed887042f05e24974cd62370e76d69c8147086b32f93f50a0e9864",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/gvfs-1.58.5-2-x86_64.spk"
+		},
+		{
+			"name": "gzip",
+			"version": "1.15",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "gzip-1.15-1-x86_64.spk",
+			"sha256": "772b508726b651b35c330b7bd41b50834cdb2e4dd34bb9ffa821874d275bd6d1",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/gzip-1.15-1-x86_64.spk"
+		},
+		{
+			"name": "hadolint",
+			"version": "2.16.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "hadolint-2.16.1-1-x86_64.spk",
+			"sha256": "b5b4caad711c7901f4e3db651f798df24a05e1ee3dd5ea2a32e68970fbdb60c2",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/hadolint-2.16.1-1-x86_64.spk"
+		},
+		{
+			"name": "harfbuzz",
+			"version": "15.2.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"freetype"
+			],
+			"filename": "harfbuzz-15.2.0-1-x86_64.spk",
+			"sha256": "dd8e32c5158ca333b154f632df0de18514916d0950d29f1e1b59fa3998d95d5c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/harfbuzz-15.2.0-1-x86_64.spk"
+		},
+		{
+			"name": "hcledit",
+			"version": "0.2.19",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "hcledit-0.2.19-1-x86_64.spk",
+			"sha256": "d37cec1cafee40ed58a3b22d35cbf9296ff9e57d025ab4af11296fe7b2bda4fa",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/hcledit-0.2.19-1-x86_64.spk"
+		},
+		{
+			"name": "helix",
+			"version": "25.07.1",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++"
+			],
+			"filename": "helix-25.07.1-2-x86_64.spk",
+			"sha256": "5633c3bfbe74edbd8c83a53fa6eb3c99ce622c979a94c8fe77a41cb7ad604363",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/helix-25.07.1-2-x86_64.spk"
+		},
+		{
+			"name": "hello",
+			"version": "2.12.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "hello-2.12.1-1-x86_64.spk",
+			"sha256": "2ab3c3bad51aad0e459f6b940861a33c90181f9853440ff3f497b3d0c052f291",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.11/hello-2.12.1-1-x86_64.spk"
+		},
+		{
+			"name": "helmfile",
+			"version": "1.9.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "helmfile-1.9.0-1-x86_64.spk",
+			"sha256": "207295cd3151b40b1c2f0655fa22b5c42b7a0567950d7795d30f8a8d61c440fd",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/helmfile-1.9.0-1-x86_64.spk"
+		},
+		{
+			"name": "hicolor-icon-theme",
+			"version": "0.18",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "hicolor-icon-theme-0.18-1-x86_64.spk",
+			"sha256": "2f43e226c9dfd227884d1be9678cfe3e95a0d9ab0fab63335a983824dece3c66",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/hicolor-icon-theme-0.18-1-x86_64.spk"
+		},
+		{
+			"name": "hledger",
+			"version": "2.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "hledger-2.0-1-x86_64.spk",
+			"sha256": "911c6057eddb29490f216400591c04a52b3735ee9320f07edde4e56ad004466e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/hledger-2.0-1-x86_64.spk"
+		},
+		{
+			"name": "htmlq",
+			"version": "0.4.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "htmlq-0.4.0-1-x86_64.spk",
+			"sha256": "bb3a20472e26e5462675e732288627b78c4e1899de023475e4eedc95f87fc4b0",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/htmlq-0.4.0-1-x86_64.spk"
+		},
+		{
+			"name": "htop",
+			"version": "3.5.3",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"ncurses"
+			],
+			"filename": "htop-3.5.3-2-x86_64.spk",
+			"sha256": "9c3d7abe36b70db1286f81aea3331428de62266de7f0a413639e59ed76078fab",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12/htop-3.5.3-2-x86_64.spk"
+		},
+		{
+			"name": "hugo",
+			"version": "0.172.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "hugo-0.172.3-1-x86_64.spk",
+			"sha256": "6502708b41e99ea8762d9ccbcadb855d893f157c1cc88d20f55f7d23252b4308",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/hugo-0.172.3-1-x86_64.spk"
+		},
+		{
+			"name": "hyperfine",
+			"version": "2.0.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "hyperfine-2.0.0-1-x86_64.spk",
+			"sha256": "28f58bfb1fb4a671ac76e93d88aff78a11a662b4992f214f6678afa2fe442751",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/hyperfine-2.0.0-1-x86_64.spk"
+		},
+		{
+			"name": "imagemagick",
+			"version": "7.1.2-38",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"libpng",
+				"zlib",
+				"libbz2",
+				"xz",
+				"libxml2",
+				"freetype",
+				"fontconfig",
+				"cairo",
+				"glib",
+				"harfbuzz",
+				"pango",
+				"zstd"
+			],
+			"filename": "imagemagick-7.1.2-38-2-x86_64.spk",
+			"sha256": "1f6585921c59fc4e5cd14797da8eea6f0b0218fcbd0e91732c91c0e32d222456",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/imagemagick-7.1.2-38-2-x86_64.spk"
+		},
+		{
+			"name": "iperf3",
+			"version": "3.22.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"openssl"
+			],
+			"filename": "iperf3-3.22.1-1-x86_64.spk",
+			"sha256": "a61575f32c2c43acce1a57ddd20accb7205fd39d64d57fe9076fbce7df65652b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/iperf3-3.22.1-1-x86_64.spk"
+		},
+		{
+			"name": "iproute2",
+			"version": "7.3.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "iproute2-7.3.0-1-x86_64.spk",
+			"sha256": "24c7f1fa0887b767d44c4c09e84b3de474c938ffbbfe7ad3ec8e48c20db74579",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/iproute2-7.3.0-1-x86_64.spk"
+		},
+		{
+			"name": "jc",
+			"version": "1.26.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "jc-1.26.3-1-x86_64.spk",
+			"sha256": "911fd7415a5a662effccfc9893f8b93e0e25fb0bfc12ed491b29ed754878d126",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/jc-1.26.3-1-x86_64.spk"
+		},
+		{
+			"name": "jdk21",
+			"version": "21.0.13.1+2",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates",
+				"zlib",
+				"alsa-lib",
+				"libx11",
+				"libxext",
+				"libxi",
+				"libxrender",
+				"libxtst"
+			],
+			"filename": "jdk21-21.0.13.1+2-2-x86_64.spk",
+			"sha256": "c81994c504ae82eb7d3589a0011bb2f73f4e9ed6908e1c5e3f2d1e49db521ea0",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/jdk21-21.0.13.1+2-2-x86_64.spk"
+		},
+		{
+			"name": "jdk25",
+			"version": "25.0.5.1+2",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates",
+				"zlib",
+				"alsa-lib",
+				"libx11",
+				"libxext",
+				"libxi",
+				"libxrender",
+				"libxtst"
+			],
+			"filename": "jdk25-25.0.5.1+2-2-x86_64.spk",
+			"sha256": "754eed09198295a93564caa08d2044adb4b1a7a153dc2cd54a1b7cd4d47890bf",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/jdk25-25.0.5.1+2-2-x86_64.spk"
+		},
+		{
+			"name": "jj",
+			"version": "0.48.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"git"
+			],
+			"filename": "jj-0.48.0-1-x86_64.spk",
+			"sha256": "4e56bf95f9dc59dc08b33bf8c597357a40750b097967600c848a04c5d9c42c8f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/jj-0.48.0-1-x86_64.spk"
+		},
+		{
+			"name": "jless",
+			"version": "0.9.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxcb"
+			],
+			"filename": "jless-0.9.0-1-x86_64.spk",
+			"sha256": "c62804ce2128ad2d9fdc213c82a9e7ee41ba0b1754254423960632a6d93afdbc",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/jless-0.9.0-1-x86_64.spk"
+		},
+		{
+			"name": "jq",
+			"version": "1.8.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "jq-1.8.2-1-x86_64.spk",
+			"sha256": "27c2f6cb665119e8f1982eb6417580647cf4e6a5737fe559b81953c8d0eca679",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/jq-1.8.2-1-x86_64.spk"
+		},
+		{
+			"name": "jq-lsp",
+			"version": "0.1.19",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "jq-lsp-0.1.19-1-x86_64.spk",
+			"sha256": "9495a06e125d97ed6cb5a94e42ba83483bf4b080d1cf7b4000fcf477033f47c0",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/jq-lsp-0.1.19-1-x86_64.spk"
+		},
+		{
+			"name": "json-glib",
+			"version": "1.10.8",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib"
+			],
+			"filename": "json-glib-1.10.8-2-x86_64.spk",
+			"sha256": "c3d1bb2a1ca02bde3e78091b1b4a9d1eadf5b060a049c56d886328fadf80eb9d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/json-glib-1.10.8-2-x86_64.spk"
+		},
+		{
+			"name": "just",
+			"version": "1.59.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "just-1.59.0-1-x86_64.spk",
+			"sha256": "4a1290891eba462b336bf1b42c14911497e3c1b1b372bd27cdb1d7f586da759a",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/just-1.59.0-1-x86_64.spk"
+		},
+		{
+			"name": "k9s",
+			"version": "0.60.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "k9s-0.60.0-1-x86_64.spk",
+			"sha256": "31122e1b852e21afa17d9c5037fc0e6e9fffb23faf07921334467abb12bcb01c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/k9s-0.60.0-1-x86_64.spk"
+		},
+		{
+			"name": "kakoune",
+			"version": "2026.05.21",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "kakoune-2026.05.21-1-x86_64.spk",
+			"sha256": "7bf59d89f50e63df8b4819d9275b2bf884996d2dfca5770c3041bbbab723ba3a",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/kakoune-2026.05.21-1-x86_64.spk"
+		},
+		{
+			"name": "kbd",
+			"version": "2.10.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libxkbcommon",
+				"xkeyboard-config"
+			],
+			"filename": "kbd-2.10.0-1-x86_64.spk",
+			"sha256": "39e6e3556e30bbfdd14b3ca4e1600b96a2a48aec6b2b1c70d1a4a484fad2f8c1",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/kbd-2.10.0-1-x86_64.spk"
+		},
+		{
+			"name": "kmod",
+			"version": "34.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "kmod-34.2-1-x86_64.spk",
+			"sha256": "f3e4e3b6051930793cfc82b3c37c3575251640dedaeadb10f97f1eef553d1ed5",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/kmod-34.2-1-x86_64.spk"
+		},
+		{
+			"name": "kondo",
+			"version": "0.9",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "kondo-0.9-1-x86_64.spk",
+			"sha256": "f71b68a7b3d436ad6ac09585979dfd85d1709444542222450a4db92e221c2863",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/kondo-0.9-1-x86_64.spk"
+		},
+		{
+			"name": "kopia",
+			"version": "0.23.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "kopia-0.23.1-1-x86_64.spk",
+			"sha256": "b41eecd162406760e7b3788601fa23bd8b327e13aa9b5d556246e73c96478572",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/kopia-0.23.1-1-x86_64.spk"
+		},
+		{
+			"name": "kubectl",
+			"version": "1.37.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "kubectl-1.37.4-1-x86_64.spk",
+			"sha256": "1e0eb5686f62e0dbcaf25f285659546bae6ba3d880c32538f4169104b545004d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/kubectl-1.37.4-1-x86_64.spk"
+		},
+		{
+			"name": "kubectx",
+			"version": "0.11.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "kubectx-0.11.0-1-x86_64.spk",
+			"sha256": "26762dde1d5127a89d8da37168ea3c4515f33f8b054d569f85c6b2c37fa5c1fd",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/kubectx-0.11.0-1-x86_64.spk"
+		},
+		{
+			"name": "kubens",
+			"version": "0.11.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "kubens-0.11.0-1-x86_64.spk",
+			"sha256": "94fd8b27c250779d9fad8c0263e0b6b4462f0064a97168490b8497852d0fbf71",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/kubens-0.11.0-1-x86_64.spk"
+		},
+		{
+			"name": "kubeseal",
+			"version": "0.41.2",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "kubeseal-0.41.2-1-x86_64.spk",
+			"sha256": "d0ea0362f6d59a4c2ff87332317cb1d8283fc21157dee1704c3132bf76f05b9f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/kubeseal-0.41.2-1-x86_64.spk"
+		},
+		{
+			"name": "kustomize",
+			"version": "5.8.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"git",
+				"ca-certificates"
+			],
+			"filename": "kustomize-5.8.3-1-x86_64.spk",
+			"sha256": "a39ec88d56ada47e95b05c4b6f605c97ab656b653f72e54e444d0a0a44ee6833",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/kustomize-5.8.3-1-x86_64.spk"
+		},
+		{
+			"name": "lazydocker",
+			"version": "0.25.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "lazydocker-0.25.2-1-x86_64.spk",
+			"sha256": "9d3ab220460f806a5342510b84796d89022a8653f48b203cd7461afdb10c2b45",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/lazydocker-0.25.2-1-x86_64.spk"
+		},
+		{
+			"name": "lazygit",
+			"version": "0.68.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates",
+				"git"
+			],
+			"filename": "lazygit-0.68.0-1-x86_64.spk",
+			"sha256": "d676e65579462df1d2666aa2b86f15146956532280e7fb710e502ce7a9f574bf",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/lazygit-0.68.0-1-x86_64.spk"
+		},
+		{
+			"name": "lefthook",
+			"version": "2.3.3",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "lefthook-2.3.3-1-x86_64.spk",
+			"sha256": "7369e83b4df0b12f33a0177204a7c2405487f5dd202975eda950246d0f0d86ea",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/lefthook-2.3.3-1-x86_64.spk"
+		},
+		{
+			"name": "less",
+			"version": "710",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"ncurses"
+			],
+			"filename": "less-710-1-x86_64.spk",
+			"sha256": "f31cb6ebf6b6a1c2ea5429a09ebc417d7a09a048c560f69044255bfac53fc670",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/less-710-1-x86_64.spk"
+		},
+		{
+			"name": "lf",
+			"version": "42",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "lf-42-1-x86_64.spk",
+			"sha256": "987455409c8e36d10a781db8f51df6ada5e16f97a125499473b72d35fc6e394b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/lf-42-1-x86_64.spk"
+		},
+		{
+			"name": "libacl",
+			"version": "2.3.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libattr"
+			],
+			"filename": "libacl-2.3.2-1-x86_64.spk",
+			"sha256": "31593d777f75a276e7d72d4083d679a5196616634690d762942917cba6e12181",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/libacl-2.3.2-1-x86_64.spk"
+		},
+		{
+			"name": "libarchive",
+			"version": "3.8.11",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libbz2",
+				"libxml2",
+				"openssl",
+				"xz",
+				"zlib",
+				"zstd"
+			],
+			"filename": "libarchive-3.8.11-1-x86_64.spk",
+			"sha256": "82f3cd012ac80e4680ad14b823285e63a75c0c38635601bd557d7c766e65c20b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/libarchive-3.8.11-1-x86_64.spk"
+		},
+		{
+			"name": "libassuan",
+			"version": "3.0.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgpg-error"
+			],
+			"filename": "libassuan-3.0.2-1-x86_64.spk",
+			"sha256": "77df3d524308ef3f588f5ae60eb28ba8a9e7c9f5eb0bba1e750b2feeaaef79ef",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/libassuan-3.0.2-1-x86_64.spk"
+		},
+		{
+			"name": "libatomic",
+			"version": "16.2.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libatomic-16.2.0-1-x86_64.spk",
+			"sha256": "be8dd66efcee3815125d3e54819a1f1dc7feb905e774164ee7fc3ab7e27eb8c6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libatomic-16.2.0-1-x86_64.spk"
+		},
+		{
+			"name": "libattr",
+			"version": "2.5.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libattr-2.5.2-1-x86_64.spk",
+			"sha256": "47e0b4ea041cc6f43f3e1e095a16d59a768fc6953a5a925d554d11d841fa5e57",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/libattr-2.5.2-1-x86_64.spk"
+		},
+		{
+			"name": "libbz2",
+			"version": "1.0.8",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libbz2-1.0.8-1-x86_64.spk",
+			"sha256": "47bcb302d9981c61e21ab2df2a7e511212e4e0360d674f10fb08ad96a3370c84",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/libbz2-1.0.8-1-x86_64.spk"
+		},
+		{
+			"name": "libcap",
+			"version": "2.78",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libcap-2.78-1-x86_64.spk",
+			"sha256": "2b182971736a43e513eda17072eacbdeb12d9ec92c8ddd2e6859af00600c02f7",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/libcap-2.78-1-x86_64.spk"
+		},
+		{
+			"name": "libclc",
+			"version": "23.1.8",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "libclc-23.1.8-1-x86_64.spk",
+			"sha256": "f55bf4f0ba198a52100e2a59345073031d2eaaae45c75c7a38713b17c6d85e24",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/libclc-23.1.8-1-x86_64.spk"
+		},
+		{
+			"name": "libdisplay-info",
+			"version": "0.3.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libdisplay-info-0.3.0-1-x86_64.spk",
+			"sha256": "0c084e3d0038d81a2b8bcdbb12837c4c3663c03f449cadde0c16f663cd18deae",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libdisplay-info-0.3.0-1-x86_64.spk"
+		},
+		{
+			"name": "libdrm",
+			"version": "2.4.134",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libpciaccess"
+			],
+			"filename": "libdrm-2.4.134-1-x86_64.spk",
+			"sha256": "6a74227730b41f35c4cb5a6f4e40f77dc01721583fb1ebed1f1470e35f68daa7",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/libdrm-2.4.134-1-x86_64.spk"
+		},
+		{
+			"name": "libei",
+			"version": "1.6.0",
+			"release": "3",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"systemd",
+				"libevdev",
+				"libxkbcommon"
+			],
+			"filename": "libei-1.6.0-3-x86_64.spk",
+			"sha256": "e8f6d3deeaa7ec795a845753f166be177c8cc8f5604cf406100c54cfa05cacda",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/libei-1.6.0-3-x86_64.spk"
+		},
+		{
+			"name": "libelf",
+			"version": "0.197",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"zlib"
+			],
+			"filename": "libelf-0.197-2-x86_64.spk",
+			"sha256": "cf6474101dfac951bd8410b3e057ddd897dd775a54902cff69f0832d1673d6e7",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/libelf-0.197-2-x86_64.spk"
+		},
+		{
+			"name": "libepoxy",
+			"version": "1.5.10",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libx11",
+				"libglvnd"
+			],
+			"filename": "libepoxy-1.5.10-1-x86_64.spk",
+			"sha256": "4b161120bc8224b5574b28bd39b77e395ce86a45ae573586b5a7f58afaf9e532",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libepoxy-1.5.10-1-x86_64.spk"
+		},
+		{
+			"name": "libevdev",
+			"version": "1.14.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libevdev-1.14.0-1-x86_64.spk",
+			"sha256": "96cad3e515b90b129c92c79eec0d2ce00f741c64240349bd80216229f071a62c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libevdev-1.14.0-1-x86_64.spk"
+		},
+		{
+			"name": "libevent",
+			"version": "2.1.13",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"openssl"
+			],
+			"filename": "libevent-2.1.13-1-x86_64.spk",
+			"sha256": "15d4ef66eb776f8df5dd3d5c23d3a3eaafbf922ca675689b4bfdce7df11b595d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/libevent-2.1.13-1-x86_64.spk"
+		},
+		{
+			"name": "libffi",
+			"version": "3.8.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libffi-3.8.3-1-x86_64.spk",
+			"sha256": "925fca93b26ec2515a4006d1a8d5dda5465f896e91317e4ac360c110dfae48ef",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/libffi-3.8.3-1-x86_64.spk"
+		},
+		{
+			"name": "libfontenc",
+			"version": "1.1.10",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"zlib"
+			],
+			"filename": "libfontenc-1.1.10-2-x86_64.spk",
+			"sha256": "b0d8cec4f036c6293a19418508cba4876fbebba15dad5514bef6ce6976c777f5",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/libfontenc-1.1.10-2-x86_64.spk"
+		},
+		{
+			"name": "libfyaml",
+			"version": "0.9.6",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libfyaml-0.9.6-1-x86_64.spk",
+			"sha256": "334647cc1b975e7b6564587d0028d3f545764ae1b43bfee13e1c4ab3240ee6aa",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/libfyaml-0.9.6-1-x86_64.spk"
+		},
+		{
+			"name": "libgcc",
+			"version": "16.2.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libgcc-16.2.0-1-x86_64.spk",
+			"sha256": "b12ff6cf0dd684ebdb9f86080d1b7f405a785cb8912bdc685e78c9f1fe00cd4c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/libgcc-16.2.0-1-x86_64.spk"
+		},
+		{
+			"name": "libgcrypt",
+			"version": "1.12.5",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgpg-error"
+			],
+			"filename": "libgcrypt-1.12.5-1-x86_64.spk",
+			"sha256": "2f9818c09cf68c28154e637e7e473eaab067bc6c79a74b8dc1fffdaf6987167d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/libgcrypt-1.12.5-1-x86_64.spk"
+		},
+		{
+			"name": "libglvnd",
+			"version": "1.7.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libx11",
+				"libxext"
+			],
+			"filename": "libglvnd-1.7.0-1-x86_64.spk",
+			"sha256": "80ac327c44361bf8691cdc0abaad9e3ed39a331bdeb45b87747ed5c2726f89b5",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libglvnd-1.7.0-1-x86_64.spk"
+		},
+		{
+			"name": "libgpg-error",
+			"version": "1.62",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libgpg-error-1.62-1-x86_64.spk",
+			"sha256": "2b97d4fbbeea5188663b585de7f51be032d38cbb263bf1d7fe0bbe813576f613",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/libgpg-error-1.62-1-x86_64.spk"
+		},
+		{
+			"name": "libicu",
+			"version": "79.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++"
+			],
+			"filename": "libicu-79.1-1-x86_64.spk",
+			"sha256": "2802df9e71445edb701a766b96b35d9dcbe96605540f8e8e0b1a18a2a3174cfe",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/libicu-79.1-1-x86_64.spk"
+		},
+		{
+			"name": "libinput",
+			"version": "1.32.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libevdev",
+				"systemd"
+			],
+			"filename": "libinput-1.32.0-2-x86_64.spk",
+			"sha256": "3c0788154cadf40a57c507d70a9d3c466b8f2ae7889f251c28994fcbcb14812f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/libinput-1.32.0-2-x86_64.spk"
+		},
+		{
+			"name": "libksba",
+			"version": "1.9.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgpg-error"
+			],
+			"filename": "libksba-1.9.2-1-x86_64.spk",
+			"sha256": "21a11790fa8013573b4dff1ef5903ffd75879151bd4e0b163e52536760f69c11",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/libksba-1.9.2-1-x86_64.spk"
+		},
+		{
+			"name": "libndp",
+			"version": "1.9",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libndp-1.9-1-x86_64.spk",
+			"sha256": "5f8b580e503619e8332a14a64a184107236c7efd26eec28af9a86418d1a4af79",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/libndp-1.9-1-x86_64.spk"
+		},
+		{
+			"name": "libnl",
+			"version": "3.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libnl-3.12.0-1-x86_64.spk",
+			"sha256": "6059102e35d50b3fceda42560325ed37fda563d1b558680cb10f8d86d47ce16e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/libnl-3.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "libpciaccess",
+			"version": "0.19",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"zlib"
+			],
+			"filename": "libpciaccess-0.19-1-x86_64.spk",
+			"sha256": "7f0b23f79c7188a2b6ab29047001a1b92ff175b26cb6a2177ff1cd96cd600f06",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/libpciaccess-0.19-1-x86_64.spk"
+		},
+		{
+			"name": "libpng",
+			"version": "1.6.59",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"zlib"
+			],
+			"filename": "libpng-1.6.59-1-x86_64.spk",
+			"sha256": "27562b0dc26e902332471284b15c1aebc75aebf19f96dc8d1cb2c057501bc4b3",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/libpng-1.6.59-1-x86_64.spk"
+		},
+		{
+			"name": "libpulse",
+			"version": "17.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"dbus",
+				"libsndfile",
+				"libcap"
+			],
+			"filename": "libpulse-17.0-1-x86_64.spk",
+			"sha256": "da1b3e7b1c644c8f2a507db4ffc131fd77ff7c0ae00558c2412ac5b3b97853a6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/libpulse-17.0-1-x86_64.spk"
+		},
+		{
+			"name": "libseat",
+			"version": "0.9.3",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"systemd"
+			],
+			"filename": "libseat-0.9.3-2-x86_64.spk",
+			"sha256": "df7cde03220d839e70403e1391e898e41ed0e8ebd3f8a0d7b55dbfa238da97e4",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/libseat-0.9.3-2-x86_64.spk"
+		},
+		{
+			"name": "libseccomp",
+			"version": "2.6.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libseccomp-2.6.2-1-x86_64.spk",
+			"sha256": "1fe626b44a9cc1af76c5c82c6f2f64f0f6e7266df5e716bb6b71b2b86ba375f8",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/libseccomp-2.6.2-1-x86_64.spk"
+		},
+		{
+			"name": "libsndfile",
+			"version": "1.2.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libsndfile-1.2.2-1-x86_64.spk",
+			"sha256": "f943e83f74b8d6409c43c7f77601e9904f4ddb977da35a41a89ab2812d20ef06",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/libsndfile-1.2.2-1-x86_64.spk"
+		},
+		{
+			"name": "libstdc++",
+			"version": "16.2.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "libstdc++-16.2.0-1-x86_64.spk",
+			"sha256": "a5f28bbfa716ae7511d7e19112dc26a908602c86565352b0d7ce7801b589c308",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/libstdc++-16.2.0-1-x86_64.spk"
+		},
+		{
+			"name": "libtasn1",
+			"version": "4.21.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libtasn1-4.21.0-1-x86_64.spk",
+			"sha256": "5ea34b30aca5bf766750855513baf49b8c16e7ce7a058396ef1c1fe378c612b2",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/libtasn1-4.21.0-1-x86_64.spk"
+		},
+		{
+			"name": "libtirpc",
+			"version": "1.3.8",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libtirpc-1.3.8-1-x86_64.spk",
+			"sha256": "b092919e0233244230c0f0ace140bdbcd48c067f2fe49bdc17e4c05c00e61333",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/libtirpc-1.3.8-1-x86_64.spk"
+		},
+		{
+			"name": "liburcu",
+			"version": "0.15.7",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "liburcu-0.15.7-1-x86_64.spk",
+			"sha256": "c80be82c66f832cc6cdce7ff0d351646ac590c957a15543daaf3c70786a60dc6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/liburcu-0.15.7-1-x86_64.spk"
+		},
+		{
+			"name": "libusb",
+			"version": "1.0.30",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"systemd"
+			],
+			"filename": "libusb-1.0.30-1-x86_64.spk",
+			"sha256": "0e2d8fa1b86db3ad26ac168e8bc4f8da33b4f1ca7391c170f8a2467ef226d488",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/libusb-1.0.30-1-x86_64.spk"
+		},
+		{
+			"name": "libuv",
+			"version": "1.53.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libuv-1.53.0-1-x86_64.spk",
+			"sha256": "e4308c9c76408d5fefc9d5e2eb1d4cf469db49e274b26bde97fbcf2b5b9ce2cb",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libuv-1.53.0-1-x86_64.spk"
+		},
+		{
+			"name": "libx11",
+			"version": "1.8.14",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libxcb"
+			],
+			"filename": "libx11-1.8.14-2-x86_64.spk",
+			"sha256": "198dc8637f0601acccc86812ddbd1ef43463a84c8e330b27dff0fe0e9ddb8d06",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.4/libx11-1.8.14-2-x86_64.spk"
+		},
+		{
+			"name": "libxau",
+			"version": "1.0.12",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"xorgproto"
+			],
+			"filename": "libxau-1.0.12-2-x86_64.spk",
+			"sha256": "10bc4cadbc2142ccbc2b30be4d3961098e4bc6a12ee9cf9e0f05636db633ee6e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.4/libxau-1.0.12-2-x86_64.spk"
+		},
+		{
+			"name": "libxcb",
+			"version": "1.17.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libxau",
+				"libxdmcp"
+			],
+			"filename": "libxcb-1.17.0-2-x86_64.spk",
+			"sha256": "6beae634b7736b88f621713827e72b2159724ef8a6415c5afaa4be39eb239f26",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.4/libxcb-1.17.0-2-x86_64.spk"
+		},
+		{
+			"name": "libxcomposite",
+			"version": "0.4.7",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libx11"
+			],
+			"filename": "libxcomposite-0.4.7-1-x86_64.spk",
+			"sha256": "564ac438116501d67cff622f61077ac8758c72d48f7cfc8183cb62dbf3a5f098",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxcomposite-0.4.7-1-x86_64.spk"
+		},
+		{
+			"name": "libxcrypt",
+			"version": "4.5.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libxcrypt-4.5.2-1-x86_64.spk",
+			"sha256": "77e89a8de7cb10be277cc7ea99e8489d73dd759b4f1916f7e2c0bfebc4baadc7",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/libxcrypt-4.5.2-1-x86_64.spk"
+		},
+		{
+			"name": "libxcursor",
+			"version": "1.2.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libx11",
+				"libxfixes",
+				"libxrender"
+			],
+			"filename": "libxcursor-1.2.3-1-x86_64.spk",
+			"sha256": "706913c34ee2d28a8ff769255becb9209f9a61cc889a9a1c47c3e970fee5306d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxcursor-1.2.3-1-x86_64.spk"
+		},
+		{
+			"name": "libxcvt",
+			"version": "0.1.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libxcvt-0.1.3-1-x86_64.spk",
+			"sha256": "1c7f7f85868a9a2f2b9324da1e781ea610f856c4a27ae172772e9b2a9e253f95",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxcvt-0.1.3-1-x86_64.spk"
+		},
+		{
+			"name": "libxdamage",
+			"version": "1.1.7",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libx11",
+				"libxfixes"
+			],
+			"filename": "libxdamage-1.1.7-1-x86_64.spk",
+			"sha256": "cbede6c04babf0ac55c001250e1f3a7e2efb501cab821da986dd2a9d2bd845a6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxdamage-1.1.7-1-x86_64.spk"
+		},
+		{
+			"name": "libxdmcp",
+			"version": "1.1.5",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"xorgproto"
+			],
+			"filename": "libxdmcp-1.1.5-2-x86_64.spk",
+			"sha256": "dbbb048d1736056d8f39936c5c5695287d722297d03920b8aea841886b7add8e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.4/libxdmcp-1.1.5-2-x86_64.spk"
+		},
+		{
+			"name": "libxext",
+			"version": "1.3.7",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libx11"
+			],
+			"filename": "libxext-1.3.7-2-x86_64.spk",
+			"sha256": "fc859fb913dd64fd92dccbc540b404399a3ff7e812e8bca0e7a4cacf23cdf079",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.4/libxext-1.3.7-2-x86_64.spk"
+		},
+		{
+			"name": "libxfixes",
+			"version": "6.0.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libx11"
+			],
+			"filename": "libxfixes-6.0.2-1-x86_64.spk",
+			"sha256": "00fcb15d6ebe0ad8b0beb7616cc671f101670eec442489acd520dab8cd215137",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxfixes-6.0.2-1-x86_64.spk"
+		},
+		{
+			"name": "libxfont2",
+			"version": "2.0.10",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"freetype",
+				"libfontenc"
+			],
+			"filename": "libxfont2-2.0.10-1-x86_64.spk",
+			"sha256": "975f28de5549337ea8f4293a0956f9ef60f4bdc71b577fe89e89daee5c3e4dba",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/libxfont2-2.0.10-1-x86_64.spk"
+		},
+		{
+			"name": "libxi",
+			"version": "1.8.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libx11",
+				"libxext"
+			],
+			"filename": "libxi-1.8.4-1-x86_64.spk",
+			"sha256": "bee16aae13e18184bf0a4d4a034d22686b845c6fb2081d8dd6eda0ddf97c8510",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxi-1.8.4-1-x86_64.spk"
+		},
+		{
+			"name": "libxkbcommon",
+			"version": "1.13.3",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libxcb",
+				"xkeyboard-config"
+			],
+			"filename": "libxkbcommon-1.13.3-2-x86_64.spk",
+			"sha256": "ec87f33132ac5f3c7ac834593f7980ed0e6d9c4cf636404ec837371d3709da93",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/libxkbcommon-1.13.3-2-x86_64.spk"
+		},
+		{
+			"name": "libxkbfile",
+			"version": "1.2.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libx11"
+			],
+			"filename": "libxkbfile-1.2.0-1-x86_64.spk",
+			"sha256": "3b8879a6cf7d6821fc33e9b220a870b3b703c95db8a4467140bb3d02c6aeba73",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxkbfile-1.2.0-1-x86_64.spk"
+		},
+		{
+			"name": "libxml2",
+			"version": "2.15.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libxml2-2.15.4-1-x86_64.spk",
+			"sha256": "e815645bf43ef5de9e60c2aeaaa5fe1df5b1809752a6b68d436e7020b29bc5c3",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/libxml2-2.15.4-1-x86_64.spk"
+		},
+		{
+			"name": "libxmlb",
+			"version": "0.3.30",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"xz",
+				"zstd"
+			],
+			"filename": "libxmlb-0.3.30-1-x86_64.spk",
+			"sha256": "0911caac9fac0293471adf63d616554ebfdf0e16aa780be573095c1057e5fad1",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/libxmlb-0.3.30-1-x86_64.spk"
+		},
+		{
+			"name": "libxrandr",
+			"version": "1.5.5",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libxrender",
+				"libxext"
+			],
+			"filename": "libxrandr-1.5.5-1-x86_64.spk",
+			"sha256": "81af91bcd118e158e7c087f88499a2c6b2d035cf1b83c6b839d42eda9d04e499",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxrandr-1.5.5-1-x86_64.spk"
+		},
+		{
+			"name": "libxrender",
+			"version": "0.9.13",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libx11"
+			],
+			"filename": "libxrender-0.9.13-1-x86_64.spk",
+			"sha256": "742b59d1dd23b2d79d0d5b6eaeec8e72b0ca7093f936ebd8ea8a43b914663c9a",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxrender-0.9.13-1-x86_64.spk"
+		},
+		{
+			"name": "libxshmfence",
+			"version": "1.3.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "libxshmfence-1.3.3-1-x86_64.spk",
+			"sha256": "7cf1a05360b1266784eb098d8dcbb2b887bef33618cf788a9b09bf6320307455",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxshmfence-1.3.3-1-x86_64.spk"
+		},
+		{
+			"name": "libxtst",
+			"version": "1.2.6",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libx11",
+				"libxext",
+				"libxi"
+			],
+			"filename": "libxtst-1.2.6-1-x86_64.spk",
+			"sha256": "1a0898c529fcb005dc8a836106a3ace7ebd4d6a76e52d22a093d1a7086b1c611",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/libxtst-1.2.6-1-x86_64.spk"
+		},
+		{
+			"name": "libxxf86vm",
+			"version": "1.1.7",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libx11",
+				"libxext"
+			],
+			"filename": "libxxf86vm-1.1.7-2-x86_64.spk",
+			"sha256": "25ea3aa839f37f953fa1d8342f789e289f62b4bdd870369279cf83fa292f3121",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.4/libxxf86vm-1.1.7-2-x86_64.spk"
+		},
+		{
+			"name": "linux",
+			"version": "7.3.8",
+			"release": "6",
+			"arch": "x86_64",
+			"filename": "linux-7.3.8-6-x86_64.spk",
+			"sha256": "71cff20cb11caf5129dd728b378d8dbbbd564f43a35e6243c788a4b9bcf9d540",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/linux-7.3.8-6-x86_64.spk"
+		},
+		{
+			"name": "linux-headers",
+			"version": "7.3.8",
+			"release": "7",
+			"arch": "x86_64",
+			"depends": [
+				"linux",
+				"glibc",
+				"libelf"
+			],
+			"filename": "linux-headers-7.3.8-7-x86_64.spk",
+			"sha256": "89942f51fb661eb655aa9985c04b959e34a7400d9917b8debbdf44a22ce85fcb",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/linux-headers-7.3.8-7-x86_64.spk"
+		},
+		{
+			"name": "litestream",
+			"version": "0.5.21",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "litestream-0.5.21-1-x86_64.spk",
+			"sha256": "24a0cbab84428f71335bbdb1446a3103f38cf5d35b01bb37c7647d91fe991b24",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/litestream-0.5.21-1-x86_64.spk"
+		},
+		{
+			"name": "lldb",
+			"version": "23.1.8",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ncurses-compat",
+				"python",
+				"xz",
+				"zlib"
+			],
+			"filename": "lldb-23.1.8-2-x86_64.spk",
+			"sha256": "ba2b336399db45e08c9c0f709042b62111780777455e5e5dfda7777e328a52ae",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/lldb-23.1.8-2-x86_64.spk"
+		},
+		{
+			"name": "llvm",
+			"version": "23.1.8",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"zlib",
+				"zstd"
+			],
+			"filename": "llvm-23.1.8-1-x86_64.spk",
+			"sha256": "af8113940b19e7964c1d571f23cf5e5e167001b5ae04aef39f24680814448334",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/llvm-23.1.8-1-x86_64.spk"
+		},
+		{
+			"name": "llvm-spirv",
+			"version": "23.1.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"llvm"
+			],
+			"filename": "llvm-spirv-23.1.4-1-x86_64.spk",
+			"sha256": "c75e4c82ffc9940fe6409c45ff4190ccb3e9f6c2583b6f75b17b226533667eac",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/llvm-spirv-23.1.4-1-x86_64.spk"
+		},
+		{
+			"name": "lnav",
+			"version": "0.14.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "lnav-0.14.1-1-x86_64.spk",
+			"sha256": "a0bcce5f4fe0230146cb0e1c3065e7e36af8c6367356f4aab8eab8a3a7a5d79e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/lnav-0.14.1-1-x86_64.spk"
+		},
+		{
+			"name": "lsof",
+			"version": "4.99.7",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libtirpc"
+			],
+			"filename": "lsof-4.99.7-1-x86_64.spk",
+			"sha256": "0fc24c8ff8550d22090d1caa092952414541c41e7796ddde88908fb75c15d814",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/lsof-4.99.7-1-x86_64.spk"
+		},
+		{
+			"name": "lua",
+			"version": "5.4.9",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "lua-5.4.9-1-x86_64.spk",
+			"sha256": "900f5dcbed794a9653420693fa44d7ffea437d5dba7461d06e64fea86eb2407c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/lua-5.4.9-1-x86_64.spk"
+		},
+		{
+			"name": "lua54",
+			"version": "5.4.9",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "lua54-5.4.9-1-x86_64.spk",
+			"sha256": "e46e8af729cf10fc1bb76daface53c2dc7bfee0a3d480c84b91ffd862936ecf6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/lua54-5.4.9-1-x86_64.spk"
+		},
+		{
+			"name": "luajit",
+			"version": "2.1.1795877850",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "luajit-2.1.1795877850-1-x86_64.spk",
+			"sha256": "9b87c7dd1662afd3b753d0fe1d8628a2baf8906e8314cfe84027fe2d96ae7faf",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/luajit-2.1.1795877850-1-x86_64.spk"
+		},
+		{
+			"name": "luarocks",
+			"version": "3.13.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"lua",
+				"lua54",
+				"unzip",
+				"zip",
+				"coreutils"
+			],
+			"filename": "luarocks-3.13.0-1-x86_64.spk",
+			"sha256": "f1fd9e3f284812a060c02a03e4b5e238d69ac44b622df8fbd51961d7762b7094",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/luarocks-3.13.0-1-x86_64.spk"
+		},
+		{
+			"name": "lvm2",
+			"version": "2.03.31",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "lvm2-2.03.31-1-x86_64.spk",
+			"sha256": "73969f54885ab1bc83a1237b1dab007588ead41c8f870e73b87143cd461f7d8e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/lvm2-2.03.31-1-x86_64.spk"
+		},
+		{
+			"name": "lychee",
+			"version": "0.24.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "lychee-0.24.2-1-x86_64.spk",
+			"sha256": "f08982ab393dfd092e105fee17ff671d21ab96bc4dd3875d1e8a6c3cd4b45359",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/lychee-0.24.2-1-x86_64.spk"
+		},
+		{
+			"name": "m4",
+			"version": "1.4.21",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "m4-1.4.21-1-x86_64.spk",
+			"sha256": "d759ad645caa317363c8977a24a823ae78218ab00ba435eaa5d74820e7fd4120",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.3/m4-1.4.21-1-x86_64.spk"
+		},
+		{
+			"name": "make",
+			"version": "4.4.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "make-4.4.1-1-x86_64.spk",
+			"sha256": "6d101d9433c9532b8e00de9ffa1e34e99b1b1acb7fe82b9ac10539c1216fe76f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/make-4.4.1-1-x86_64.spk"
+		},
+		{
+			"name": "mc",
+			"version": "4.8.33",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"ncurses",
+				"e2fsprogs",
+				"perl"
+			],
+			"filename": "mc-4.8.33-2-x86_64.spk",
+			"sha256": "e5b234258858d70363087714d8fa0671d4355ddb4d96521df6659d67b40ff317",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/mc-4.8.33-2-x86_64.spk"
+		},
+		{
+			"name": "mdbook",
+			"version": "0.5.4",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "mdbook-0.5.4-1-x86_64.spk",
+			"sha256": "fcdde12db1e3250e9043dd7a93852db6624033079c3a86c9025755cbd34d616a",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/mdbook-0.5.4-1-x86_64.spk"
+		},
+		{
+			"name": "mesa",
+			"version": "26.3.2",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libdrm",
+				"libelf",
+				"libgcc",
+				"libglvnd",
+				"libstdc++",
+				"libx11",
+				"libxcb",
+				"libxext",
+				"libxfixes",
+				"libxshmfence",
+				"libxxf86vm",
+				"systemd",
+				"wayland",
+				"zlib"
+			],
+			"filename": "mesa-26.3.2-2-x86_64.spk",
+			"sha256": "386c837bd4a085058a4af819e71dda86fce0ea7906686aba063a6b03102aedc6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/mesa-26.3.2-2-x86_64.spk"
+		},
+		{
+			"name": "mesa-build-tools",
+			"version": "26.3.2",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"clang",
+				"glibc",
+				"libclc",
+				"libgcc",
+				"libstdc++",
+				"llvm",
+				"llvm-spirv"
+			],
+			"filename": "mesa-build-tools-26.3.2-2-x86_64.spk",
+			"sha256": "e5ef6d8f3dcf8d9e9c05b0081f4f3bfb399708fa893fe4b2c86e2264f409385f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/mesa-build-tools-26.3.2-2-x86_64.spk"
+		},
+		{
+			"name": "meson",
+			"version": "1.12.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"python",
+				"ninja",
+				"bash"
+			],
+			"filename": "meson-1.12.1-1-x86_64.spk",
+			"sha256": "881ad444d4b13e75f3a15b393abd558ce1ad3da5cf240161620db6e267ea54d0",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/meson-1.12.1-1-x86_64.spk"
+		},
+		{
+			"name": "micro",
+			"version": "2.0.15",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "micro-2.0.15-1-x86_64.spk",
+			"sha256": "b8b90ad6058376dcbaa9d52baf72d095746b444a7ff484a94c156ed687d2a041",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/micro-2.0.15-1-x86_64.spk"
+		},
+		{
+			"name": "miller",
+			"version": "6.24.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "miller-6.24.0-1-x86_64.spk",
+			"sha256": "1fe1efc9392cce55a36a7453ba1a1a8c28818b71b85a9f88598f565216146461",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/miller-6.24.0-1-x86_64.spk"
+		},
+		{
+			"name": "minijinja-cli",
+			"version": "3.1.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "minijinja-cli-3.1.0-1-x86_64.spk",
+			"sha256": "5b3808754a5b60dcd94032ec23991784e945378df8a590b4793e368e833891ae",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/minijinja-cli-3.1.0-1-x86_64.spk"
+		},
+		{
+			"name": "miniserve",
+			"version": "0.35.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "miniserve-0.35.0-1-x86_64.spk",
+			"sha256": "ede4381999bb57e1cbbfa329dacdab4c0d2b9a2b985744ffa9f535dd6cc234bb",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/miniserve-0.35.0-1-x86_64.spk"
+		},
+		{
+			"name": "mise",
+			"version": "2026.12.9",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "mise-2026.12.9-1-x86_64.spk",
+			"sha256": "7f97923ab469346438156a3fc3b4e944f75bfa213fd165452f4b2dac58495a26",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/mise-2026.12.9-1-x86_64.spk"
+		},
+		{
+			"name": "mold",
+			"version": "3.0.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "mold-3.0.0-1-x86_64.spk",
+			"sha256": "059dc4cfe4c04686499d2c0fd9f0b52b3f1054cf286e755fa86c0aa4e95fca85",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/mold-3.0.0-1-x86_64.spk"
+		},
+		{
+			"name": "monolith",
+			"version": "2.12.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates",
+				"glibc",
+				"libgcc"
+			],
+			"filename": "monolith-2.12.0-2-x86_64.spk",
+			"sha256": "e69e2673d65fc3c29e60f7b20235fb9a23e1a7efffb8df6a2aad224a6fca8cc5",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/monolith-2.12.0-2-x86_64.spk"
+		},
+		{
+			"name": "nano",
+			"version": "8.7.1",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"ncurses"
+			],
+			"filename": "nano-8.7.1-2-x86_64.spk",
+			"sha256": "eda360499cd6c249b6ea6f775ead72fb87ed82fec2742e1446df987ac04ddd86",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12/nano-8.7.1-2-x86_64.spk"
+		},
+		{
+			"name": "nasm",
+			"version": "3.02",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"zlib"
+			],
+			"filename": "nasm-3.02-2-x86_64.spk",
+			"sha256": "4c4b2472ce1e858870ad5923fd148cc5b64d9c4d0de1d7855b300039aae1650f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/nasm-3.02-2-x86_64.spk"
+		},
+		{
+			"name": "ncdu",
+			"version": "2.13.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "ncdu-2.13.0-1-x86_64.spk",
+			"sha256": "cde625b83fb42f208a15fec52eb994dca3b93323b1eacd16c7cd216cc12e3ce1",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/ncdu-2.13.0-1-x86_64.spk"
+		},
+		{
+			"name": "ncurses",
+			"version": "6.6",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "ncurses-6.6-1-x86_64.spk",
+			"sha256": "4b31c0514188fce3d0adafecc8ee1407c3b4456e6b563b221fd70e1e1cfb69fd",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12/ncurses-6.6-1-x86_64.spk"
+		},
+		{
+			"name": "ncurses-compat",
+			"version": "6.6",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"ncurses"
+			],
+			"filename": "ncurses-compat-6.6-2-x86_64.spk",
+			"sha256": "e500cb64e51debc817bef653d7ad08dcd3e966065abf291ea90e4e93df781549",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/ncurses-compat-6.6-2-x86_64.spk"
+		},
+		{
+			"name": "ncurses-devel",
+			"version": "6.6",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ncurses"
+			],
+			"filename": "ncurses-devel-6.6-1-x86_64.spk",
+			"sha256": "c969200b9986e815b145eba3c56b30c108120131abe8007b0344be87e2fb09df",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/ncurses-devel-6.6-1-x86_64.spk"
+		},
+		{
+			"name": "ncurses-utils",
+			"version": "6.6",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ncurses",
+				"glibc"
+			],
+			"filename": "ncurses-utils-6.6-1-x86_64.spk",
+			"sha256": "e9167f7982206932b1829e817ec18cddb00bebb7bd444179e4369d79a37c6293",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13.1/ncurses-utils-6.6-1-x86_64.spk"
+		},
+		{
+			"name": "neovim",
+			"version": "0.13.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "neovim-0.13.0-1-x86_64.spk",
+			"sha256": "2f9a7ac0356d0a8d37a52afd7d59da1fc4860a1f38669702567f0348b02cdea0",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.11/neovim-0.13.0-1-x86_64.spk"
+		},
+		{
+			"name": "nettle",
+			"version": "3.10.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"gmp"
+			],
+			"filename": "nettle-3.10.2-1-x86_64.spk",
+			"sha256": "97efa239c7711ee172489ae8f66b43064ab44f54084d510749666d98296d9df6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/nettle-3.10.2-1-x86_64.spk"
+		},
+		{
+			"name": "networkmanager",
+			"version": "1.58.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"curl",
+				"dbus",
+				"glib",
+				"glibc",
+				"gnutls",
+				"libndp",
+				"libnl",
+				"newt",
+				"popt",
+				"readline",
+				"slang",
+				"systemd",
+				"wpa_supplicant"
+			],
+			"filename": "networkmanager-1.58.1-1-x86_64.spk",
+			"sha256": "aba10e308a6a3a3eb001acfb6eeadb68fb7ac84495a42f67f7e47449d0b74f6c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/networkmanager-1.58.1-1-x86_64.spk"
+		},
+		{
+			"name": "newt",
+			"version": "0.52.25",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"popt",
+				"slang"
+			],
+			"filename": "newt-0.52.25-1-x86_64.spk",
+			"sha256": "8bb187ae53c1e8d56fd97c06858d8e4bbca8e819116c9f4ce70c0fbf4fff9f57",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/newt-0.52.25-1-x86_64.spk"
+		},
+		{
+			"name": "ninja",
+			"version": "1.13.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++"
+			],
+			"filename": "ninja-1.13.2-1-x86_64.spk",
+			"sha256": "7c5bf68a4350505ef8fd1d28c113c746a39ca70b0099eae8a1bf2fa843df3b0c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/ninja-1.13.2-1-x86_64.spk"
+		},
+		{
+			"name": "nnn",
+			"version": "5.3",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "nnn-5.3-1-x86_64.spk",
+			"sha256": "bd990043aad1b3f8f17d5302b0dc3204c694a47aff9b715102dc2ce0c43f0378",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/nnn-5.3-1-x86_64.spk"
+		},
+		{
+			"name": "node-exporter",
+			"version": "1.13.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "node-exporter-1.13.1-1-x86_64.spk",
+			"sha256": "e0be33578269349a08a2a30314404d8c3859b1edffdc058dd75acf45ccf220ab",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/node-exporter-1.13.1-1-x86_64.spk"
+		},
+		{
+			"name": "nodejs",
+			"version": "26.15.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"libatomic",
+				"coreutils",
+				"bash",
+				"ca-certificates"
+			],
+			"filename": "nodejs-26.15.0-1-x86_64.spk",
+			"sha256": "8f0ad396752e4d48e2d453a995ae5fc3002f001b5bd0e12f11c7a91ebff23556",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/nodejs-26.15.0-1-x86_64.spk"
+		},
+		{
+			"name": "npm",
+			"version": "26.15.0",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"nodejs"
+			],
+			"filename": "npm-26.15.0-2-x86_64.spk",
+			"sha256": "b09f7e953086f63f5e68d9b19bc9e5a22ba33f376e1ad255d2bea26e2f814665",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.3/npm-26.15.0-2-x86_64.spk"
+		},
+		{
+			"name": "npth",
+			"version": "1.8",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "npth-1.8-1-x86_64.spk",
+			"sha256": "5c1a20f82b863cfbd78a5f62bbbc003c3645c698e35b764375cdc59d899811c0",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/npth-1.8-1-x86_64.spk"
+		},
+		{
+			"name": "nushell",
+			"version": "0.117.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "nushell-0.117.0-1-x86_64.spk",
+			"sha256": "2ca0b01b73b9024e8d6eced5ce90c3135e3f47e49bb1ff0887d1f1dc13d913db",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/nushell-0.117.0-1-x86_64.spk"
+		},
+		{
+			"name": "oha",
+			"version": "1.17.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "oha-1.17.0-1-x86_64.spk",
+			"sha256": "5d16753edf2d6b4aa707c51e568925a58a2e0ce3c809c6be65eefdaf004336aa",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/oha-1.17.0-1-x86_64.spk"
+		},
+		{
+			"name": "openssh",
+			"version": "10.6p2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"openssl",
+				"systemd",
+				"zlib",
+				"libxcrypt"
+			],
+			"filename": "openssh-10.6p2-1-x86_64.spk",
+			"sha256": "8275a34eb6fe3c48b516c0c696c1dc736fbcf667d988b64c5e27f4f8dd083a2f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.7/openssh-10.6p2-1-x86_64.spk"
+		},
+		{
+			"name": "openssl",
+			"version": "3.5.10",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "openssl-3.5.10-1-x86_64.spk",
+			"sha256": "7cfc4d528b0e3d1f1995474fe18af9612a2d6fbe7af00535428e43bae387bb4c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/openssl-3.5.10-1-x86_64.spk"
+		},
+		{
+			"name": "opentofu",
+			"version": "1.13.11",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "opentofu-1.13.11-1-x86_64.spk",
+			"sha256": "fa68e2fec792b605118221aa2b4e3c577a45b6e75182477f063c5a9ae7182c30",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/opentofu-1.13.11-1-x86_64.spk"
+		},
+		{
+			"name": "oras",
+			"version": "1.5.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "oras-1.5.0-1-x86_64.spk",
+			"sha256": "bcfb9e32d8f8b6411e3f0d757ce4efd6f7127541bf32eb6e4c859f6f10014065",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/oras-1.5.0-1-x86_64.spk"
+		},
+		{
+			"name": "ostree",
+			"version": "2026.7",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"xz",
+				"zlib",
+				"curl",
+				"gpgme",
+				"libgpg-error",
+				"libarchive",
+				"util-linux"
+			],
+			"filename": "ostree-2026.7-1-x86_64.spk",
+			"sha256": "cc25c1eba930773c1dfedc23c33361bbccca1eaf3f6bdc81b4ee4c17b8c55158",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/ostree-2026.7-1-x86_64.spk"
+		},
+		{
+			"name": "ouch",
+			"version": "0.8.3",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "ouch-0.8.3-1-x86_64.spk",
+			"sha256": "0e7ee6994b5473365451c840134ba2d3af885134b65294b55a58fc07fd09d564",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/ouch-0.8.3-1-x86_64.spk"
+		},
+		{
+			"name": "pam",
+			"version": "1.7.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libxcrypt"
+			],
+			"filename": "pam-1.7.4-1-x86_64.spk",
+			"sha256": "cd8b54b0fdc1172d770b864905b5045e1ccc3135d4cdcafcfe3938f620dbfcdb",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/pam-1.7.4-1-x86_64.spk"
+		},
+		{
+			"name": "pandoc",
+			"version": "3.14",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "pandoc-3.14-1-x86_64.spk",
+			"sha256": "34783b8f2b1cf962d9062e9aa3f56e863f9332f17a95c0d12d485baa3b61cb17",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/pandoc-3.14-1-x86_64.spk"
+		},
+		{
+			"name": "pango",
+			"version": "1.57.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"cairo",
+				"fontconfig",
+				"freetype",
+				"fribidi",
+				"harfbuzz",
+				"libx11",
+				"libxrender"
+			],
+			"filename": "pango-1.57.1-1-x86_64.spk",
+			"sha256": "b609b37a57dcc23f924b94f69ad661ca7e6b8fcae2c7747c38333d2f61da0f4f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/pango-1.57.1-1-x86_64.spk"
+		},
+		{
+			"name": "parted",
+			"version": "3.8",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"util-linux"
+			],
+			"filename": "parted-3.8-1-x86_64.spk",
+			"sha256": "2e1dc9c8c6f482bbddbd847e605d05424c33050203966729be26e6a7fdf4d478",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.8/parted-3.8-1-x86_64.spk"
+		},
+		{
+			"name": "pastel",
+			"version": "0.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "pastel-0.12.0-1-x86_64.spk",
+			"sha256": "9b97ad15fe3ae9659cf50aa8a68ddfafb2498451a8d53cf0905512ae26ddf53d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/pastel-0.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "patch",
+			"version": "2.8.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "patch-2.8.1-1-x86_64.spk",
+			"sha256": "7adced1713932cdf6e2386759c3c384b022e9b9a741bcc071370aec9004f6066",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.3/patch-2.8.1-1-x86_64.spk"
+		},
+		{
+			"name": "pciutils",
+			"version": "3.15.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"kmod"
+			],
+			"filename": "pciutils-3.15.0-1-x86_64.spk",
+			"sha256": "c03a5e501dfa00268f3798d19f9924ed9d72bc9edd84d4ede8ebb596aad0ad6b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/pciutils-3.15.0-1-x86_64.spk"
+		},
+		{
+			"name": "pcre2",
+			"version": "10.49",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "pcre2-10.49-1-x86_64.spk",
+			"sha256": "3d8514d33720bd511cff804a3f78c28fee9d57a994476ff7a3064fa0f2c8147d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/pcre2-10.49-1-x86_64.spk"
+		},
+		{
+			"name": "pcre2-32",
+			"version": "10.50",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"pcre2"
+			],
+			"filename": "pcre2-32-10.50-1-x86_64.spk",
+			"sha256": "2582a250906e003f81b2e88e7895ce31f131348720578ef68bd50e947232f174",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/pcre2-32-10.50-1-x86_64.spk"
+		},
+		{
+			"name": "perl",
+			"version": "5.44.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libxcrypt"
+			],
+			"filename": "perl-5.44.0-1-x86_64.spk",
+			"sha256": "bbf2c6eb0fa84eb294f30c1918905e6be5293a1d4cc69686db5b79d3b6aa6e1c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/perl-5.44.0-1-x86_64.spk"
+		},
+		{
+			"name": "pinentry",
+			"version": "1.3.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgpg-error",
+				"libassuan",
+				"ncurses"
+			],
+			"filename": "pinentry-1.3.3-1-x86_64.spk",
+			"sha256": "1fcac2403e985d005d14cac063267068446fb9cd196785cd7166802a4b480645",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/pinentry-1.3.3-1-x86_64.spk"
+		},
+		{
+			"name": "pip",
+			"version": "3.14.11",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"python"
+			],
+			"filename": "pip-3.14.11-2-x86_64.spk",
+			"sha256": "06cee0fc69da8f79e5be136a254cd2738961bd7bc60d24b94506248bcb75f269",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.3/pip-3.14.11-2-x86_64.spk"
+		},
+		{
+			"name": "pipewire",
+			"version": "1.6.12",
+			"release": "3",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"alsa-lib",
+				"dbus",
+				"libsndfile",
+				"systemd",
+				"glib"
+			],
+			"filename": "pipewire-1.6.12-3-x86_64.spk",
+			"sha256": "51df67710a08a56991099163ba08e39a2d83b1f2420b9be93cc5af054db6649a",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/pipewire-1.6.12-3-x86_64.spk"
+		},
+		{
+			"name": "pixman",
+			"version": "0.46.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "pixman-0.46.4-1-x86_64.spk",
+			"sha256": "4147c827663b1bf5ea71eb29c866003a6c5e1495df69691aa947269184308cf6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/pixman-0.46.4-1-x86_64.spk"
+		},
+		{
+			"name": "pkgconf",
+			"version": "3.0.11",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "pkgconf-3.0.11-1-x86_64.spk",
+			"sha256": "0eeee12dacbbfc137ee9fff11946856f259336252a4ff0de44ef34e1e9df5bdd",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/pkgconf-3.0.11-1-x86_64.spk"
+		},
+		{
+			"name": "pkl",
+			"version": "0.33.1",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates",
+				"zlib"
+			],
+			"filename": "pkl-0.33.1-2-x86_64.spk",
+			"sha256": "0ba6903d8177ebaf469028118e8fa0a5c6e79b2eb6b272779a1d2fa5e400544e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/pkl-0.33.1-2-x86_64.spk"
+		},
+		{
+			"name": "pnpm",
+			"version": "12.29.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "pnpm-12.29.0-1-x86_64.spk",
+			"sha256": "56a7d5828b468a05f9602d56edee0506f73f893e0d0259680c4d6c3cb8bf3bb0",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/pnpm-12.29.0-1-x86_64.spk"
+		},
+		{
+			"name": "polkit",
+			"version": "128",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"expat",
+				"systemd",
+				"dbus",
+				"pam",
+				"duktape"
+			],
+			"filename": "polkit-128-1-x86_64.spk",
+			"sha256": "744fe787f2cd4b88eb23f49cc791fde063eb49e78c0eaae1ba6b28356cdaca7a",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/polkit-128-1-x86_64.spk"
+		},
+		{
+			"name": "pop-launcher",
+			"version": "1.2.7",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon"
+			],
+			"filename": "pop-launcher-1.2.7-2-x86_64.spk",
+			"sha256": "02d29763153e33a86d726915401d7eff5b58fc5cf578e8e9943b0cf30a1036b8",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/pop-launcher-1.2.7-2-x86_64.spk"
+		},
+		{
+			"name": "popt",
+			"version": "1.19",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "popt-1.19-1-x86_64.spk",
+			"sha256": "fea16fd94f946d77da186d1d1738f05f2000b113cd6a9e84ac1bbf989502a8f3",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/popt-1.19-1-x86_64.spk"
+		},
+		{
+			"name": "procps-ng",
+			"version": "4.0.6",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"ncurses"
+			],
+			"filename": "procps-ng-4.0.6-1-x86_64.spk",
+			"sha256": "a52c630003ae126e06facb52d09af7bdf919db55dbffa782ca73629411ed8d60",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/procps-ng-4.0.6-1-x86_64.spk"
+		},
+		{
+			"name": "procs",
+			"version": "0.14.12",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "procs-0.14.12-1-x86_64.spk",
+			"sha256": "4172d18e10fdba29588828b4246be6ab4bfa75e5fcc1992be3555373f5463b8c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/procs-0.14.12-1-x86_64.spk"
+		},
+		{
+			"name": "prometheus",
+			"version": "3.17.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "prometheus-3.17.0-1-x86_64.spk",
+			"sha256": "4ca4ce3f48ebd8bd6903a169ecd534d0a596a5e14e174629e33e9809094c0039",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/prometheus-3.17.0-1-x86_64.spk"
+		},
+		{
+			"name": "protoc",
+			"version": "37.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "protoc-37.0-1-x86_64.spk",
+			"sha256": "eece84817f02dffb4595000b1ce11895a588ebccc6cacbb39e07ea472f76b2de",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/protoc-37.0-1-x86_64.spk"
+		},
+		{
+			"name": "python",
+			"version": "3.14.11",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"ca-certificates",
+				"bash"
+			],
+			"filename": "python-3.14.11-1-x86_64.spk",
+			"sha256": "37e2aa595be571fb2aae722423e15354eaa6cf27f5faf1e78f25e78a0b791e9e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.3/python-3.14.11-1-x86_64.spk"
+		},
+		{
+			"name": "python-pyparsing",
+			"version": "3.2.5",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"python"
+			],
+			"filename": "python-pyparsing-3.2.5-1-x86_64.spk",
+			"sha256": "5f85e48fa008bd632a0165135b906349daff59c550352459b85bce09c19f78bf",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/python-pyparsing-3.2.5-1-x86_64.spk"
+		},
+		{
+			"name": "qpdf",
+			"version": "12.4.3",
+			"release": "3",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"gmp",
+				"zlib"
+			],
+			"filename": "qpdf-12.4.3-3-x86_64.spk",
+			"sha256": "ce77ac9059c0189880475133712f28bb0b793db357e497543be51ea06052fe86",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/qpdf-12.4.3-3-x86_64.spk"
+		},
+		{
+			"name": "raylib",
+			"version": "6.2",
+			"release": "4",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libx11",
+				"libglvnd",
+				"alsa-lib"
+			],
+			"filename": "raylib-6.2-4-x86_64.spk",
+			"sha256": "86bf6d53b267d91464228d4d09a41dd2c4b295def6d65ac682dd73282c5bdcef",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/raylib-6.2-4-x86_64.spk"
+		},
+		{
+			"name": "rclone",
+			"version": "1.76.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "rclone-1.76.1-1-x86_64.spk",
+			"sha256": "4afb3399ca502a9769efd997cf17f6eae7ec6b3a6c76d1599c280d0c5cf38470",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/rclone-1.76.1-1-x86_64.spk"
+		},
+		{
+			"name": "readline",
+			"version": "8.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"ncurses"
+			],
+			"filename": "readline-8.3-1-x86_64.spk",
+			"sha256": "a5686c362a3cf7669b9b86f4e2d860979a21110d01a410b0d975d550858c0963",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/readline-8.3-1-x86_64.spk"
+		},
+		{
+			"name": "restic",
+			"version": "0.20.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "restic-0.20.0-1-x86_64.spk",
+			"sha256": "75674a146298266a8e158fb33ad545eda0b11e47d39a7c0c55436b92c50b635b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/restic-0.20.0-1-x86_64.spk"
+		},
+		{
+			"name": "restish",
+			"version": "2.3.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "restish-2.3.0-1-x86_64.spk",
+			"sha256": "63da970457c14c5b34a955dcc5a8ee33616f8acd1c3a683866fd77460d312ffd",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/restish-2.3.0-1-x86_64.spk"
+		},
+		{
+			"name": "rip2",
+			"version": "0.9.7",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "rip2-0.9.7-1-x86_64.spk",
+			"sha256": "235cc2bcf8c948b341eb59879da90cbcf9366f303931f27f1cd67f8b98078944",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/rip2-0.9.7-1-x86_64.spk"
+		},
+		{
+			"name": "ripgrep",
+			"version": "16.0.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "ripgrep-16.0.0-1-x86_64.spk",
+			"sha256": "c5b8477c786e13e6860687ccffb61a5a1a0e5494e19f2900a11daf02ae6abe0e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.11/ripgrep-16.0.0-1-x86_64.spk"
+		},
+		{
+			"name": "ripsecrets",
+			"version": "0.1.11",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "ripsecrets-0.1.11-1-x86_64.spk",
+			"sha256": "b88274f7d1199eab6e33fc0dcef15880d916e2f5014f79d80c8b4c317ccb0963",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/ripsecrets-0.1.11-1-x86_64.spk"
+		},
+		{
+			"name": "rsync",
+			"version": "3.5.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"zlib",
+				"popt",
+				"openssl"
+			],
+			"filename": "rsync-3.5.2-1-x86_64.spk",
+			"sha256": "d96fa36878542fb98e85e1fb615548116a4edbb400dc50ed355c08900ed3eb55",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/rsync-3.5.2-1-x86_64.spk"
+		},
+		{
+			"name": "rtkit",
+			"version": "0.13",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"dbus",
+				"libcap",
+				"systemd",
+				"zlib"
+			],
+			"filename": "rtkit-0.13-1-x86_64.spk",
+			"sha256": "b3221c53ff81545c414f8183b46ee6d2a2c380ad50fe6bc16a6d6082a3082491",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/rtkit-0.13-1-x86_64.spk"
+		},
+		{
+			"name": "ruff",
+			"version": "0.17.7",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "ruff-0.17.7-1-x86_64.spk",
+			"sha256": "43048a6278d05a30446ca9a451821fc527651760487def74a970d2b709047b52",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/ruff-0.17.7-1-x86_64.spk"
+		},
+		{
+			"name": "rust",
+			"version": "1.100.1",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates",
+				"zlib"
+			],
+			"filename": "rust-1.100.1-2-x86_64.spk",
+			"sha256": "87bd65d3260d37358a6b7a330cecc377452e632dd52d79ae6bc0dd1f20c3e34b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/rust-1.100.1-2-x86_64.spk"
+		},
+		{
+			"name": "s5cmd",
+			"version": "2.3.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "s5cmd-2.3.0-1-x86_64.spk",
+			"sha256": "a5b6fb09640b3cd107b6660f8823db6fffaac0094861796efbb169c3ca2d139c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/s5cmd-2.3.0-1-x86_64.spk"
+		},
+		{
+			"name": "scc",
+			"version": "4.1.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "scc-4.1.0-1-x86_64.spk",
+			"sha256": "aac98b264d6bd693cbf86a1efa8ae89f99a1080f05c5426c97d4ca626e227bfe",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/scc-4.1.0-1-x86_64.spk"
+		},
+		{
+			"name": "sd",
+			"version": "1.1.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "sd-1.1.0-1-x86_64.spk",
+			"sha256": "1f8de217f3e71f573417e25fb1060eca259b5fbef5210b999e2bcc806ff78ef8",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/sd-1.1.0-1-x86_64.spk"
+		},
+		{
+			"name": "sdl2",
+			"version": "2.32.76",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"sdl3"
+			],
+			"filename": "sdl2-2.32.76-1-x86_64.spk",
+			"sha256": "687c454c8820601493a8c220f825703a488cae0bc6d85fecaa17625f329bb7cc",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/sdl2-2.32.76-1-x86_64.spk"
+		},
+		{
+			"name": "sdl3",
+			"version": "3.4.22",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"alsa-lib",
+				"wayland",
+				"libxkbcommon",
+				"libx11",
+				"libxext",
+				"libxcursor",
+				"libxfixes",
+				"libxi",
+				"libxrandr",
+				"vulkan-loader"
+			],
+			"filename": "sdl3-3.4.22-1-x86_64.spk",
+			"sha256": "2c72648c8297f163979dcd8a58386b4e840502119ae0a5632ceda718fa7c9ceb",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/sdl3-3.4.22-1-x86_64.spk"
+		},
+		{
+			"name": "sed",
+			"version": "4.10",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "sed-4.10-1-x86_64.spk",
+			"sha256": "d168a7ffb6d0d25478cd00ddd44d31948f613b180242e1a756e96eb2cab8c953",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/sed-4.10-1-x86_64.spk"
+		},
+		{
+			"name": "shared-mime-info",
+			"version": "2.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "shared-mime-info-2.4-1-x86_64.spk",
+			"sha256": "2037c4ee3c1bfc9995ddba9b3049ac302fe1803b7eacbac9de1bda0c2cbda5a4",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/shared-mime-info-2.4-1-x86_64.spk"
+		},
+		{
+			"name": "shellcheck",
+			"version": "0.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "shellcheck-0.12.0-1-x86_64.spk",
+			"sha256": "3c8ccbf23e92e65c6d671cb4f83041f4a383bdcba2ff0e0d938cba2b17fa8fc2",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/shellcheck-0.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "shellharden",
+			"version": "4.3.2",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "shellharden-4.3.2-1-x86_64.spk",
+			"sha256": "93f3d128fd4b273f740f6bfe7d0a82e5dfccf6b5f4505d66a8d971ca4679f6bb",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/shellharden-4.3.2-1-x86_64.spk"
+		},
+		{
+			"name": "shfmt",
+			"version": "3.15.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "shfmt-3.15.0-1-x86_64.spk",
+			"sha256": "f1b5a9b7ce12b09a80d8052f6652b520ab1337c0972749118bb54fb1cccccac3",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/shfmt-3.15.0-1-x86_64.spk"
+		},
+		{
+			"name": "shiori",
+			"version": "1.8.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "shiori-1.8.0-1-x86_64.spk",
+			"sha256": "7ae61e92da9baf6cad2c2100bf5b95391867d50291e85d93aa2baa13d5c51216",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/shiori-1.8.0-1-x86_64.spk"
+		},
+		{
+			"name": "silen-base-files",
+			"version": "2026.12.12",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"systemd"
+			],
+			"filename": "silen-base-files-2026.12.12-2-x86_64.spk",
+			"sha256": "e1d1ee0cc3cc9e735b959fe9d5938651ee5df9644d346951289415701878f61b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/silen-base-files-2026.12.12-2-x86_64.spk"
+		},
+		{
+			"name": "silen-live-audio",
+			"version": "1.0",
+			"release": "3",
+			"arch": "x86_64",
+			"depends": [
+				"alsa-lib",
+				"alsa-ucm-conf",
+				"alsa-utils",
+				"libpulse",
+				"pipewire",
+				"rtkit",
+				"wireplumber"
+			],
+			"filename": "silen-live-audio-1.0-3-x86_64.spk",
+			"sha256": "707bdf9e1f19da2ecd2cb8edbe99db151c5c6410ca4aa33606648098fd8aadae",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/silen-live-audio-1.0-3-x86_64.spk"
+		},
+		{
+			"name": "skim",
+			"version": "5.9.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "skim-5.9.0-1-x86_64.spk",
+			"sha256": "e1cddc4763d45d6c252c1a6549f1b3f65459eadd483f04db324a62c8edbbd94c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/skim-5.9.0-1-x86_64.spk"
+		},
+		{
+			"name": "slang",
+			"version": "2.3.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"zlib"
+			],
+			"filename": "slang-2.3.3-1-x86_64.spk",
+			"sha256": "b0784b9cb20049ded6e3e508723ab14fc1633d6ef1b331f1ff46fd34243bc3e9",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/slang-2.3.3-1-x86_64.spk"
+		},
+		{
+			"name": "sops",
+			"version": "3.13.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "sops-3.13.3-1-x86_64.spk",
+			"sha256": "1413aabf6fa407ebf840b8e1693f01e53787c7fdceceb733cd9f3dc743587442",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/sops-3.13.3-1-x86_64.spk"
+		},
+		{
+			"name": "spk",
+			"version": "0.2.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "spk-0.2.0-1-x86_64.spk",
+			"sha256": "576eefd68be6ba07f65f19d311429196f2faf286d137483536a8b71bf5c5afe7",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/spk-0.2.0-1-x86_64.spk"
+		},
+		{
+			"name": "sqlite",
+			"version": "3.55.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"readline",
+				"ncurses",
+				"zlib"
+			],
+			"filename": "sqlite-3.55.0-1-x86_64.spk",
+			"sha256": "ef3267a58c6af8cd6390bf7f7fb8c968b4eeae4f7749af9c6524791b86be791a",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/sqlite-3.55.0-1-x86_64.spk"
+		},
+		{
+			"name": "starship",
+			"version": "1.28.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "starship-1.28.0-1-x86_64.spk",
+			"sha256": "ffa92dd682018fd383d348800a0ed900ae1bf326b6b4f0c33ec03a9b8c4f91a9",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/starship-1.28.0-1-x86_64.spk"
+		},
+		{
+			"name": "step",
+			"version": "0.31.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "step-0.31.1-1-x86_64.spk",
+			"sha256": "fa649f988124d4414615a521a3aef47f0357495f5bfad44ad7a5b80030532553",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/step-0.31.1-1-x86_64.spk"
+		},
+		{
+			"name": "stern",
+			"version": "1.35.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "stern-1.35.0-1-x86_64.spk",
+			"sha256": "c69f7d3653546bd9ed3d58528240fa1554e8c6416ffba22e42212d647e821ba1",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/stern-1.35.0-1-x86_64.spk"
+		},
+		{
+			"name": "strace",
+			"version": "7.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "strace-7.3-1-x86_64.spk",
+			"sha256": "c89328f4fd7327f3160ca54b9046b03f4496061fdac5e66add9678bd03c60ffd",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/strace-7.3-1-x86_64.spk"
+		},
+		{
+			"name": "syncthing",
+			"version": "2.2.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "syncthing-2.2.0-1-x86_64.spk",
+			"sha256": "250916f80be7262be4489b1a8e22539c1601bc2e00b7f87141a57041567abbb9",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17/syncthing-2.2.0-1-x86_64.spk"
+		},
+		{
+			"name": "systemd",
+			"version": "262.2",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"kmod",
+				"libacl",
+				"libcap",
+				"libxcrypt",
+				"openssl",
+				"pam",
+				"util-linux"
+			],
+			"filename": "systemd-262.2-2-x86_64.spk",
+			"sha256": "ecb3ad12e7024d9470cd470fe3333aa76cd4cf3f4d16204d7b96175c3a9424b3",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/systemd-262.2-2-x86_64.spk"
+		},
+		{
+			"name": "taplo",
+			"version": "0.10.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "taplo-0.10.0-1-x86_64.spk",
+			"sha256": "2d110b9601f06e75b88e2d75d2785f4eca10c70f8aca9ff705928142ef25e229",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/taplo-0.10.0-1-x86_64.spk"
+		},
+		{
+			"name": "tar",
+			"version": "1.35",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "tar-1.35-1-x86_64.spk",
+			"sha256": "5dfffb7fbc50ed5120342f2334b462cb61e7cbfd9132dfe7c13a7e3f6c3909f5",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/tar-1.35-1-x86_64.spk"
+		},
+		{
+			"name": "task",
+			"version": "3.55.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "task-3.55.0-1-x86_64.spk",
+			"sha256": "48ef7e0defb552fee10dc31421e46b9506c8c4897e485ef74a7fb28c7cc930bf",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/task-3.55.0-1-x86_64.spk"
+		},
+		{
+			"name": "tcl",
+			"version": "8.6.19",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"zlib"
+			],
+			"filename": "tcl-8.6.19-1-x86_64.spk",
+			"sha256": "8b1035d74717ea973fdff75cd45d936a7c732b51c68e4fed25e26aafff9cdbc6",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/tcl-8.6.19-1-x86_64.spk"
+		},
+		{
+			"name": "tealdeer",
+			"version": "1.9.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "tealdeer-1.9.1-1-x86_64.spk",
+			"sha256": "36a8a032ab26526fcf12cd27b0b3a3464ace1c32d69385da29f76d4c0fbb87c7",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/tealdeer-1.9.1-1-x86_64.spk"
+		},
+		{
+			"name": "terragrunt",
+			"version": "1.2.4",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "terragrunt-1.2.4-1-x86_64.spk",
+			"sha256": "ef3e6e50690c465a4f297c3cbcfadeec8fedcd4657042927d7fd594f0fb11a73",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/terragrunt-1.2.4-1-x86_64.spk"
+		},
+		{
+			"name": "tmux",
+			"version": "3.8a",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glibc-locale",
+				"libevent",
+				"ncurses"
+			],
+			"filename": "tmux-3.8a-1-x86_64.spk",
+			"sha256": "0258eb848a789376fae50cad3c0fc4789794005fd842d714b67cc602ff676b67",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/tmux-3.8a-1-x86_64.spk"
+		},
+		{
+			"name": "tokei",
+			"version": "15.0.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "tokei-15.0.0-1-x86_64.spk",
+			"sha256": "0f31efbfe120ffaf28316d06f00470fbc044e6eb6f195a0259aa4cd3aebf8dfb",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/tokei-15.0.0-1-x86_64.spk"
+		},
+		{
+			"name": "tree",
+			"version": "2.2.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "tree-2.2.1-1-x86_64.spk",
+			"sha256": "c51c60d1d6ae89ce05d54f5ae9bc5d7d1c20a8658ad7ecb6ca6e5058eddf5eaa",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.11/tree-2.2.1-1-x86_64.spk"
+		},
+		{
+			"name": "trivy",
+			"version": "0.77.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "trivy-0.77.0-1-x86_64.spk",
+			"sha256": "930b3208be74a9a109923b384dd4b2aeca8da072b15fb0d5dd8794f79b6ca42c",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/trivy-0.77.0-1-x86_64.spk"
+		},
+		{
+			"name": "trufflehog",
+			"version": "3.100.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "trufflehog-3.100.1-1-x86_64.spk",
+			"sha256": "8bd7eee2045b5561b9fb7b5229720067fd93a0676045c7ebd3f1a7842ae8bbb8",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/trufflehog-3.100.1-1-x86_64.spk"
+		},
+		{
+			"name": "ty",
+			"version": "1.4.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "ty-1.4.0-1-x86_64.spk",
+			"sha256": "7e1a948b90c5efbe4ef2123b58f6211bddbf426f40b61139534107dee8396c83",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/ty-1.4.0-1-x86_64.spk"
+		},
+		{
+			"name": "typos",
+			"version": "1.53.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "typos-1.53.0-1-x86_64.spk",
+			"sha256": "e235b5b058accb11ff4e663a7af49257ee7f4a4ea12f8a8330e629e6d618e19d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/typos-1.53.0-1-x86_64.spk"
+		},
+		{
+			"name": "typst",
+			"version": "0.15.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates",
+				"fontconfig"
+			],
+			"filename": "typst-0.15.1-1-x86_64.spk",
+			"sha256": "057868321b92ec5db8f93ae7028d0e614282fcd4b9be5efcc4a33558b404857d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/typst-0.15.1-1-x86_64.spk"
+		},
+		{
+			"name": "tzdata",
+			"version": "2026b",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "tzdata-2026b-1-x86_64.spk",
+			"sha256": "42b4691d9c346695e1539e330aa0261f59a612ceaea34229cfc3dd8f911655ee",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/tzdata-2026b-1-x86_64.spk"
+		},
+		{
+			"name": "unzip",
+			"version": "6.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libbz2",
+				"bash",
+				"grep",
+				"sed"
+			],
+			"filename": "unzip-6.0-1-x86_64.spk",
+			"sha256": "1bb8a32a83dc23bb7eb4026ae6f36b029fe2567ac9307f8c921ca14ca96ac37b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/unzip-6.0-1-x86_64.spk"
+		},
+		{
+			"name": "usbutils",
+			"version": "020",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libusb",
+				"systemd"
+			],
+			"filename": "usbutils-020-1-x86_64.spk",
+			"sha256": "0a8b142cdd1f57e088c780ffb8e8cbf072d4842783f54ef5c90788afa2cf17fa",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/usbutils-020-1-x86_64.spk"
+		},
+		{
+			"name": "usql",
+			"version": "0.21.6",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "usql-0.21.6-1-x86_64.spk",
+			"sha256": "3252fdeed89e8151ae6eb40a42fafaa4ddf00e2fa8162d180dea97a053fdaff8",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/usql-0.21.6-1-x86_64.spk"
+		},
+		{
+			"name": "util-linux",
+			"version": "2.42.4",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libxcrypt",
+				"ncurses"
+			],
+			"filename": "util-linux-2.42.4-1-x86_64.spk",
+			"sha256": "fcaacc8b1b862933bcd15836d9a299dc55a7bf213a39b09c17f07fea32b793f2",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/util-linux-2.42.4-1-x86_64.spk"
+		},
+		{
+			"name": "uv",
+			"version": "0.13.15",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "uv-0.13.15-1-x86_64.spk",
+			"sha256": "fb10b16881797e22bb52a0cc663fa979378cd262115d3b871894f4b53de3e449",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/uv-0.13.15-1-x86_64.spk"
+		},
+		{
+			"name": "vale",
+			"version": "3.32.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "vale-3.32.0-1-x86_64.spk",
+			"sha256": "f87b09a90a7a0ef579dfbfa79f0a163375b946fe04db2e63ec77d0802b296459",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/vale-3.32.0-1-x86_64.spk"
+		},
+		{
+			"name": "vegeta",
+			"version": "12.13.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "vegeta-12.13.0-1-x86_64.spk",
+			"sha256": "bf59357e2cd0619d21b153c74211ae75405e3987c2cfe89f4be4c12dd4177a25",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/vegeta-12.13.0-1-x86_64.spk"
+		},
+		{
+			"name": "vim",
+			"version": "9.1.1900",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"ncurses"
+			],
+			"filename": "vim-9.1.1900-2-x86_64.spk",
+			"sha256": "74806e1aeee1e44e093244857381be9a0d02277d0579c08105999ad75073661e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12/vim-9.1.1900-2-x86_64.spk"
+		},
+		{
+			"name": "vivid",
+			"version": "0.11.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "vivid-0.11.1-1-x86_64.spk",
+			"sha256": "2b5a0ed18f75a55471dfedd8b8b856522c5af1047abd78eef8197477d916e46f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/vivid-0.11.1-1-x86_64.spk"
+		},
+		{
+			"name": "vulkan-loader",
+			"version": "1.4.363",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "vulkan-loader-1.4.363-1-x86_64.spk",
+			"sha256": "29e359acf4cb9a3353173fd3bd91fe7e4498674740f6969d46ee0230f2208a11",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/vulkan-loader-1.4.363-1-x86_64.spk"
+		},
+		{
+			"name": "wabt",
+			"version": "1.0.42",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"openssl"
+			],
+			"filename": "wabt-1.0.42-2-x86_64.spk",
+			"sha256": "988edff3f8308cf6812f868d43ed37dda1195a1a823242a5bcadd1d1b6314967",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/wabt-1.0.42-2-x86_64.spk"
+		},
+		{
+			"name": "wasm-tools",
+			"version": "1.264.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "wasm-tools-1.264.0-1-x86_64.spk",
+			"sha256": "d9f3d6c60da59389e230e536a41971d35da63b9d7dd2faf03b121f7b0c85f1b2",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/wasm-tools-1.264.0-1-x86_64.spk"
+		},
+		{
+			"name": "wasmtime",
+			"version": "48.0.11",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc"
+			],
+			"filename": "wasmtime-48.0.11-1-x86_64.spk",
+			"sha256": "fb3170b2aabd820680b2d9193fbae42520bd3b50e1f6cdc5cbac25dd6a6ff79d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/wasmtime-48.0.11-1-x86_64.spk"
+		},
+		{
+			"name": "watchexec",
+			"version": "2.9.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"bash"
+			],
+			"filename": "watchexec-2.9.1-1-x86_64.spk",
+			"sha256": "9ede86751075c95cc69a36e625073fd926973b2e2f098b88deeaf26ff4817de7",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/watchexec-2.9.1-1-x86_64.spk"
+		},
+		{
+			"name": "wayland",
+			"version": "1.26.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libffi"
+			],
+			"filename": "wayland-1.26.0-1-x86_64.spk",
+			"sha256": "e87872f96c052f79fcd4b04dda7df1dd257f16574a51488dbfb40c7ae633365b",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/wayland-1.26.0-1-x86_64.spk"
+		},
+		{
+			"name": "wayland-protocols",
+			"version": "1.50",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "wayland-protocols-1.50-1-x86_64.spk",
+			"sha256": "127300882bb834537ed7ecbc699b6dada1d8e518fcfbd86e1c7d2300cfe469b9",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/wayland-protocols-1.50-1-x86_64.spk"
+		},
+		{
+			"name": "wayland-scanner",
+			"version": "1.26.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"expat"
+			],
+			"filename": "wayland-scanner-1.26.0-1-x86_64.spk",
+			"sha256": "7b67cf8f680f971a04cc1a39b2c51b949e09cb881e564d1c73aa504561acc7a5",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/wayland-scanner-1.26.0-1-x86_64.spk"
+		},
+		{
+			"name": "websocat",
+			"version": "1.14.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "websocat-1.14.2-1-x86_64.spk",
+			"sha256": "38f1255da2581a41f1edc9ea37b46cba80f6c7a937d7c10fd6ccc451ca54717e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/websocat-1.14.2-1-x86_64.spk"
+		},
+		{
+			"name": "wget",
+			"version": "1.25.0",
+			"release": "3",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates",
+				"glibc",
+				"openssl",
+				"zlib",
+				"pcre2",
+				"util-linux"
+			],
+			"filename": "wget-1.25.0-3-x86_64.spk",
+			"sha256": "de6a7465b1ae2923bfecac92474a3100baf54825594b4b84e8599b594bae4638",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/wget-1.25.0-3-x86_64.spk"
+		},
+		{
+			"name": "wgo",
+			"version": "0.7.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "wgo-0.7.2-1-x86_64.spk",
+			"sha256": "1322c6acbda8c4be95242f77e0d5231c6e836b9ae7d14dca887a6881e99d42a0",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/wgo-0.7.2-1-x86_64.spk"
+		},
+		{
+			"name": "which",
+			"version": "2.26",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "which-2.26-1-x86_64.spk",
+			"sha256": "9d50aefb6ac70a71b8fac9b9d4c9fbd83f35d02d18bfed29be6965661965f20d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.3/which-2.26-1-x86_64.spk"
+		},
+		{
+			"name": "wireless-regdb",
+			"version": "2026.09.03",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "wireless-regdb-2026.09.03-1-x86_64.spk",
+			"sha256": "02b2a8262ed2604b6229adea786cd8d34ba545ca70b5b5a788c972bd58cf6619",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/wireless-regdb-2026.09.03-1-x86_64.spk"
+		},
+		{
+			"name": "wireplumber",
+			"version": "0.5.21",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib",
+				"lua54",
+				"pipewire",
+				"systemd"
+			],
+			"filename": "wireplumber-0.5.21-2-x86_64.spk",
+			"sha256": "b928e5467b2dd7a9bb8151675439cec86bc1688cfd3996522df69ce07f135eb8",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/wireplumber-0.5.21-2-x86_64.spk"
+		},
+		{
+			"name": "wpa_supplicant",
+			"version": "2.12.2",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"dbus",
+				"glibc",
+				"libnl",
+				"openssl"
+			],
+			"filename": "wpa_supplicant-2.12.2-1-x86_64.spk",
+			"sha256": "0836e0166c6b1746f65c47dd7bf30424e3607b51aa1af2f09df3bca8c2bf320d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/wpa_supplicant-2.12.2-1-x86_64.spk"
+		},
+		{
+			"name": "xdg-dbus-proxy",
+			"version": "0.1.9",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"glib"
+			],
+			"filename": "xdg-dbus-proxy-0.1.9-1-x86_64.spk",
+			"sha256": "bfe068580387c3a3fbda97eaa445e1523ad71fe391d2d2eb56e9f8225abb6fc3",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/xdg-dbus-proxy-0.1.9-1-x86_64.spk"
+		},
+		{
+			"name": "xdg-desktop-portal",
+			"version": "1.22.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"bubblewrap",
+				"json-glib",
+				"fuse3",
+				"gdk-pixbuf",
+				"gst-plugins-base",
+				"silen-live-audio"
+			],
+			"filename": "xdg-desktop-portal-1.22.1-1-x86_64.spk",
+			"sha256": "f705da8e5f31c4f953803934593da5dea2488a8dc60a8df474d45e62c9728e9f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/xdg-desktop-portal-1.22.1-1-x86_64.spk"
+		},
+		{
+			"name": "xdg-desktop-portal-cosmic",
+			"version": "1.12.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libxkbcommon",
+				"mesa",
+				"silen-live-audio",
+				"xdg-desktop-portal"
+			],
+			"filename": "xdg-desktop-portal-cosmic-1.12.0-1-x86_64.spk",
+			"sha256": "44fb96a0448d89c25e0afcc85df270d19458d73373a2ea0b3084521e102ccc70",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/xdg-desktop-portal-cosmic-1.12.0-1-x86_64.spk"
+		},
+		{
+			"name": "xdg-utils",
+			"version": "1.2.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"shared-mime-info"
+			],
+			"filename": "xdg-utils-1.2.1-1-x86_64.spk",
+			"sha256": "e8567c2e8877668739342618e082480e845e9fa19aba6b792a6e5b9471dd4757",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/xdg-utils-1.2.1-1-x86_64.spk"
+		},
+		{
+			"name": "xh",
+			"version": "0.26.3",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "xh-0.26.3-1-x86_64.spk",
+			"sha256": "c80c55c59628a87bb4080b161f05b621c8779c7252e713033d80bbf3046bd58e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/xh-0.26.3-1-x86_64.spk"
+		},
+		{
+			"name": "xkbcomp",
+			"version": "1.5.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libxkbfile"
+			],
+			"filename": "xkbcomp-1.5.0-1-x86_64.spk",
+			"sha256": "943c490bd6c4002fe85287589c7b0d500d913e5f21e4b06ecf04d039c9d23479",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/xkbcomp-1.5.0-1-x86_64.spk"
+		},
+		{
+			"name": "xkeyboard-config",
+			"version": "2.49",
+			"release": "2",
+			"arch": "x86_64",
+			"filename": "xkeyboard-config-2.49-2-x86_64.spk",
+			"sha256": "e6f0628f2b91110e29d87acb4b04dfd035194bb8107ac7e87ce56bed9c77c50e",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/xkeyboard-config-2.49-2-x86_64.spk"
+		},
+		{
+			"name": "xorgproto",
+			"version": "2026.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "xorgproto-2026.1-1-x86_64.spk",
+			"sha256": "edd6b9d1a6ee8258395b5ab28e5cd27c552e8c2fc45f10ec4534a8ff720dd832",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/xorgproto-2026.1-1-x86_64.spk"
+		},
+		{
+			"name": "xq",
+			"version": "1.5.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"ca-certificates"
+			],
+			"filename": "xq-1.5.1-1-x86_64.spk",
+			"sha256": "f4e8367a7c0e57c6fc70179211359b3f2f63fe2dfd866455e9b8f295c987f2f1",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/xq-1.5.1-1-x86_64.spk"
+		},
+		{
+			"name": "xwayland",
+			"version": "24.1.15",
+			"release": "3",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libdrm",
+				"libei",
+				"libepoxy",
+				"libfontenc",
+				"libglvnd",
+				"libxau",
+				"libxcvt",
+				"libxfont2",
+				"libxshmfence",
+				"mesa",
+				"openssl",
+				"pixman",
+				"wayland",
+				"xkbcomp",
+				"xkeyboard-config"
+			],
+			"filename": "xwayland-24.1.15-3-x86_64.spk",
+			"sha256": "b0f6250f8d4ebd960e35d0bb27578520580b1e79da571829db288e6cb1e870ec",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/xwayland-24.1.15-3-x86_64.spk"
+		},
+		{
+			"name": "xz",
+			"version": "5.8.5",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "xz-5.8.5-1-x86_64.spk",
+			"sha256": "95c11665c4bd3a3af93934378110397c74ce984ee6a327041a68d247184b7c10",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/xz-5.8.5-1-x86_64.spk"
+		},
+		{
+			"name": "yazi",
+			"version": "26.9.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "yazi-26.9.1-1-x86_64.spk",
+			"sha256": "e13f9dd88c921d96dd519cb892f69c87a64fdf5ad69fe47f6474c9cf3899578a",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/yazi-26.9.1-1-x86_64.spk"
+		},
+		{
+			"name": "yq",
+			"version": "4.55.1",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "yq-4.55.1-1-x86_64.spk",
+			"sha256": "8b658651b7368d0df8ba28917372218eceb742fb6160dde8dafaaea15ea6de04",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/yq-4.55.1-1-x86_64.spk"
+		},
+		{
+			"name": "yt-dlp",
+			"version": "2026.12.12",
+			"release": "2",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates",
+				"zlib"
+			],
+			"filename": "yt-dlp-2026.12.12-2-x86_64.spk",
+			"sha256": "a2c9bd75575243f7b65487369f787232e527326e31039579d51d7f5cfd8d857d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/yt-dlp-2026.12.12-2-x86_64.spk"
+		},
+		{
+			"name": "ytt",
+			"version": "0.56.0",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "ytt-0.56.0-1-x86_64.spk",
+			"sha256": "6894ffdf02fcbfdd358c919b9dd5302cc6a0547c111c4318c53902c6890de9f3",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/ytt-0.56.0-1-x86_64.spk"
+		},
+		{
+			"name": "zellij",
+			"version": "0.46.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "zellij-0.46.1-1-x86_64.spk",
+			"sha256": "502a7ed1fbafe9111c646594ffde48b83114f856dc2e125b335baa8e6fc6d47f",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/zellij-0.46.1-1-x86_64.spk"
+		},
+		{
+			"name": "zig",
+			"version": "0.17.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "zig-0.17.1-1-x86_64.spk",
+			"sha256": "cdca06e01c437d159fe83cd19893c4cf2eb146712ebc37dcc9bdf30df765aadc",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/zig-0.17.1-1-x86_64.spk"
+		},
+		{
+			"name": "zip",
+			"version": "3.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libbz2"
+			],
+			"filename": "zip-3.0-1-x86_64.spk",
+			"sha256": "d6da2c15124b5be9058cdb3acc3f546c5fed5c28226f90eb7e76c1040063a1e7",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/zip-3.0-1-x86_64.spk"
+		},
+		{
+			"name": "zlib",
+			"version": "1.3.1",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc"
+			],
+			"filename": "zlib-1.3.1-1-x86_64.spk",
+			"sha256": "eb403d394d6d16a11e01e05dcf2548337611134dd1f786a33205d46976bb7a66",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/zlib-1.3.1-1-x86_64.spk"
+		},
+		{
+			"name": "zola",
+			"version": "0.23.6",
+			"release": "1",
+			"arch": "x86_64",
+			"filename": "zola-0.23.6-1-x86_64.spk",
+			"sha256": "5f350202905f8c23b3bf2b346e6a47ae31fc796cd04e5605d7129f7c948580c7",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/zola-0.23.6-1-x86_64.spk"
+		},
+		{
+			"name": "zoxide",
+			"version": "0.11.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"libgcc",
+				"libstdc++",
+				"ca-certificates"
+			],
+			"filename": "zoxide-0.11.0-1-x86_64.spk",
+			"sha256": "fd399059f1b1c1aea893e75f7980920a50a2480268dc5d24fb3f230968984780",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/zoxide-0.11.0-1-x86_64.spk"
+		},
+		{
+			"name": "zstd",
+			"version": "1.6.0",
+			"release": "1",
+			"arch": "x86_64",
+			"depends": [
+				"glibc",
+				"xz"
+			],
+			"filename": "zstd-1.6.0-1-x86_64.spk",
+			"sha256": "6d572923882259dd5f4f61e2fecf263628c39cb5771c1b53ebba008361ab268d",
+			"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/zstd-1.6.0-1-x86_64.spk"
+		}
+	]
+}

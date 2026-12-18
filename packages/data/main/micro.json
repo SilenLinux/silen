@@ -1,0 +1,18 @@
+{
+	"name": "micro",
+	"version": "2.0.15",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Modern and intuitive terminal-based text editor",
+	"license": "MIT",
+	"upstream_url": "https://github.com/zyedidia/micro",
+	"installed_size": 12664413,
+	"filename": "micro-2.0.15-1-x86_64.spk",
+	"sha256": "b8b90ad6058376dcbaa9d52baf72d095746b444a7ff484a94c156ed687d2a041",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/micro-2.0.15-1-x86_64.spk",
+	"download_size": 5172086,
+	"archive_sha256": "b8b90ad6058376dcbaa9d52baf72d095746b444a7ff484a94c156ed687d2a041",
+	"file_count": 5,
+	"metadata_ok": true
+}

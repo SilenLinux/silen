@@ -1,0 +1,22 @@
+{
+	"name": "less",
+	"version": "710",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Terminal pager",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://www.greenwoodsoftware.com/less/",
+	"depends": [
+		"glibc",
+		"ncurses"
+	],
+	"installed_size": 477425,
+	"filename": "less-710-1-x86_64.spk",
+	"sha256": "f31cb6ebf6b6a1c2ea5429a09ebc417d7a09a048c560f69044255bfac53fc670",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/less-710-1-x86_64.spk",
+	"download_size": 199369,
+	"archive_sha256": "f31cb6ebf6b6a1c2ea5429a09ebc417d7a09a048c560f69044255bfac53fc670",
+	"file_count": 6,
+	"metadata_ok": true
+}

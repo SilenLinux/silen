@@ -1,0 +1,28 @@
+{
+	"name": "htop",
+	"version": "3.5.3",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Interactive process viewer",
+	"license": "GPL-2.0-or-later",
+	"upstream_url": "https://htop.dev/",
+	"depends": [
+		"glibc",
+		"ncurses"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"ncurses"
+	],
+	"installed_size": 410071,
+	"filename": "htop-3.5.3-2-x86_64.spk",
+	"sha256": "9c3d7abe36b70db1286f81aea3331428de62266de7f0a413639e59ed76078fab",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12/htop-3.5.3-2-x86_64.spk",
+	"download_size": 195352,
+	"archive_sha256": "9c3d7abe36b70db1286f81aea3331428de62266de7f0a413639e59ed76078fab",
+	"file_count": 6,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/htop/SPKBUILD"
+}

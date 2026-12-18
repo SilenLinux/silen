@@ -1,0 +1,21 @@
+{
+	"name": "eget",
+	"version": "1.3.4",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Download and extract GitHub release assets",
+	"license": "MIT",
+	"upstream_url": "https://github.com/zyedidia/eget",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 6491783,
+	"filename": "eget-1.3.4-1-x86_64.spk",
+	"sha256": "8c440857063d6fac87f7b6e85f1ffb4a0c30f4a71a4a3cb834d36e31aa73165d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/eget-1.3.4-1-x86_64.spk",
+	"download_size": 2855800,
+	"archive_sha256": "8c440857063d6fac87f7b6e85f1ffb4a0c30f4a71a4a3cb834d36e31aa73165d",
+	"file_count": 3,
+	"metadata_ok": true
+}

@@ -1,0 +1,20 @@
+{
+	"name": "pip",
+	"version": "3.14.11",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Meta package for pip bundled with Python 3.14.11",
+	"license": "Python-2.0 AND MIT",
+	"upstream_url": "https://github.com/astral-sh/python-build-standalone",
+	"depends": [
+		"python"
+	],
+	"filename": "pip-3.14.11-2-x86_64.spk",
+	"sha256": "06cee0fc69da8f79e5be136a254cd2738961bd7bc60d24b94506248bcb75f269",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.3/pip-3.14.11-2-x86_64.spk",
+	"download_size": 329,
+	"archive_sha256": "06cee0fc69da8f79e5be136a254cd2738961bd7bc60d24b94506248bcb75f269",
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/pip/SPKBUILD"
+}

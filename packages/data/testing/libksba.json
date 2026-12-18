@@ -1,0 +1,31 @@
+{
+	"name": "libksba",
+	"version": "1.9.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "X.509 certificate library",
+	"license": "LGPL-3.0-or-later OR GPL-2.0-or-later",
+	"upstream_url": "https://gnupg.org/",
+	"depends": [
+		"glibc",
+		"libgpg-error"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf"
+	],
+	"installed_size": 1432435,
+	"filename": "libksba-1.9.2-1-x86_64.spk",
+	"sha256": "21a11790fa8013573b4dff1ef5903ffd75879151bd4e0b163e52536760f69c11",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/libksba-1.9.2-1-x86_64.spk",
+	"download_size": 589911,
+	"archive_sha256": "21a11790fa8013573b4dff1ef5903ffd75879151bd4e0b163e52536760f69c11",
+	"reverse_depends": [
+		"gnupg"
+	],
+	"file_count": 6,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/libksba/SPKBUILD"
+}

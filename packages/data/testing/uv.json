@@ -1,0 +1,25 @@
+{
+	"name": "uv",
+	"version": "0.13.15",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "uv upstream package (preview)",
+	"license": "Apache-2.0 OR MIT",
+	"upstream_url": "https://github.com/astral-sh/uv",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates"
+	],
+	"installed_size": 40201224,
+	"filename": "uv-0.13.15-1-x86_64.spk",
+	"sha256": "fb10b16881797e22bb52a0cc663fa979378cd262115d3b871894f4b53de3e449",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/uv-0.13.15-1-x86_64.spk",
+	"download_size": 17319164,
+	"archive_sha256": "fb10b16881797e22bb52a0cc663fa979378cd262115d3b871894f4b53de3e449",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/uv/SPKBUILD"
+}

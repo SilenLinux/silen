@@ -1,0 +1,26 @@
+{
+	"name": "strace",
+	"version": "7.3",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "strace upstream package (preview)",
+	"license": "LGPL-2.1-or-later",
+	"upstream_url": "https://strace.io/",
+	"depends": [
+		"glibc"
+	],
+	"build_depends": [
+		"gcc",
+		"make"
+	],
+	"installed_size": 5168488,
+	"filename": "strace-7.3-1-x86_64.spk",
+	"sha256": "c89328f4fd7327f3160ca54b9046b03f4496061fdac5e66add9678bd03c60ffd",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/strace-7.3-1-x86_64.spk",
+	"download_size": 1892610,
+	"archive_sha256": "c89328f4fd7327f3160ca54b9046b03f4496061fdac5e66add9678bd03c60ffd",
+	"file_count": 14,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/strace/SPKBUILD"
+}

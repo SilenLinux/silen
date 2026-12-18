@@ -1,0 +1,31 @@
+{
+	"name": "gettext",
+	"version": "1.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "GNU translation tools",
+	"license": "GPL-3.0-or-later AND LGPL-2.1-or-later",
+	"upstream_url": "https://www.gnu.org/software/gettext/",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"libxml2",
+		"ncurses"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf"
+	],
+	"installed_size": 44015022,
+	"filename": "gettext-1.0-1-x86_64.spk",
+	"sha256": "45878d315ff6ecc1161479ef68eb02f94cfe7d5559db20eb93a73f22c689d3cc",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15/gettext-1.0-1-x86_64.spk",
+	"download_size": 11128290,
+	"archive_sha256": "45878d315ff6ecc1161479ef68eb02f94cfe7d5559db20eb93a73f22c689d3cc",
+	"file_count": 2560,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/gettext/SPKBUILD"
+}

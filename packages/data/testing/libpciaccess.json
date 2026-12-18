@@ -1,0 +1,26 @@
+{
+	"name": "libpciaccess",
+	"version": "0.19",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "PCI access library for graphics drivers",
+	"license": "MIT",
+	"upstream_url": "https://www.x.org/",
+	"depends": [
+		"glibc",
+		"zlib"
+	],
+	"installed_size": 76288,
+	"filename": "libpciaccess-0.19-1-x86_64.spk",
+	"sha256": "7f0b23f79c7188a2b6ab29047001a1b92ff175b26cb6a2177ff1cd96cd600f06",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/libpciaccess-0.19-1-x86_64.spk",
+	"download_size": 28511,
+	"archive_sha256": "7f0b23f79c7188a2b6ab29047001a1b92ff175b26cb6a2177ff1cd96cd600f06",
+	"reverse_depends": [
+		"libdrm"
+	],
+	"file_count": 4,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/libpciaccess/SPKBUILD"
+}

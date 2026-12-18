@@ -1,0 +1,27 @@
+{
+	"name": "wpa_supplicant",
+	"version": "2.12.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Wi-Fi authentication client",
+	"license": "BSD-3-Clause",
+	"upstream_url": "https://w1.fi/wpa_supplicant/",
+	"depends": [
+		"dbus",
+		"glibc",
+		"libnl",
+		"openssl"
+	],
+	"installed_size": 3755001,
+	"filename": "wpa_supplicant-2.12.2-1-x86_64.spk",
+	"sha256": "0836e0166c6b1746f65c47dd7bf30424e3607b51aa1af2f09df3bca8c2bf320d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/wpa_supplicant-2.12.2-1-x86_64.spk",
+	"download_size": 1746107,
+	"archive_sha256": "0836e0166c6b1746f65c47dd7bf30424e3607b51aa1af2f09df3bca8c2bf320d",
+	"reverse_depends": [
+		"networkmanager"
+	],
+	"file_count": 5,
+	"metadata_ok": true
+}

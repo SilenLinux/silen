@@ -1,0 +1,21 @@
+{
+	"name": "ncurses-devel",
+	"version": "6.6",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Ncurses development files",
+	"license": "MIT",
+	"upstream_url": "https://invisible-island.net/ncurses/",
+	"depends": [
+		"ncurses"
+	],
+	"installed_size": 1249500,
+	"filename": "ncurses-devel-6.6-1-x86_64.spk",
+	"sha256": "c969200b9986e815b145eba3c56b30c108120131abe8007b0344be87e2fb09df",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/ncurses-devel-6.6-1-x86_64.spk",
+	"download_size": 288308,
+	"archive_sha256": "c969200b9986e815b145eba3c56b30c108120131abe8007b0344be87e2fb09df",
+	"file_count": 144,
+	"metadata_ok": true
+}

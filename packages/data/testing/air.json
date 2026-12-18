@@ -1,0 +1,18 @@
+{
+	"name": "air",
+	"version": "1.67.7",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Live reload for Go applications",
+	"license": "MIT",
+	"upstream_url": "https://github.com/cosmtrek/air",
+	"installed_size": 8403430,
+	"filename": "air-1.67.7-1-x86_64.spk",
+	"sha256": "661394e01cd6bb19c2ac47cf89a8034ea4f9574a6252ee6a03fc7fae5dcc2095",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/air-1.67.7-1-x86_64.spk",
+	"download_size": 3629505,
+	"archive_sha256": "661394e01cd6bb19c2ac47cf89a8034ea4f9574a6252ee6a03fc7fae5dcc2095",
+	"file_count": 2,
+	"metadata_ok": true
+}

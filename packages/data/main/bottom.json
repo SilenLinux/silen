@@ -1,0 +1,25 @@
+{
+	"name": "bottom",
+	"version": "0.15.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "bottom upstream package (preview)",
+	"license": "MIT",
+	"upstream_url": "https://github.com/ClementTsang/bottom",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates"
+	],
+	"installed_size": 5125832,
+	"filename": "bottom-0.15.0-1-x86_64.spk",
+	"sha256": "e509d1a16daf4cc9ca453721b8c1f7c017c95b63d69540485f75a94c79101977",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/bottom-0.15.0-1-x86_64.spk",
+	"download_size": 2020031,
+	"archive_sha256": "e509d1a16daf4cc9ca453721b8c1f7c017c95b63d69540485f75a94c79101977",
+	"file_count": 1,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/bottom/SPKBUILD"
+}

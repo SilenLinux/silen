@@ -1,0 +1,28 @@
+{
+	"name": "expat",
+	"version": "2.11.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "expat runtime library",
+	"license": "MIT",
+	"upstream_url": "https://libexpat.github.io/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 235560,
+	"filename": "expat-2.11.0-1-x86_64.spk",
+	"sha256": "30ead8123e429b98ddd2d9590bc4d35c00517c65540d3488f446686178159ce7",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.1/expat-2.11.0-1-x86_64.spk",
+	"download_size": 102293,
+	"archive_sha256": "30ead8123e429b98ddd2d9590bc4d35c00517c65540d3488f446686178159ce7",
+	"reverse_depends": [
+		"dbus",
+		"fontconfig",
+		"git",
+		"polkit",
+		"wayland-scanner"
+	],
+	"file_count": 2,
+	"metadata_ok": true
+}

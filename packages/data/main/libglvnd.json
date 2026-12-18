@@ -1,0 +1,36 @@
+{
+	"name": "libglvnd",
+	"version": "1.7.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "OpenGL vendor dispatch libraries",
+	"license": "MIT",
+	"upstream_url": "https://gitlab.freedesktop.org/glvnd/libglvnd",
+	"depends": [
+		"glibc",
+		"libx11",
+		"libxext"
+	],
+	"installed_size": 2636628,
+	"filename": "libglvnd-1.7.0-1-x86_64.spk",
+	"sha256": "80ac327c44361bf8691cdc0abaad9e3ed39a331bdeb45b87747ed5c2726f89b5",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libglvnd-1.7.0-1-x86_64.spk",
+	"download_size": 516516,
+	"archive_sha256": "80ac327c44361bf8691cdc0abaad9e3ed39a331bdeb45b87747ed5c2726f89b5",
+	"reverse_depends": [
+		"cosmic-app-library",
+		"cosmic-comp",
+		"cosmic-launcher",
+		"cosmic-notifications",
+		"cosmic-panel",
+		"cosmic-term",
+		"cosmic-workspaces",
+		"libepoxy",
+		"mesa",
+		"raylib",
+		"xwayland"
+	],
+	"file_count": 8,
+	"metadata_ok": true
+}

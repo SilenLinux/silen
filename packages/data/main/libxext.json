@@ -1,0 +1,45 @@
+{
+	"name": "libxext",
+	"version": "1.3.7",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "X11 miscellaneous extensions library",
+	"license": "MIT",
+	"upstream_url": "https://www.x.org/",
+	"depends": [
+		"glibc",
+		"libx11"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf",
+		"xorgproto",
+		"libx11"
+	],
+	"installed_size": 920917,
+	"filename": "libxext-1.3.7-2-x86_64.spk",
+	"sha256": "fc859fb913dd64fd92dccbc540b404399a3ff7e812e8bca0e7a4cacf23cdf079",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.4/libxext-1.3.7-2-x86_64.spk",
+	"download_size": 259762,
+	"archive_sha256": "fc859fb913dd64fd92dccbc540b404399a3ff7e812e8bca0e7a4cacf23cdf079",
+	"reverse_depends": [
+		"at-spi2-core",
+		"cairo",
+		"firefox",
+		"gst-plugins-base",
+		"gtk3",
+		"jdk21",
+		"jdk25",
+		"libglvnd",
+		"libxi",
+		"libxrandr",
+		"libxtst",
+		"libxxf86vm",
+		"mesa",
+		"sdl3"
+	],
+	"file_count": 86,
+	"metadata_ok": true
+}

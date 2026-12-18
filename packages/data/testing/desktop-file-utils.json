@@ -1,0 +1,26 @@
+{
+	"name": "desktop-file-utils",
+	"version": "0.29",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Desktop application MIME cache updater",
+	"license": "GPL-2.0-or-later",
+	"upstream_url": "https://www.freedesktop.org/wiki/Software/desktop-file-utils/",
+	"depends": [
+		"glibc",
+		"glib"
+	],
+	"installed_size": 50236,
+	"filename": "desktop-file-utils-0.29-2-x86_64.spk",
+	"sha256": "1560747a341c0ec0bd2d78d14c26441a249f81caf63c869f154a38ab2b2e1933",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/desktop-file-utils-0.29-2-x86_64.spk",
+	"download_size": 19794,
+	"archive_sha256": "1560747a341c0ec0bd2d78d14c26441a249f81caf63c869f154a38ab2b2e1933",
+	"reverse_depends": [
+		"cosmic-settings"
+	],
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/desktop-file-utils/SPKBUILD"
+}

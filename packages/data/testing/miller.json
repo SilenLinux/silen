@@ -1,0 +1,19 @@
+{
+	"name": "miller",
+	"version": "6.24.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Query and transform tabular and structured data",
+	"license": "BSD-2-Clause",
+	"upstream_url": "https://github.com/johnkerl/miller",
+	"installed_size": 18081449,
+	"filename": "miller-6.24.0-1-x86_64.spk",
+	"sha256": "1fe1efc9392cce55a36a7453ba1a1a8c28818b71b85a9f88598f565216146461",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/miller-6.24.0-1-x86_64.spk",
+	"download_size": 6231776,
+	"archive_sha256": "1fe1efc9392cce55a36a7453ba1a1a8c28818b71b85a9f88598f565216146461",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/miller/SPKBUILD"
+}

@@ -1,0 +1,26 @@
+{
+	"name": "kmod",
+	"version": "34.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Kernel module management tools",
+	"license": "LGPL-2.1-or-later",
+	"upstream_url": "https://git.kernel.org/pub/scm/utils/kernel/kmod/kmod.git/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 319172,
+	"filename": "kmod-34.2-1-x86_64.spk",
+	"sha256": "f3e4e3b6051930793cfc82b3c37c3575251640dedaeadb10f97f1eef553d1ed5",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/kmod-34.2-1-x86_64.spk",
+	"download_size": 112910,
+	"archive_sha256": "f3e4e3b6051930793cfc82b3c37c3575251640dedaeadb10f97f1eef553d1ed5",
+	"reverse_depends": [
+		"dracut",
+		"pciutils",
+		"systemd"
+	],
+	"file_count": 4,
+	"metadata_ok": true
+}

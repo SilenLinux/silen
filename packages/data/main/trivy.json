@@ -1,0 +1,18 @@
+{
+	"name": "trivy",
+	"version": "0.77.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Comprehensive vulnerability and misconfiguration scanner",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/aquasecurity/trivy",
+	"installed_size": 177365781,
+	"filename": "trivy-0.77.0-1-x86_64.spk",
+	"sha256": "930b3208be74a9a109923b384dd4b2aeca8da072b15fb0d5dd8794f79b6ca42c",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/trivy-0.77.0-1-x86_64.spk",
+	"download_size": 49869460,
+	"archive_sha256": "930b3208be74a9a109923b384dd4b2aeca8da072b15fb0d5dd8794f79b6ca42c",
+	"file_count": 7,
+	"metadata_ok": true
+}

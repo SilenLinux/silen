@@ -1,0 +1,35 @@
+{
+	"name": "ffmpeg",
+	"version": "9.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "ffmpeg upstream package (preview)",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://ffmpeg.org/",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"zlib",
+		"libbz2",
+		"xz",
+		"openssl"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf"
+	],
+	"installed_size": 31614457,
+	"filename": "ffmpeg-9.1-1-x86_64.spk",
+	"sha256": "fdd633969a79a86991bd1dfede8a8dc1118d58a82739967d799d845a3d554df8",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/ffmpeg-9.1-1-x86_64.spk",
+	"download_size": 14046882,
+	"archive_sha256": "fdd633969a79a86991bd1dfede8a8dc1118d58a82739967d799d845a3d554df8",
+	"reverse_depends": [
+		"cmus"
+	],
+	"file_count": 200,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/ffmpeg/SPKBUILD"
+}

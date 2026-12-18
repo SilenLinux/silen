@@ -1,0 +1,25 @@
+{
+	"name": "xkbcomp",
+	"version": "1.5.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "xkbcomp X11 library or utility",
+	"license": "MIT",
+	"upstream_url": "https://www.x.org/",
+	"depends": [
+		"glibc",
+		"libxkbfile"
+	],
+	"installed_size": 244940,
+	"filename": "xkbcomp-1.5.0-1-x86_64.spk",
+	"sha256": "943c490bd6c4002fe85287589c7b0d500d913e5f21e4b06ecf04d039c9d23479",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/xkbcomp-1.5.0-1-x86_64.spk",
+	"download_size": 112568,
+	"archive_sha256": "943c490bd6c4002fe85287589c7b0d500d913e5f21e4b06ecf04d039c9d23479",
+	"reverse_depends": [
+		"xwayland"
+	],
+	"file_count": 3,
+	"metadata_ok": true
+}

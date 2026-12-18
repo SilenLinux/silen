@@ -1,0 +1,27 @@
+{
+	"name": "libicu",
+	"version": "79.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Unicode and locale support libraries and tools",
+	"license": "Unicode-3.0",
+	"upstream_url": "https://icu.unicode.org/",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++"
+	],
+	"build_depends": [
+		"gcc",
+		"make"
+	],
+	"installed_size": 47966567,
+	"filename": "libicu-79.1-1-x86_64.spk",
+	"sha256": "2802df9e71445edb701a766b96b35d9dcbe96605540f8e8e0b1a18a2a3174cfe",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/libicu-79.1-1-x86_64.spk",
+	"download_size": 16699631,
+	"archive_sha256": "2802df9e71445edb701a766b96b35d9dcbe96605540f8e8e0b1a18a2a3174cfe",
+	"file_count": 254,
+	"metadata_ok": true
+}

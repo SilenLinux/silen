@@ -1,0 +1,31 @@
+{
+	"name": "dracut",
+	"version": "113",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Initramfs generator",
+	"license": "GPL-2.0-or-later",
+	"upstream_url": "https://github.com/dracut-ng/dracut",
+	"depends": [
+		"bash",
+		"coreutils",
+		"cpio",
+		"findutils",
+		"grep",
+		"gzip",
+		"kmod",
+		"lvm2",
+		"sed",
+		"systemd",
+		"util-linux"
+	],
+	"installed_size": 1084345,
+	"filename": "dracut-113-1-x86_64.spk",
+	"sha256": "1ea27b816193b7e18daa18f34e19dd57c7a295fe87df485ac4fb8f7f142aaae0",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/dracut-113-1-x86_64.spk",
+	"download_size": 317740,
+	"archive_sha256": "1ea27b816193b7e18daa18f34e19dd57c7a295fe87df485ac4fb8f7f142aaae0",
+	"file_count": 399,
+	"metadata_ok": true
+}

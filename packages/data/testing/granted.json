@@ -1,0 +1,21 @@
+{
+	"name": "granted",
+	"version": "0.40.0",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Switch between AWS roles and profiles",
+	"license": "MIT",
+	"upstream_url": "https://github.com/common-fate/granted",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 32349237,
+	"filename": "granted-0.40.0-2-x86_64.spk",
+	"sha256": "f88627f333d0a8c929ba3f73a5166facc2d3dd60ff4806528edc2531b0243e9e",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/granted-0.40.0-2-x86_64.spk",
+	"download_size": 12323202,
+	"archive_sha256": "f88627f333d0a8c929ba3f73a5166facc2d3dd60ff4806528edc2531b0243e9e",
+	"file_count": 4,
+	"metadata_ok": true
+}

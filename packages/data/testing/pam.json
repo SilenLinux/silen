@@ -1,0 +1,26 @@
+{
+	"name": "pam",
+	"version": "1.7.4",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Pluggable Authentication Modules",
+	"license": "BSD-3-Clause",
+	"upstream_url": "https://github.com/linux-pam/linux-pam",
+	"depends": [
+		"glibc",
+		"libxcrypt"
+	],
+	"installed_size": 1149933,
+	"filename": "pam-1.7.4-1-x86_64.spk",
+	"sha256": "cd8b54b0fdc1172d770b864905b5045e1ccc3135d4cdcafcfe3938f620dbfcdb",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/pam-1.7.4-1-x86_64.spk",
+	"download_size": 263470,
+	"archive_sha256": "cd8b54b0fdc1172d770b864905b5045e1ccc3135d4cdcafcfe3938f620dbfcdb",
+	"reverse_depends": [
+		"polkit",
+		"systemd"
+	],
+	"file_count": 64,
+	"metadata_ok": true
+}

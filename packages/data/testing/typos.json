@@ -1,0 +1,18 @@
+{
+	"name": "typos",
+	"version": "1.53.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Source code spell checker",
+	"license": "MIT",
+	"upstream_url": "https://github.com/crate-ci/typos",
+	"installed_size": 33829933,
+	"filename": "typos-1.53.0-1-x86_64.spk",
+	"sha256": "e235b5b058accb11ff4e663a7af49257ee7f4a4ea12f8a8330e629e6d618e19d",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/typos-1.53.0-1-x86_64.spk",
+	"download_size": 7971863,
+	"archive_sha256": "e235b5b058accb11ff4e663a7af49257ee7f4a4ea12f8a8330e629e6d618e19d",
+	"file_count": 2,
+	"metadata_ok": true
+}

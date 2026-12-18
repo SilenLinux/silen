@@ -1,0 +1,21 @@
+{
+	"name": "fx",
+	"version": "40.0.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Terminal JSON viewer and processor",
+	"license": "MIT",
+	"upstream_url": "https://github.com/antonmedv/fx",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 22335159,
+	"filename": "fx-40.0.2-1-x86_64.spk",
+	"sha256": "ebd8be5a15bdc3625a159e6a09cef622164b021c26c4e54507b6d93dd9332082",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/fx-40.0.2-1-x86_64.spk",
+	"download_size": 11323517,
+	"archive_sha256": "ebd8be5a15bdc3625a159e6a09cef622164b021c26c4e54507b6d93dd9332082",
+	"file_count": 2,
+	"metadata_ok": true
+}

@@ -1,0 +1,19 @@
+{
+	"name": "task",
+	"version": "3.55.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Run project tasks defined in a Taskfile",
+	"license": "MIT",
+	"upstream_url": "https://github.com/go-task/task",
+	"installed_size": 57193688,
+	"filename": "task-3.55.0-1-x86_64.spk",
+	"sha256": "48ef7e0defb552fee10dc31421e46b9506c8c4897e485ef74a7fb28c7cc930bf",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/task-3.55.0-1-x86_64.spk",
+	"download_size": 17790210,
+	"archive_sha256": "48ef7e0defb552fee10dc31421e46b9506c8c4897e485ef74a7fb28c7cc930bf",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/task/SPKBUILD"
+}

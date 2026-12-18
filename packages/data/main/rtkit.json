@@ -1,0 +1,36 @@
+{
+	"name": "rtkit",
+	"version": "0.13",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "D-Bus service that grants bounded real-time scheduling",
+	"license": "GPL-3.0-or-later AND MIT",
+	"upstream_url": "https://github.com/heftig/rtkit",
+	"depends": [
+		"glibc",
+		"dbus",
+		"libcap",
+		"systemd",
+		"zlib"
+	],
+	"build_depends": [
+		"gcc",
+		"meson",
+		"ninja",
+		"pkgconf",
+		"vim"
+	],
+	"installed_size": 122620,
+	"filename": "rtkit-0.13-1-x86_64.spk",
+	"sha256": "b3221c53ff81545c414f8183b46ee6d2a2c380ad50fe6bc16a6d6082a3082491",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/rtkit-0.13-1-x86_64.spk",
+	"download_size": 36210,
+	"archive_sha256": "b3221c53ff81545c414f8183b46ee6d2a2c380ad50fe6bc16a6d6082a3082491",
+	"reverse_depends": [
+		"silen-live-audio"
+	],
+	"file_count": 11,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/rtkit/SPKBUILD"
+}

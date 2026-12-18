@@ -1,0 +1,18 @@
+{
+	"name": "dua",
+	"version": "3.2.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Inspect disk usage from the terminal",
+	"license": "MIT",
+	"upstream_url": "https://github.com/Byron/dua-cli",
+	"installed_size": 5478592,
+	"filename": "dua-3.2.0-1-x86_64.spk",
+	"sha256": "5803b01ef789fb7ecb005c8026dd137f6d1e6bf3d453bb8331da7ffdb636b652",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/dua-3.2.0-1-x86_64.spk",
+	"download_size": 2389534,
+	"archive_sha256": "5803b01ef789fb7ecb005c8026dd137f6d1e6bf3d453bb8331da7ffdb636b652",
+	"file_count": 2,
+	"metadata_ok": true
+}

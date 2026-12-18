@@ -1,0 +1,25 @@
+{
+	"name": "cosmic-files",
+	"version": "1.12.0",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "COSMIC desktop component cosmic-files",
+	"license": "GPL-3.0-only",
+	"upstream_url": "https://github.com/pop-os/cosmic-files",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libxkbcommon",
+		"glib"
+	],
+	"installed_size": 126308761,
+	"filename": "cosmic-files-1.12.0-2-x86_64.spk",
+	"sha256": "d581e183a3f1b7373ef26a964eed83ad74db1f77c131c45e07dd5d17657fd0dd",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cosmic-files-1.12.0-2-x86_64.spk",
+	"download_size": 36177920,
+	"archive_sha256": "d581e183a3f1b7373ef26a964eed83ad74db1f77c131c45e07dd5d17657fd0dd",
+	"file_count": 14,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/cosmic-files/SPKBUILD"
+}

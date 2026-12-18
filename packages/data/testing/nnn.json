@@ -1,0 +1,18 @@
+{
+	"name": "nnn",
+	"version": "5.3",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Browse and manage files in a terminal",
+	"license": "BSD-2-Clause",
+	"upstream_url": "https://github.com/jarun/nnn",
+	"installed_size": 213088,
+	"filename": "nnn-5.3-1-x86_64.spk",
+	"sha256": "bd990043aad1b3f8f17d5302b0dc3204c694a47aff9b715102dc2ce0c43f0378",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/nnn-5.3-1-x86_64.spk",
+	"download_size": 214868,
+	"archive_sha256": "bd990043aad1b3f8f17d5302b0dc3204c694a47aff9b715102dc2ce0c43f0378",
+	"file_count": 2,
+	"metadata_ok": true
+}

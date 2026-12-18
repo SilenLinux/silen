@@ -1,0 +1,22 @@
+{
+	"name": "dejavu-fonts",
+	"version": "2.37",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "DejaVu TrueType fonts",
+	"license": "LicenseRef-DejaVu",
+	"upstream_url": "https://dejavu-fonts.github.io/",
+	"installed_size": 10217424,
+	"filename": "dejavu-fonts-2.37-1-x86_64.spk",
+	"sha256": "1c7948bf03a3bfd6a2a1fb29c81853025f2189d234c94c4afba0f789f0063891",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/dejavu-fonts-2.37-1-x86_64.spk",
+	"download_size": 3841583,
+	"archive_sha256": "1c7948bf03a3bfd6a2a1fb29c81853025f2189d234c94c4afba0f789f0063891",
+	"reverse_depends": [
+		"firefox"
+	],
+	"file_count": 23,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/dejavu-fonts/SPKBUILD"
+}

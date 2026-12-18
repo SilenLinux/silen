@@ -1,0 +1,30 @@
+{
+	"name": "lua",
+	"version": "5.4.9",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Lua 5.4 interpreter and compiler",
+	"license": "MIT",
+	"upstream_url": "https://www.lua.org/",
+	"depends": [
+		"glibc"
+	],
+	"build_depends": [
+		"gcc",
+		"binutils",
+		"make"
+	],
+	"installed_size": 547926,
+	"filename": "lua-5.4.9-1-x86_64.spk",
+	"sha256": "900f5dcbed794a9653420693fa44d7ffea437d5dba7461d06e64fea86eb2407c",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.18.1/lua-5.4.9-1-x86_64.spk",
+	"download_size": 184825,
+	"archive_sha256": "900f5dcbed794a9653420693fa44d7ffea437d5dba7461d06e64fea86eb2407c",
+	"reverse_depends": [
+		"luarocks"
+	],
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/lua/SPKBUILD"
+}

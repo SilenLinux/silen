@@ -1,0 +1,22 @@
+{
+	"name": "lychee",
+	"version": "0.24.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Check for broken links in documents and websites",
+	"license": "MIT OR Apache-2.0",
+	"upstream_url": "https://github.com/lycheeverse/lychee",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 19743506,
+	"filename": "lychee-0.24.2-1-x86_64.spk",
+	"sha256": "f08982ab393dfd092e105fee17ff671d21ab96bc4dd3875d1e8a6c3cd4b45359",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/lychee-0.24.2-1-x86_64.spk",
+	"download_size": 7168030,
+	"archive_sha256": "f08982ab393dfd092e105fee17ff671d21ab96bc4dd3875d1e8a6c3cd4b45359",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/lychee/SPKBUILD"
+}

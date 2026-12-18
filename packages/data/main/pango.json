@@ -1,0 +1,42 @@
+{
+	"name": "pango",
+	"version": "1.57.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Layout and rendering libraries for international text",
+	"license": "LGPL-2.1-or-later",
+	"upstream_url": "https://www.pango.org/",
+	"depends": [
+		"glibc",
+		"glib",
+		"cairo",
+		"fontconfig",
+		"freetype",
+		"fribidi",
+		"harfbuzz",
+		"libx11",
+		"libxrender"
+	],
+	"build_depends": [
+		"gcc",
+		"meson",
+		"ninja",
+		"pkgconf"
+	],
+	"installed_size": 1298766,
+	"filename": "pango-1.57.1-1-x86_64.spk",
+	"sha256": "b609b37a57dcc23f924b94f69ad661ca7e6b8fcae2c7747c38333d2f61da0f4f",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.5/pango-1.57.1-1-x86_64.spk",
+	"download_size": 461390,
+	"archive_sha256": "b609b37a57dcc23f924b94f69ad661ca7e6b8fcae2c7747c38333d2f61da0f4f",
+	"reverse_depends": [
+		"firefox",
+		"gst-plugins-base",
+		"gtk3",
+		"imagemagick"
+	],
+	"file_count": 48,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/pango/SPKBUILD"
+}

@@ -1,0 +1,22 @@
+{
+	"name": "vegeta",
+	"version": "12.13.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Measure HTTP request latency and throughput",
+	"license": "MIT",
+	"upstream_url": "https://github.com/tsenart/vegeta",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 10941653,
+	"filename": "vegeta-12.13.0-1-x86_64.spk",
+	"sha256": "bf59357e2cd0619d21b153c74211ae75405e3987c2cfe89f4be4c12dd4177a25",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16.1/vegeta-12.13.0-1-x86_64.spk",
+	"download_size": 4353605,
+	"archive_sha256": "bf59357e2cd0619d21b153c74211ae75405e3987c2cfe89f4be4c12dd4177a25",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/vegeta/SPKBUILD"
+}

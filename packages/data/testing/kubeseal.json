@@ -1,0 +1,18 @@
+{
+	"name": "kubeseal",
+	"version": "0.41.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Client-side Kubernetes Secret sealing tool",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/bitnami-labs/sealed-secrets",
+	"installed_size": 54848996,
+	"filename": "kubeseal-0.41.2-1-x86_64.spk",
+	"sha256": "d0ea0362f6d59a4c2ff87332317cb1d8283fc21157dee1704c3132bf76f05b9f",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/kubeseal-0.41.2-1-x86_64.spk",
+	"download_size": 23708637,
+	"archive_sha256": "d0ea0362f6d59a4c2ff87332317cb1d8283fc21157dee1704c3132bf76f05b9f",
+	"file_count": 2,
+	"metadata_ok": true
+}

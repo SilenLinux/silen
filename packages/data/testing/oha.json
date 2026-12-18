@@ -1,0 +1,18 @@
+{
+	"name": "oha",
+	"version": "1.17.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "HTTP load generator with a live TUI",
+	"license": "MIT",
+	"upstream_url": "https://github.com/hatoo/oha",
+	"installed_size": 12530550,
+	"filename": "oha-1.17.0-1-x86_64.spk",
+	"sha256": "5d16753edf2d6b4aa707c51e568925a58a2e0ce3c809c6be65eefdaf004336aa",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/oha-1.17.0-1-x86_64.spk",
+	"download_size": 4870229,
+	"archive_sha256": "5d16753edf2d6b4aa707c51e568925a58a2e0ce3c809c6be65eefdaf004336aa",
+	"file_count": 2,
+	"metadata_ok": true
+}

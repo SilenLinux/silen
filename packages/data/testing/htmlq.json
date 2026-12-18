@@ -1,0 +1,22 @@
+{
+	"name": "htmlq",
+	"version": "0.4.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Extract content from HTML using CSS selectors",
+	"license": "MIT",
+	"upstream_url": "https://github.com/mgdm/htmlq",
+	"depends": [
+		"glibc",
+		"libgcc"
+	],
+	"installed_size": 6705264,
+	"filename": "htmlq-0.4.0-1-x86_64.spk",
+	"sha256": "bb3a20472e26e5462675e732288627b78c4e1899de023475e4eedc95f87fc4b0",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/htmlq-0.4.0-1-x86_64.spk",
+	"download_size": 1814709,
+	"archive_sha256": "bb3a20472e26e5462675e732288627b78c4e1899de023475e4eedc95f87fc4b0",
+	"file_count": 2,
+	"metadata_ok": true
+}

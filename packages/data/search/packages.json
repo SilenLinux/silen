@@ -1,0 +1,4392 @@
+[
+	{
+		"name": "7zip",
+		"description": "7zip upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "actionlint",
+		"description": "Validate GitHub Actions workflow files",
+		"branch": "main"
+	},
+	{
+		"name": "age",
+		"description": "age upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "air",
+		"description": "Live reload for Go applications",
+		"branch": "main"
+	},
+	{
+		"name": "alsa-lib",
+		"description": "ALSA userspace audio libraries",
+		"branch": "main"
+	},
+	{
+		"name": "alsa-ucm-conf",
+		"description": "ALSA Use Case Manager profiles",
+		"branch": "main"
+	},
+	{
+		"name": "alsa-utils",
+		"description": "ALSA device, mixer, playback and recording utilities",
+		"branch": "main"
+	},
+	{
+		"name": "appstream",
+		"description": "AppStream software metadata tools",
+		"branch": "main"
+	},
+	{
+		"name": "argocd",
+		"description": "Command-line client for Argo CD deployments",
+		"branch": "main"
+	},
+	{
+		"name": "aria2",
+		"description": "aria2 upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "ast-grep",
+		"description": "Search and rewrite source code using syntax trees",
+		"branch": "main"
+	},
+	{
+		"name": "at-spi2-core",
+		"description": "ATK interfaces and the AT-SPI accessibility bridge",
+		"branch": "main"
+	},
+	{
+		"name": "atuin",
+		"description": "atuin upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "b3sum",
+		"description": "Calculate and verify BLAKE3 hashes",
+		"branch": "main"
+	},
+	{
+		"name": "bacon",
+		"description": "Background code checker for Rust projects",
+		"branch": "main"
+	},
+	{
+		"name": "bandwhich",
+		"description": "Display current network utilization by process and connection",
+		"branch": "main"
+	},
+	{
+		"name": "bash",
+		"description": "GNU Bourne Again Shell",
+		"branch": "main"
+	},
+	{
+		"name": "bat",
+		"description": "bat upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "bc",
+		"description": "GNU arbitrary-precision calculators bc and dc",
+		"branch": "main"
+	},
+	{
+		"name": "bind-tools",
+		"description": "ISC BIND DNS client tools dig, host and nslookup",
+		"branch": "main"
+	},
+	{
+		"name": "binutils",
+		"description": "GNU assembler, linker and binary utilities",
+		"branch": "main"
+	},
+	{
+		"name": "biome",
+		"description": "Formatter and linter for JavaScript, TypeScript, JSON and CSS",
+		"branch": "main"
+	},
+	{
+		"name": "bottom",
+		"description": "bottom upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "broot",
+		"description": "Interactive tree view and file navigator",
+		"branch": "main"
+	},
+	{
+		"name": "btop",
+		"description": "Resource monitor for the terminal",
+		"branch": "main"
+	},
+	{
+		"name": "bubblewrap",
+		"description": "Unprivileged application sandboxing",
+		"branch": "main"
+	},
+	{
+		"name": "buf",
+		"description": "Build and lint Protocol Buffers schemas",
+		"branch": "main"
+	},
+	{
+		"name": "bun",
+		"description": "Fast JavaScript runtime, bundler, test runner and package manager",
+		"branch": "main"
+	},
+	{
+		"name": "bzip2",
+		"description": "bzip2 compression, decompression and recovery tools",
+		"branch": "main"
+	},
+	{
+		"name": "c2patool",
+		"description": "Inspect and sign C2PA media provenance manifests",
+		"branch": "main"
+	},
+	{
+		"name": "ca-certificates",
+		"description": "Mozilla CA certificate bundle",
+		"branch": "main"
+	},
+	{
+		"name": "caddy",
+		"description": "HTTP server and reverse proxy with automatic HTTPS",
+		"branch": "main"
+	},
+	{
+		"name": "cairo",
+		"description": "2D graphics library",
+		"branch": "main"
+	},
+	{
+		"name": "carapace",
+		"description": "Generate shell completions for command-line programs",
+		"branch": "main"
+	},
+	{
+		"name": "cargo",
+		"description": "Meta package for Cargo bundled with Rust",
+		"branch": "main"
+	},
+	{
+		"name": "cargo-binstall",
+		"description": "Install prebuilt Rust binary crates quickly",
+		"branch": "main"
+	},
+	{
+		"name": "cargo-nextest",
+		"description": "Fast next-generation test runner for Rust",
+		"branch": "main"
+	},
+	{
+		"name": "cargo-watch",
+		"description": "Rebuild Rust projects when source files change",
+		"branch": "main"
+	},
+	{
+		"name": "cava",
+		"description": "Console audio visualizer for ALSA",
+		"branch": "main"
+	},
+	{
+		"name": "checkmake",
+		"description": "Lint and validate Makefiles",
+		"branch": "main"
+	},
+	{
+		"name": "chezmoi",
+		"description": "Manage configuration files across machines",
+		"branch": "main"
+	},
+	{
+		"name": "clang",
+		"description": "Clang C and C++ compiler, formatter and LLD linkers",
+		"branch": "main"
+	},
+	{
+		"name": "clang-tidy",
+		"description": "Clang C and C++ lint and static analysis tool",
+		"branch": "main"
+	},
+	{
+		"name": "clangd",
+		"description": "C and C++ language server",
+		"branch": "main"
+	},
+	{
+		"name": "cloudflared",
+		"description": "Cloudflare Tunnel and Zero Trust networking client",
+		"branch": "main"
+	},
+	{
+		"name": "cmake",
+		"description": "CMake, CTest and CPack command-line build tools from Kitware",
+		"branch": "main"
+	},
+	{
+		"name": "cmatrix",
+		"description": "Terminal-based scrolling Matrix screen",
+		"branch": "main"
+	},
+	{
+		"name": "cmus",
+		"description": "cmus upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "coreutils",
+		"description": "GNU core utilities",
+		"branch": "main"
+	},
+	{
+		"name": "cosign",
+		"description": "Container signing, verification and attestation tool",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-app-library",
+		"description": "COSMIC applications menu",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-applets",
+		"description": "COSMIC desktop component cosmic-applets",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-bg",
+		"description": "Wallpaper service for COSMIC Epoch",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-comp",
+		"description": "Wayland compositor for COSMIC Epoch",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-edit",
+		"description": "COSMIC desktop component cosmic-edit",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-files",
+		"description": "COSMIC desktop component cosmic-files",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-icons",
+		"description": "Icon theme from COSMIC Epoch",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-launcher",
+		"description": "COSMIC application launcher",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-notifications",
+		"description": "COSMIC notifications daemon",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-osd",
+		"description": "COSMIC desktop component cosmic-osd",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-osk",
+		"description": "COSMIC on-screen keyboard",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-panel",
+		"description": "COSMIC panel",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-randr",
+		"description": "Display configuration for COSMIC",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-session",
+		"description": "Login and session startup for COSMIC Epoch",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-settings",
+		"description": "COSMIC desktop component cosmic-settings",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-settings-daemon",
+		"description": "COSMIC audio and desktop settings service",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-term",
+		"description": "COSMIC terminal",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-wallpapers",
+		"description": "Default light and dark wallpapers from COSMIC Epoch",
+		"branch": "main"
+	},
+	{
+		"name": "cosmic-workspaces",
+		"description": "COSMIC workspace overview",
+		"branch": "main"
+	},
+	{
+		"name": "cpio",
+		"description": "GNU cpio archiver",
+		"branch": "main"
+	},
+	{
+		"name": "crane",
+		"description": "Inspect and manipulate OCI and Docker container images",
+		"branch": "main"
+	},
+	{
+		"name": "croc",
+		"description": "Transfer files between computers with a shared code",
+		"branch": "main"
+	},
+	{
+		"name": "ctop",
+		"description": "Top-like interface for container metrics",
+		"branch": "main"
+	},
+	{
+		"name": "curl",
+		"description": "Command line URL transfer tool",
+		"branch": "main"
+	},
+	{
+		"name": "curlie",
+		"description": "Curl-like command-line tool with expressive syntax",
+		"branch": "main"
+	},
+	{
+		"name": "d2",
+		"description": "Text-based diagram renderer",
+		"branch": "main"
+	},
+	{
+		"name": "dasel",
+		"description": "Query, modify and convert JSON, YAML, TOML and CSV",
+		"branch": "main"
+	},
+	{
+		"name": "dav1d",
+		"description": "AV1 decoder",
+		"branch": "main"
+	},
+	{
+		"name": "dbus",
+		"description": "D-Bus message bus",
+		"branch": "main"
+	},
+	{
+		"name": "dejavu-fonts",
+		"description": "DejaVu TrueType fonts",
+		"branch": "main"
+	},
+	{
+		"name": "delta",
+		"description": "delta upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "deno",
+		"description": "JavaScript and TypeScript runtime and toolchain",
+		"branch": "main"
+	},
+	{
+		"name": "desktop-file-utils",
+		"description": "Desktop application MIME cache updater",
+		"branch": "main"
+	},
+	{
+		"name": "difftastic",
+		"description": "Syntax-aware diff viewer",
+		"branch": "main"
+	},
+	{
+		"name": "diffutils",
+		"description": "GNU file comparison utilities",
+		"branch": "main"
+	},
+	{
+		"name": "direnv",
+		"description": "Environment switcher for shell sessions",
+		"branch": "main"
+	},
+	{
+		"name": "dive",
+		"description": "Explore Docker image layers and contents",
+		"branch": "main"
+	},
+	{
+		"name": "dlv",
+		"description": "Debugger for the Go programming language",
+		"branch": "main"
+	},
+	{
+		"name": "dosfstools",
+		"description": "Create, check and label FAT filesystems",
+		"branch": "main"
+	},
+	{
+		"name": "dprint",
+		"description": "Format files with configurable formatter plugins",
+		"branch": "main"
+	},
+	{
+		"name": "dracut",
+		"description": "Initramfs generator",
+		"branch": "main"
+	},
+	{
+		"name": "dua",
+		"description": "Inspect disk usage from the terminal",
+		"branch": "main"
+	},
+	{
+		"name": "duckdb",
+		"description": "In-process analytical SQL database CLI",
+		"branch": "main"
+	},
+	{
+		"name": "duf",
+		"description": "duf upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "dufs",
+		"description": "Serve local directories over HTTP and WebDAV",
+		"branch": "main"
+	},
+	{
+		"name": "duktape",
+		"description": "Embeddable JavaScript engine",
+		"branch": "main"
+	},
+	{
+		"name": "dust",
+		"description": "dust upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "e2fsprogs",
+		"description": "Create, check and maintain ext2, ext3 and ext4 filesystems",
+		"branch": "main"
+	},
+	{
+		"name": "editorconfig-checker",
+		"description": "Check source files against EditorConfig rules",
+		"branch": "main"
+	},
+	{
+		"name": "eget",
+		"description": "Download and extract GitHub release assets",
+		"branch": "main"
+	},
+	{
+		"name": "eksctl",
+		"description": "Manage Amazon EKS Kubernetes clusters",
+		"branch": "main"
+	},
+	{
+		"name": "expat",
+		"description": "expat runtime library",
+		"branch": "main"
+	},
+	{
+		"name": "eza",
+		"description": "eza upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "fastfetch",
+		"description": "Show system information in the terminal",
+		"branch": "main"
+	},
+	{
+		"name": "fd",
+		"description": "fd upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "fdupes",
+		"description": "Find duplicate files by content",
+		"branch": "main"
+	},
+	{
+		"name": "ffmpeg",
+		"description": "ffmpeg upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "findutils",
+		"description": "GNU find and locate utilities",
+		"branch": "main"
+	},
+	{
+		"name": "firefox",
+		"description": "Mozilla Firefox web browser from the official Linux binary archive",
+		"branch": "main"
+	},
+	{
+		"name": "fish",
+		"description": "fish upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "flatpak",
+		"description": "Application distribution and sandboxing",
+		"branch": "main"
+	},
+	{
+		"name": "flex",
+		"description": "Generate fast lexical scanners from regular-expression rules",
+		"branch": "main"
+	},
+	{
+		"name": "flux",
+		"description": "GitOps toolkit CLI for Kubernetes",
+		"branch": "main"
+	},
+	{
+		"name": "fnm",
+		"description": "Install and switch between Node.js versions",
+		"branch": "main"
+	},
+	{
+		"name": "fontconfig",
+		"description": "Font discovery and configuration library",
+		"branch": "main"
+	},
+	{
+		"name": "freetype",
+		"description": "Font rasterization library",
+		"branch": "main"
+	},
+	{
+		"name": "fribidi",
+		"description": "Unicode bidirectional text layout library and command",
+		"branch": "main"
+	},
+	{
+		"name": "fuse3",
+		"description": "fuse3 for the desktop portal",
+		"branch": "main"
+	},
+	{
+		"name": "fx",
+		"description": "Terminal JSON viewer and processor",
+		"branch": "main"
+	},
+	{
+		"name": "fzf",
+		"description": "Fuzzy finder for the terminal",
+		"branch": "main"
+	},
+	{
+		"name": "g++",
+		"description": "Meta package for the GNU C++ compiler provided by gcc",
+		"branch": "main"
+	},
+	{
+		"name": "gawk",
+		"description": "GNU awk",
+		"branch": "main"
+	},
+	{
+		"name": "gcc",
+		"description": "Native Silen GNU C and C++ compiler and standard library headers",
+		"branch": "main"
+	},
+	{
+		"name": "gdk-pixbuf",
+		"description": "gdk-pixbuf for the desktop portal",
+		"branch": "main"
+	},
+	{
+		"name": "gdu",
+		"description": "Terminal disk usage analyzer",
+		"branch": "main"
+	},
+	{
+		"name": "gettext",
+		"description": "GNU translation tools",
+		"branch": "main"
+	},
+	{
+		"name": "gh",
+		"description": "GitHub command-line client",
+		"branch": "main"
+	},
+	{
+		"name": "git",
+		"description": "Distributed version control system",
+		"branch": "main"
+	},
+	{
+		"name": "git-absorb",
+		"description": "Move staged changes into Git fixup commits",
+		"branch": "main"
+	},
+	{
+		"name": "git-cliff",
+		"description": "Generate changelogs from Git history",
+		"branch": "main"
+	},
+	{
+		"name": "git-lfs",
+		"description": "Git extension for versioning large files",
+		"branch": "main"
+	},
+	{
+		"name": "gitleaks",
+		"description": "Scan source and Git history for inadvertently committed secrets",
+		"branch": "main"
+	},
+	{
+		"name": "gitui",
+		"description": "Fast terminal user interface for Git",
+		"branch": "main"
+	},
+	{
+		"name": "glib",
+		"description": "GLib application library",
+		"branch": "main"
+	},
+	{
+		"name": "glibc",
+		"description": "GNU C library runtime",
+		"branch": "main"
+	},
+	{
+		"name": "glibc-devel",
+		"description": "GNU C library development files",
+		"branch": "main"
+	},
+	{
+		"name": "glibc-locale",
+		"description": "GNU C library locale data",
+		"branch": "main"
+	},
+	{
+		"name": "glow",
+		"description": "Render Markdown in a terminal",
+		"branch": "main"
+	},
+	{
+		"name": "gmp",
+		"description": "GNU multiple precision arithmetic library",
+		"branch": "main"
+	},
+	{
+		"name": "gnupg",
+		"description": "OpenPGP signature and encryption tools (minimal development build)",
+		"branch": "main"
+	},
+	{
+		"name": "gnutls",
+		"description": "GNU TLS library",
+		"branch": "main"
+	},
+	{
+		"name": "go",
+		"description": "Go compiler and standard library from the official Go distribution",
+		"branch": "main"
+	},
+	{
+		"name": "gocryptfs",
+		"description": "Encrypted overlay filesystem written in Go",
+		"branch": "main"
+	},
+	{
+		"name": "godot",
+		"description": "godot upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "gojq",
+		"description": "Query and transform JSON using the jq language",
+		"branch": "main"
+	},
+	{
+		"name": "golangci-lint",
+		"description": "Fast Go linters runner",
+		"branch": "main"
+	},
+	{
+		"name": "goreleaser",
+		"description": "Build and package command-line projects for release",
+		"branch": "main"
+	},
+	{
+		"name": "gperf",
+		"description": "GNU perfect hash function generator",
+		"branch": "main"
+	},
+	{
+		"name": "gpgme",
+		"description": "GnuPG programming interface",
+		"branch": "main"
+	},
+	{
+		"name": "gping",
+		"description": "Graph network or command latency in the terminal",
+		"branch": "main"
+	},
+	{
+		"name": "granted",
+		"description": "Switch between AWS roles and profiles",
+		"branch": "main"
+	},
+	{
+		"name": "grep",
+		"description": "GNU grep",
+		"branch": "main"
+	},
+	{
+		"name": "grex",
+		"description": "Generate regular expressions from example strings",
+		"branch": "main"
+	},
+	{
+		"name": "grpcurl",
+		"description": "Command-line gRPC client and reflection tool",
+		"branch": "main"
+	},
+	{
+		"name": "gsettings-desktop-schemas",
+		"description": "Desktop settings schemas for GIO",
+		"branch": "main"
+	},
+	{
+		"name": "gst-plugins-base",
+		"description": "GStreamer base libraries and audio and video plugins",
+		"branch": "main"
+	},
+	{
+		"name": "gstreamer",
+		"description": "GStreamer multimedia framework and command-line tools",
+		"branch": "main"
+	},
+	{
+		"name": "gtk3",
+		"description": "GTK 3 graphical toolkit for Wayland and X11",
+		"branch": "main"
+	},
+	{
+		"name": "gum",
+		"description": "Interactive prompts and formatting for shell scripts",
+		"branch": "main"
+	},
+	{
+		"name": "gvfs",
+		"description": "GIO virtual filesystems and trash support",
+		"branch": "main"
+	},
+	{
+		"name": "gzip",
+		"description": "GNU gzip",
+		"branch": "main"
+	},
+	{
+		"name": "hadolint",
+		"description": "Dockerfile linter with ShellCheck integration",
+		"branch": "main"
+	},
+	{
+		"name": "harfbuzz",
+		"description": "OpenType text shaping libraries",
+		"branch": "main"
+	},
+	{
+		"name": "hcledit",
+		"description": "Command-line editor for HCL configuration files",
+		"branch": "main"
+	},
+	{
+		"name": "helix",
+		"description": "Modal text editor with Tree-sitter and language server support",
+		"branch": "main"
+	},
+	{
+		"name": "hello",
+		"description": "GNU Hello example program",
+		"branch": "main"
+	},
+	{
+		"name": "helmfile",
+		"description": "Declaratively deploy Kubernetes Helm charts",
+		"branch": "main"
+	},
+	{
+		"name": "hicolor-icon-theme",
+		"description": "Fallback theme for application icons",
+		"branch": "main"
+	},
+	{
+		"name": "hledger",
+		"description": "Read plain-text accounting journals and generate financial reports",
+		"branch": "main"
+	},
+	{
+		"name": "htmlq",
+		"description": "Extract content from HTML using CSS selectors",
+		"branch": "main"
+	},
+	{
+		"name": "htop",
+		"description": "Interactive process viewer",
+		"branch": "main"
+	},
+	{
+		"name": "hugo",
+		"description": "Generate static websites from templates and content",
+		"branch": "main"
+	},
+	{
+		"name": "hyperfine",
+		"description": "hyperfine upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "imagemagick",
+		"description": "imagemagick upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "iperf3",
+		"description": "iperf3 upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "iproute2",
+		"description": "Linux networking utilities",
+		"branch": "main"
+	},
+	{
+		"name": "jc",
+		"description": "Convert command output and files to structured JSON",
+		"branch": "main"
+	},
+	{
+		"name": "jdk21",
+		"description": "jdk21 upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "jdk25",
+		"description": "jdk25 upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "jj",
+		"description": "Git-compatible distributed version control system",
+		"branch": "main"
+	},
+	{
+		"name": "jless",
+		"description": "Interactive JSON viewer for the terminal",
+		"branch": "main"
+	},
+	{
+		"name": "jq",
+		"description": "Command-line JSON processor",
+		"branch": "main"
+	},
+	{
+		"name": "jq-lsp",
+		"description": "Language server for jq programs",
+		"branch": "main"
+	},
+	{
+		"name": "json-glib",
+		"description": "JSON library for GLib",
+		"branch": "main"
+	},
+	{
+		"name": "just",
+		"description": "just upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "k9s",
+		"description": "Terminal dashboard for Kubernetes",
+		"branch": "main"
+	},
+	{
+		"name": "kakoune",
+		"description": "Modal text editor with multiple selections",
+		"branch": "main"
+	},
+	{
+		"name": "kbd",
+		"description": "Linux console keymap loader",
+		"branch": "main"
+	},
+	{
+		"name": "kmod",
+		"description": "Kernel module management tools",
+		"branch": "main"
+	},
+	{
+		"name": "kondo",
+		"description": "Find and remove generated files from software projects",
+		"branch": "main"
+	},
+	{
+		"name": "kopia",
+		"description": "Cross-platform backup and restore tool",
+		"branch": "main"
+	},
+	{
+		"name": "kubectl",
+		"description": "Command-line client for the Kubernetes API",
+		"branch": "main"
+	},
+	{
+		"name": "kubectx",
+		"description": "Fast way to switch between Kubernetes contexts",
+		"branch": "main"
+	},
+	{
+		"name": "kubens",
+		"description": "Fast way to switch between Kubernetes namespaces",
+		"branch": "main"
+	},
+	{
+		"name": "kubeseal",
+		"description": "Client-side Kubernetes Secret sealing tool",
+		"branch": "main"
+	},
+	{
+		"name": "kustomize",
+		"description": "Customize Kubernetes manifests using overlays",
+		"branch": "main"
+	},
+	{
+		"name": "lazydocker",
+		"description": "lazydocker upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "lazygit",
+		"description": "lazygit upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "lefthook",
+		"description": "Fast and powerful Git hooks manager",
+		"branch": "main"
+	},
+	{
+		"name": "less",
+		"description": "Terminal pager",
+		"branch": "main"
+	},
+	{
+		"name": "lf",
+		"description": "Terminal file manager written in Go",
+		"branch": "main"
+	},
+	{
+		"name": "libacl",
+		"description": "POSIX access-control lists and tools",
+		"branch": "main"
+	},
+	{
+		"name": "libarchive",
+		"description": "Multi-format archive library and bsdtar, bsdcpio and bsdunzip tools",
+		"branch": "main"
+	},
+	{
+		"name": "libassuan",
+		"description": "GnuPG inter-process communication library",
+		"branch": "main"
+	},
+	{
+		"name": "libatomic",
+		"description": "GCC atomic operations runtime",
+		"branch": "main"
+	},
+	{
+		"name": "libattr",
+		"description": "Extended attribute library and tools",
+		"branch": "main"
+	},
+	{
+		"name": "libbz2",
+		"description": "Shared library and header for bzip2 compression",
+		"branch": "main"
+	},
+	{
+		"name": "libcap",
+		"description": "libcap for the desktop portal",
+		"branch": "main"
+	},
+	{
+		"name": "libclc",
+		"description": "LLVM OpenCL builtin libraries for SPIR-V targets",
+		"branch": "main"
+	},
+	{
+		"name": "libdisplay-info",
+		"description": "Display information parser",
+		"branch": "main"
+	},
+	{
+		"name": "libdrm",
+		"description": "Userspace libraries for Linux DRM graphics drivers",
+		"branch": "main"
+	},
+	{
+		"name": "libei",
+		"description": "Client and server libraries for Wayland input emulation",
+		"branch": "main"
+	},
+	{
+		"name": "libelf",
+		"description": "ELF object file access library",
+		"branch": "main"
+	},
+	{
+		"name": "libepoxy",
+		"description": "OpenGL dispatch for XWayland",
+		"branch": "main"
+	},
+	{
+		"name": "libevdev",
+		"description": "Kernel input event device library",
+		"branch": "main"
+	},
+	{
+		"name": "libevent",
+		"description": "Event notification and asynchronous I/O libraries",
+		"branch": "main"
+	},
+	{
+		"name": "libffi",
+		"description": "libffi runtime library",
+		"branch": "main"
+	},
+	{
+		"name": "libfontenc",
+		"description": "libfontenc X11 library or utility",
+		"branch": "main"
+	},
+	{
+		"name": "libfyaml",
+		"description": "YAML parser and emitter",
+		"branch": "main"
+	},
+	{
+		"name": "libgcc",
+		"description": "libgcc runtime library for Silen Linux",
+		"branch": "main"
+	},
+	{
+		"name": "libgcrypt",
+		"description": "General purpose cryptographic library",
+		"branch": "main"
+	},
+	{
+		"name": "libglvnd",
+		"description": "OpenGL vendor dispatch libraries",
+		"branch": "main"
+	},
+	{
+		"name": "libgpg-error",
+		"description": "Common error library for GnuPG",
+		"branch": "main"
+	},
+	{
+		"name": "libicu",
+		"description": "Unicode and locale support libraries and tools",
+		"branch": "main"
+	},
+	{
+		"name": "libinput",
+		"description": "Wayland keyboard and pointer input support",
+		"branch": "main"
+	},
+	{
+		"name": "libksba",
+		"description": "X.509 certificate library",
+		"branch": "main"
+	},
+	{
+		"name": "libndp",
+		"description": "Neighbor discovery protocol library",
+		"branch": "main"
+	},
+	{
+		"name": "libnl",
+		"description": "Netlink protocol libraries",
+		"branch": "main"
+	},
+	{
+		"name": "libpciaccess",
+		"description": "PCI access library for graphics drivers",
+		"branch": "main"
+	},
+	{
+		"name": "libpng",
+		"description": "libpng for the desktop portal",
+		"branch": "main"
+	},
+	{
+		"name": "libpulse",
+		"description": "PulseAudio client libraries and utilities",
+		"branch": "main"
+	},
+	{
+		"name": "libseat",
+		"description": "Console seat access through logind",
+		"branch": "main"
+	},
+	{
+		"name": "libseccomp",
+		"description": "Linux system call filtering library",
+		"branch": "main"
+	},
+	{
+		"name": "libsndfile",
+		"description": "Library for reading and writing audio files",
+		"branch": "main"
+	},
+	{
+		"name": "libstdc++",
+		"description": "C++ runtime library for Silen Linux",
+		"branch": "main"
+	},
+	{
+		"name": "libtasn1",
+		"description": "ASN.1 library",
+		"branch": "main"
+	},
+	{
+		"name": "libtirpc",
+		"description": "Transport-independent ONC RPC library and development files",
+		"branch": "main"
+	},
+	{
+		"name": "liburcu",
+		"description": "Userspace read-copy-update synchronization libraries",
+		"branch": "main"
+	},
+	{
+		"name": "libusb",
+		"description": "USB access library",
+		"branch": "main"
+	},
+	{
+		"name": "libuv",
+		"description": "Asynchronous I/O and event loop library",
+		"branch": "main"
+	},
+	{
+		"name": "libx11",
+		"description": "X11 client library",
+		"branch": "main"
+	},
+	{
+		"name": "libxau",
+		"description": "X11 authorization library",
+		"branch": "main"
+	},
+	{
+		"name": "libxcb",
+		"description": "X-protocol C binding library",
+		"branch": "main"
+	},
+	{
+		"name": "libxcomposite",
+		"description": "X11 Composite extension client library",
+		"branch": "main"
+	},
+	{
+		"name": "libxcrypt",
+		"description": "Password hashing library",
+		"branch": "main"
+	},
+	{
+		"name": "libxcursor",
+		"description": "X11 cursor management library",
+		"branch": "main"
+	},
+	{
+		"name": "libxcvt",
+		"description": "VESA CVT timing library",
+		"branch": "main"
+	},
+	{
+		"name": "libxdamage",
+		"description": "X11 Damage extension client library",
+		"branch": "main"
+	},
+	{
+		"name": "libxdmcp",
+		"description": "X11 Display Manager Control Protocol library",
+		"branch": "main"
+	},
+	{
+		"name": "libxext",
+		"description": "X11 miscellaneous extensions library",
+		"branch": "main"
+	},
+	{
+		"name": "libxfixes",
+		"description": "libXfixes X11 library or utility",
+		"branch": "main"
+	},
+	{
+		"name": "libxfont2",
+		"description": "libXfont2 X11 library or utility",
+		"branch": "main"
+	},
+	{
+		"name": "libxi",
+		"description": "X11 Input extension client library",
+		"branch": "main"
+	},
+	{
+		"name": "libxkbcommon",
+		"description": "Keyboard layout and keymap library",
+		"branch": "main"
+	},
+	{
+		"name": "libxkbfile",
+		"description": "libxkbfile X11 library or utility",
+		"branch": "main"
+	},
+	{
+		"name": "libxml2",
+		"description": "XML parser library and command-line tools",
+		"branch": "main"
+	},
+	{
+		"name": "libxmlb",
+		"description": "Binary XML library",
+		"branch": "main"
+	},
+	{
+		"name": "libxrandr",
+		"description": "libXrandr X11 library or utility",
+		"branch": "main"
+	},
+	{
+		"name": "libxrender",
+		"description": "libXrender X11 library or utility",
+		"branch": "main"
+	},
+	{
+		"name": "libxshmfence",
+		"description": "libxshmfence X11 library or utility",
+		"branch": "main"
+	},
+	{
+		"name": "libxtst",
+		"description": "X11 Record and XTEST extension client library",
+		"branch": "main"
+	},
+	{
+		"name": "libxxf86vm",
+		"description": "XFree86 Video Mode Extension library",
+		"branch": "main"
+	},
+	{
+		"name": "linux",
+		"description": "linux for Silen Linux",
+		"branch": "main"
+	},
+	{
+		"name": "linux-headers",
+		"description": "linux-headers for Silen Linux",
+		"branch": "main"
+	},
+	{
+		"name": "litestream",
+		"description": "Streaming replication for SQLite databases",
+		"branch": "main"
+	},
+	{
+		"name": "lldb",
+		"description": "LLVM native debugger and debug adapter",
+		"branch": "main"
+	},
+	{
+		"name": "llvm",
+		"description": "LLVM compiler infrastructure and development files",
+		"branch": "main"
+	},
+	{
+		"name": "llvm-spirv",
+		"description": "Translate LLVM bitcode to and from Khronos SPIR-V",
+		"branch": "main"
+	},
+	{
+		"name": "lnav",
+		"description": "Log file navigator with syntax highlighting and SQL queries",
+		"branch": "main"
+	},
+	{
+		"name": "lsof",
+		"description": "List open files and sockets by process",
+		"branch": "main"
+	},
+	{
+		"name": "lua",
+		"description": "Lua 5.4 interpreter and compiler",
+		"branch": "main"
+	},
+	{
+		"name": "lua54",
+		"description": "Lua 5.4 shared runtime and headers",
+		"branch": "main"
+	},
+	{
+		"name": "luajit",
+		"description": "Just-in-time compiler for Lua 5.1",
+		"branch": "main"
+	},
+	{
+		"name": "luarocks",
+		"description": "Package manager for Lua modules",
+		"branch": "main"
+	},
+	{
+		"name": "lvm2",
+		"description": "Logical Volume Manager",
+		"branch": "main"
+	},
+	{
+		"name": "lychee",
+		"description": "Check for broken links in documents and websites",
+		"branch": "main"
+	},
+	{
+		"name": "m4",
+		"description": "GNU macro processor",
+		"branch": "main"
+	},
+	{
+		"name": "make",
+		"description": "GNU Make build tool",
+		"branch": "main"
+	},
+	{
+		"name": "mc",
+		"description": "GNU Midnight Commander terminal file manager",
+		"branch": "main"
+	},
+	{
+		"name": "mdbook",
+		"description": "Build HTML books from Markdown",
+		"branch": "main"
+	},
+	{
+		"name": "mesa",
+		"description": "Mesa graphics drivers for Intel, AMD, Nouveau and virtual GPUs",
+		"branch": "main"
+	},
+	{
+		"name": "mesa-build-tools",
+		"description": "Mesa OpenCL shader compiler and SPIR-V binding generator",
+		"branch": "main"
+	},
+	{
+		"name": "meson",
+		"description": "Meson build system",
+		"branch": "main"
+	},
+	{
+		"name": "micro",
+		"description": "Modern and intuitive terminal-based text editor",
+		"branch": "main"
+	},
+	{
+		"name": "miller",
+		"description": "Query and transform tabular and structured data",
+		"branch": "main"
+	},
+	{
+		"name": "minijinja-cli",
+		"description": "Render Jinja templates at the command line",
+		"branch": "main"
+	},
+	{
+		"name": "miniserve",
+		"description": "Serve files and directories over HTTP",
+		"branch": "main"
+	},
+	{
+		"name": "mise",
+		"description": "Manage development tool versions, environments and tasks",
+		"branch": "main"
+	},
+	{
+		"name": "mold",
+		"description": "Fast linker for ELF executables and shared libraries",
+		"branch": "main"
+	},
+	{
+		"name": "monolith",
+		"description": "Save a web page and its assets to a single HTML file",
+		"branch": "main"
+	},
+	{
+		"name": "nano",
+		"description": "GNU terminal text editor",
+		"branch": "main"
+	},
+	{
+		"name": "nasm",
+		"description": "Netwide Assembler and x86 disassembler",
+		"branch": "main"
+	},
+	{
+		"name": "ncdu",
+		"description": "ncdu upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "ncurses",
+		"description": "Wide character terminal libraries and descriptions",
+		"branch": "main"
+	},
+	{
+		"name": "ncurses-compat",
+		"description": "Narrow-character ncurses compatibility libraries",
+		"branch": "main"
+	},
+	{
+		"name": "ncurses-devel",
+		"description": "Ncurses development files",
+		"branch": "main"
+	},
+	{
+		"name": "ncurses-utils",
+		"description": "Terminal control utilities",
+		"branch": "main"
+	},
+	{
+		"name": "neovim",
+		"description": "Modern Vim-based text editor",
+		"branch": "main"
+	},
+	{
+		"name": "nettle",
+		"description": "Cryptographic library",
+		"branch": "main"
+	},
+	{
+		"name": "networkmanager",
+		"description": "Network management daemon",
+		"branch": "main"
+	},
+	{
+		"name": "newt",
+		"description": "Text mode user interface library",
+		"branch": "main"
+	},
+	{
+		"name": "ninja",
+		"description": "Ninja build runner",
+		"branch": "main"
+	},
+	{
+		"name": "nnn",
+		"description": "Browse and manage files in a terminal",
+		"branch": "main"
+	},
+	{
+		"name": "node-exporter",
+		"description": "Export host system metrics for Prometheus",
+		"branch": "main"
+	},
+	{
+		"name": "nodejs",
+		"description": "Node.js LTS JavaScript runtime and npm from the official distribution",
+		"branch": "main"
+	},
+	{
+		"name": "npm",
+		"description": "Meta package for npm bundled with Node.js 26.15.0",
+		"branch": "main"
+	},
+	{
+		"name": "npth",
+		"description": "New portable threads library",
+		"branch": "main"
+	},
+	{
+		"name": "nushell",
+		"description": "Cross-platform shell with structured data pipelines",
+		"branch": "main"
+	},
+	{
+		"name": "oha",
+		"description": "HTTP load generator with a live TUI",
+		"branch": "main"
+	},
+	{
+		"name": "openssh",
+		"description": "Secure Shell client, server and file transfer tools",
+		"branch": "main"
+	},
+	{
+		"name": "openssl",
+		"description": "TLS and cryptography toolkit",
+		"branch": "main"
+	},
+	{
+		"name": "opentofu",
+		"description": "Manage infrastructure from declarative configuration",
+		"branch": "main"
+	},
+	{
+		"name": "oras",
+		"description": "CLI for working with OCI artifacts and registries",
+		"branch": "main"
+	},
+	{
+		"name": "ostree",
+		"description": "Content-addressed filesystem repository with GPG verification",
+		"branch": "main"
+	},
+	{
+		"name": "ouch",
+		"description": "Compress and extract common archive formats",
+		"branch": "main"
+	},
+	{
+		"name": "pam",
+		"description": "Pluggable Authentication Modules",
+		"branch": "main"
+	},
+	{
+		"name": "pandoc",
+		"description": "pandoc upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "pango",
+		"description": "Layout and rendering libraries for international text",
+		"branch": "main"
+	},
+	{
+		"name": "parted",
+		"description": "GNU partition table editor and libparted",
+		"branch": "main"
+	},
+	{
+		"name": "pastel",
+		"description": "Convert and inspect colors from the command line",
+		"branch": "main"
+	},
+	{
+		"name": "patch",
+		"description": "Apply changes from diff files",
+		"branch": "main"
+	},
+	{
+		"name": "pciutils",
+		"description": "PCI utilities",
+		"branch": "main"
+	},
+	{
+		"name": "pcre2",
+		"description": "Perl-compatible regular expression library",
+		"branch": "main"
+	},
+	{
+		"name": "pcre2-32",
+		"description": "PCRE2 regular expression library for 32-bit code units",
+		"branch": "main"
+	},
+	{
+		"name": "perl",
+		"description": "Perl language, core modules and development tools",
+		"branch": "main"
+	},
+	{
+		"name": "pinentry",
+		"description": "Passphrase entry dialog",
+		"branch": "main"
+	},
+	{
+		"name": "pip",
+		"description": "Meta package for pip bundled with Python 3.14.11",
+		"branch": "main"
+	},
+	{
+		"name": "pipewire",
+		"description": "Multimedia server with ALSA and PulseAudio support",
+		"branch": "main"
+	},
+	{
+		"name": "pixman",
+		"description": "Pixel manipulation library",
+		"branch": "main"
+	},
+	{
+		"name": "pkgconf",
+		"description": "Find compiler and linker flags from pkg-config metadata",
+		"branch": "main"
+	},
+	{
+		"name": "pkl",
+		"description": "Evaluate and generate configuration written in Pkl",
+		"branch": "main"
+	},
+	{
+		"name": "pnpm",
+		"description": "Fast, disk-space efficient package manager for Node.js",
+		"branch": "main"
+	},
+	{
+		"name": "polkit",
+		"description": "PolicyKit authorization framework",
+		"branch": "main"
+	},
+	{
+		"name": "pop-launcher",
+		"description": "Launcher service and search plugins used by COSMIC",
+		"branch": "main"
+	},
+	{
+		"name": "popt",
+		"description": "Option parsing library",
+		"branch": "main"
+	},
+	{
+		"name": "procps-ng",
+		"description": "Process and system utilities",
+		"branch": "main"
+	},
+	{
+		"name": "procs",
+		"description": "List and inspect processes in the terminal",
+		"branch": "main"
+	},
+	{
+		"name": "prometheus",
+		"description": "Collect, query and alert on time-series metrics",
+		"branch": "main"
+	},
+	{
+		"name": "protoc",
+		"description": "Protocol Buffers compiler and well-known type definitions",
+		"branch": "main"
+	},
+	{
+		"name": "python",
+		"description": "CPython and pip from Astral's Python Build Standalone distribution",
+		"branch": "main"
+	},
+	{
+		"name": "python-pyparsing",
+		"description": "Python parsing library",
+		"branch": "main"
+	},
+	{
+		"name": "qpdf",
+		"description": "Transform, inspect and repair PDF files",
+		"branch": "main"
+	},
+	{
+		"name": "raylib",
+		"description": "Raylib game programming library and development headers",
+		"branch": "main"
+	},
+	{
+		"name": "rclone",
+		"description": "Copy and synchronize files on local and remote storage",
+		"branch": "main"
+	},
+	{
+		"name": "readline",
+		"description": "GNU readline library",
+		"branch": "main"
+	},
+	{
+		"name": "restic",
+		"description": "restic upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "restish",
+		"description": "Interact with JSON and OpenAPI HTTP services",
+		"branch": "main"
+	},
+	{
+		"name": "rip2",
+		"description": "Move files to a recoverable trash directory",
+		"branch": "main"
+	},
+	{
+		"name": "ripgrep",
+		"description": "Recursively search files with regular expressions",
+		"branch": "main"
+	},
+	{
+		"name": "ripsecrets",
+		"description": "Prevent secret keys from being committed to Git",
+		"branch": "main"
+	},
+	{
+		"name": "rsync",
+		"description": "rsync upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "rtkit",
+		"description": "D-Bus service that grants bounded real-time scheduling",
+		"branch": "main"
+	},
+	{
+		"name": "ruff",
+		"description": "ruff upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "rust",
+		"description": "rust upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "s5cmd",
+		"description": "Parallel S3 and local filesystem transfer tool",
+		"branch": "main"
+	},
+	{
+		"name": "scc",
+		"description": "Count lines of code by language",
+		"branch": "main"
+	},
+	{
+		"name": "sd",
+		"description": "Apply regular expression replacements to text",
+		"branch": "main"
+	},
+	{
+		"name": "sdl2",
+		"description": "SDL 2 runtime and development SDK backed by SDL 3",
+		"branch": "main"
+	},
+	{
+		"name": "sdl3",
+		"description": "SDL 3 multimedia library and development files",
+		"branch": "main"
+	},
+	{
+		"name": "sed",
+		"description": "GNU stream editor",
+		"branch": "main"
+	},
+	{
+		"name": "shared-mime-info",
+		"description": "Shared MIME type definitions",
+		"branch": "main"
+	},
+	{
+		"name": "shellcheck",
+		"description": "shellcheck upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "shellharden",
+		"description": "Detect and improve unsafe quoting in shell scripts",
+		"branch": "main"
+	},
+	{
+		"name": "shfmt",
+		"description": "shfmt upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "shiori",
+		"description": "Manage and archive bookmarks",
+		"branch": "main"
+	},
+	{
+		"name": "silen-base-files",
+		"description": "Silen base filesystem and configuration",
+		"branch": "main"
+	},
+	{
+		"name": "silen-live-audio",
+		"description": "Silen desktop audio package selection",
+		"branch": "main"
+	},
+	{
+		"name": "skim",
+		"description": "Fuzzy finder for the command line",
+		"branch": "main"
+	},
+	{
+		"name": "slang",
+		"description": "S-Lang library",
+		"branch": "main"
+	},
+	{
+		"name": "sops",
+		"description": "Encrypt and edit structured configuration files",
+		"branch": "main"
+	},
+	{
+		"name": "spk",
+		"description": "Silen package manager and updater for existing installations",
+		"branch": "main"
+	},
+	{
+		"name": "sqlite",
+		"description": "sqlite upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "starship",
+		"description": "starship upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "step",
+		"description": "Swiss Army knife for working with cryptographic workloads",
+		"branch": "main"
+	},
+	{
+		"name": "stern",
+		"description": "Tail Kubernetes logs across pods and containers",
+		"branch": "main"
+	},
+	{
+		"name": "strace",
+		"description": "strace upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "syncthing",
+		"description": "Continuous file synchronization program",
+		"branch": "main"
+	},
+	{
+		"name": "systemd",
+		"description": "System and service manager with seat ACL support",
+		"branch": "main"
+	},
+	{
+		"name": "taplo",
+		"description": "TOML parser, formatter and validator",
+		"branch": "main"
+	},
+	{
+		"name": "tar",
+		"description": "GNU tar archiver",
+		"branch": "main"
+	},
+	{
+		"name": "task",
+		"description": "Run project tasks defined in a Taskfile",
+		"branch": "main"
+	},
+	{
+		"name": "tcl",
+		"description": "Tool Command Language interpreter and library",
+		"branch": "main"
+	},
+	{
+		"name": "tealdeer",
+		"description": "Read concise command examples from TLDR pages",
+		"branch": "main"
+	},
+	{
+		"name": "terragrunt",
+		"description": "Flexible Terraform wrapper with DRY configuration",
+		"branch": "main"
+	},
+	{
+		"name": "tmux",
+		"description": "Terminal multiplexer with detachable sessions",
+		"branch": "main"
+	},
+	{
+		"name": "tokei",
+		"description": "Count lines of code, comments and blanks by language",
+		"branch": "main"
+	},
+	{
+		"name": "tree",
+		"description": "List directories as a tree",
+		"branch": "main"
+	},
+	{
+		"name": "trivy",
+		"description": "Comprehensive vulnerability and misconfiguration scanner",
+		"branch": "main"
+	},
+	{
+		"name": "trufflehog",
+		"description": "Find and verify leaked credentials and secrets",
+		"branch": "main"
+	},
+	{
+		"name": "ty",
+		"description": "Type-check Python code and provide editor diagnostics",
+		"branch": "main"
+	},
+	{
+		"name": "typos",
+		"description": "Source code spell checker",
+		"branch": "main"
+	},
+	{
+		"name": "typst",
+		"description": "Compile Typst documents to PDF and other formats",
+		"branch": "main"
+	},
+	{
+		"name": "tzdata",
+		"description": "Time zone data",
+		"branch": "main"
+	},
+	{
+		"name": "unzip",
+		"description": "List, test and unpack ZIP archives",
+		"branch": "main"
+	},
+	{
+		"name": "usbutils",
+		"description": "USB utilities",
+		"branch": "main"
+	},
+	{
+		"name": "usql",
+		"description": "Universal command-line interface for SQL databases",
+		"branch": "main"
+	},
+	{
+		"name": "util-linux",
+		"description": "Linux system utilities",
+		"branch": "main"
+	},
+	{
+		"name": "uv",
+		"description": "uv upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "vale",
+		"description": "Lint prose with reusable style rules",
+		"branch": "main"
+	},
+	{
+		"name": "vegeta",
+		"description": "Measure HTTP request latency and throughput",
+		"branch": "main"
+	},
+	{
+		"name": "vim",
+		"description": "Vi Improved terminal text editor",
+		"branch": "main"
+	},
+	{
+		"name": "vivid",
+		"description": "Syntax highlighting theme generator for LS_COLORS",
+		"branch": "main"
+	},
+	{
+		"name": "vulkan-loader",
+		"description": "Khronos Vulkan loader",
+		"branch": "main"
+	},
+	{
+		"name": "wabt",
+		"description": "Assemble, disassemble and inspect WebAssembly modules",
+		"branch": "main"
+	},
+	{
+		"name": "wasm-tools",
+		"description": "Validate and transform WebAssembly modules and components",
+		"branch": "main"
+	},
+	{
+		"name": "wasmtime",
+		"description": "Run WebAssembly and WASI applications",
+		"branch": "main"
+	},
+	{
+		"name": "watchexec",
+		"description": "Run commands in response to filesystem changes",
+		"branch": "main"
+	},
+	{
+		"name": "wayland",
+		"description": "Wayland client, server, cursor and EGL libraries",
+		"branch": "main"
+	},
+	{
+		"name": "wayland-protocols",
+		"description": "Protocol definitions for Wayland applications and compositors",
+		"branch": "main"
+	},
+	{
+		"name": "wayland-scanner",
+		"description": "Generate Wayland protocol headers and C code from XML",
+		"branch": "main"
+	},
+	{
+		"name": "websocat",
+		"description": "Command-line WebSocket client and server",
+		"branch": "main"
+	},
+	{
+		"name": "wget",
+		"description": "GNU command-line HTTP, HTTPS and FTP downloader",
+		"branch": "main"
+	},
+	{
+		"name": "wgo",
+		"description": "Watch Go files and rebuild or rerun on changes",
+		"branch": "main"
+	},
+	{
+		"name": "which",
+		"description": "Find executables on PATH",
+		"branch": "main"
+	},
+	{
+		"name": "wireless-regdb",
+		"description": "Wireless regulatory database for Linux",
+		"branch": "main"
+	},
+	{
+		"name": "wireplumber",
+		"description": "Session and policy manager for PipeWire",
+		"branch": "main"
+	},
+	{
+		"name": "wpa_supplicant",
+		"description": "Wi-Fi authentication client",
+		"branch": "main"
+	},
+	{
+		"name": "xdg-dbus-proxy",
+		"description": "Filtering proxy for D-Bus connections",
+		"branch": "main"
+	},
+	{
+		"name": "xdg-desktop-portal",
+		"description": "xdg-desktop-portal for the desktop portal",
+		"branch": "main"
+	},
+	{
+		"name": "xdg-desktop-portal-cosmic",
+		"description": "COSMIC desktop component xdg-desktop-portal-cosmic",
+		"branch": "main"
+	},
+	{
+		"name": "xdg-utils",
+		"description": "Desktop file opening and MIME helpers",
+		"branch": "main"
+	},
+	{
+		"name": "xh",
+		"description": "Command-line HTTP client",
+		"branch": "main"
+	},
+	{
+		"name": "xkbcomp",
+		"description": "xkbcomp X11 library or utility",
+		"branch": "main"
+	},
+	{
+		"name": "xkeyboard-config",
+		"description": "XKB keyboard layouts and rules for X11 and Wayland",
+		"branch": "main"
+	},
+	{
+		"name": "xorgproto",
+		"description": "X11 protocol headers and pkg-config metadata",
+		"branch": "main"
+	},
+	{
+		"name": "xq",
+		"description": "Command-line XML and HTML processor",
+		"branch": "main"
+	},
+	{
+		"name": "xwayland",
+		"description": "X11 server for Wayland sessions",
+		"branch": "main"
+	},
+	{
+		"name": "xz",
+		"description": "XZ compression utilities",
+		"branch": "main"
+	},
+	{
+		"name": "yazi",
+		"description": "yazi upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "yq",
+		"description": "Query and transform YAML and other structured data",
+		"branch": "main"
+	},
+	{
+		"name": "yt-dlp",
+		"description": "yt-dlp upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "ytt",
+		"description": "Template and overlay YAML configuration",
+		"branch": "main"
+	},
+	{
+		"name": "zellij",
+		"description": "zellij upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "zig",
+		"description": "zig upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "zip",
+		"description": "Create and update ZIP archives",
+		"branch": "main"
+	},
+	{
+		"name": "zlib",
+		"description": "zlib runtime library",
+		"branch": "main"
+	},
+	{
+		"name": "zola",
+		"description": "Build static sites from content and templates",
+		"branch": "main"
+	},
+	{
+		"name": "zoxide",
+		"description": "zoxide upstream package (preview)",
+		"branch": "main"
+	},
+	{
+		"name": "zstd",
+		"description": "Zstandard compression tools",
+		"branch": "main"
+	},
+	{
+		"name": "7zip",
+		"description": "7zip upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "actionlint",
+		"description": "Validate GitHub Actions workflow files",
+		"branch": "testing"
+	},
+	{
+		"name": "age",
+		"description": "age upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "air",
+		"description": "Live reload for Go applications",
+		"branch": "testing"
+	},
+	{
+		"name": "alsa-lib",
+		"description": "ALSA userspace audio libraries",
+		"branch": "testing"
+	},
+	{
+		"name": "alsa-ucm-conf",
+		"description": "ALSA Use Case Manager profiles",
+		"branch": "testing"
+	},
+	{
+		"name": "alsa-utils",
+		"description": "ALSA device, mixer, playback and recording utilities",
+		"branch": "testing"
+	},
+	{
+		"name": "appstream",
+		"description": "AppStream software metadata tools",
+		"branch": "testing"
+	},
+	{
+		"name": "argocd",
+		"description": "Command-line client for Argo CD deployments",
+		"branch": "testing"
+	},
+	{
+		"name": "aria2",
+		"description": "aria2 upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "ast-grep",
+		"description": "Search and rewrite source code using syntax trees",
+		"branch": "testing"
+	},
+	{
+		"name": "at-spi2-core",
+		"description": "ATK interfaces and the AT-SPI accessibility bridge",
+		"branch": "testing"
+	},
+	{
+		"name": "atuin",
+		"description": "atuin upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "b3sum",
+		"description": "Calculate and verify BLAKE3 hashes",
+		"branch": "testing"
+	},
+	{
+		"name": "bacon",
+		"description": "Background code checker for Rust projects",
+		"branch": "testing"
+	},
+	{
+		"name": "bandwhich",
+		"description": "Display current network utilization by process and connection",
+		"branch": "testing"
+	},
+	{
+		"name": "bash",
+		"description": "GNU Bourne Again Shell",
+		"branch": "testing"
+	},
+	{
+		"name": "bat",
+		"description": "bat upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "bc",
+		"description": "GNU arbitrary-precision calculators bc and dc",
+		"branch": "testing"
+	},
+	{
+		"name": "bind-tools",
+		"description": "ISC BIND DNS client tools dig, host and nslookup",
+		"branch": "testing"
+	},
+	{
+		"name": "binutils",
+		"description": "GNU assembler, linker and binary utilities",
+		"branch": "testing"
+	},
+	{
+		"name": "biome",
+		"description": "Formatter and linter for JavaScript, TypeScript, JSON and CSS",
+		"branch": "testing"
+	},
+	{
+		"name": "bottom",
+		"description": "bottom upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "broot",
+		"description": "Interactive tree view and file navigator",
+		"branch": "testing"
+	},
+	{
+		"name": "btop",
+		"description": "Resource monitor for the terminal",
+		"branch": "testing"
+	},
+	{
+		"name": "bubblewrap",
+		"description": "Unprivileged application sandboxing",
+		"branch": "testing"
+	},
+	{
+		"name": "buf",
+		"description": "Build and lint Protocol Buffers schemas",
+		"branch": "testing"
+	},
+	{
+		"name": "bun",
+		"description": "Fast JavaScript runtime, bundler, test runner and package manager",
+		"branch": "testing"
+	},
+	{
+		"name": "bzip2",
+		"description": "bzip2 compression, decompression and recovery tools",
+		"branch": "testing"
+	},
+	{
+		"name": "c2patool",
+		"description": "Inspect and sign C2PA media provenance manifests",
+		"branch": "testing"
+	},
+	{
+		"name": "ca-certificates",
+		"description": "Mozilla CA certificate bundle",
+		"branch": "testing"
+	},
+	{
+		"name": "caddy",
+		"description": "HTTP server and reverse proxy with automatic HTTPS",
+		"branch": "testing"
+	},
+	{
+		"name": "cairo",
+		"description": "2D graphics library",
+		"branch": "testing"
+	},
+	{
+		"name": "carapace",
+		"description": "Generate shell completions for command-line programs",
+		"branch": "testing"
+	},
+	{
+		"name": "cargo",
+		"description": "Meta package for Cargo bundled with Rust",
+		"branch": "testing"
+	},
+	{
+		"name": "cargo-binstall",
+		"description": "Install prebuilt Rust binary crates quickly",
+		"branch": "testing"
+	},
+	{
+		"name": "cargo-nextest",
+		"description": "Fast next-generation test runner for Rust",
+		"branch": "testing"
+	},
+	{
+		"name": "cargo-watch",
+		"description": "Rebuild Rust projects when source files change",
+		"branch": "testing"
+	},
+	{
+		"name": "cava",
+		"description": "Console audio visualizer for ALSA",
+		"branch": "testing"
+	},
+	{
+		"name": "checkmake",
+		"description": "Lint and validate Makefiles",
+		"branch": "testing"
+	},
+	{
+		"name": "chezmoi",
+		"description": "Manage configuration files across machines",
+		"branch": "testing"
+	},
+	{
+		"name": "clang",
+		"description": "Clang C and C++ compiler, formatter and LLD linkers",
+		"branch": "testing"
+	},
+	{
+		"name": "clang-tidy",
+		"description": "Clang C and C++ lint and static analysis tool",
+		"branch": "testing"
+	},
+	{
+		"name": "clangd",
+		"description": "C and C++ language server",
+		"branch": "testing"
+	},
+	{
+		"name": "cloudflared",
+		"description": "Cloudflare Tunnel and Zero Trust networking client",
+		"branch": "testing"
+	},
+	{
+		"name": "cmake",
+		"description": "CMake, CTest and CPack command-line build tools from Kitware",
+		"branch": "testing"
+	},
+	{
+		"name": "cmatrix",
+		"description": "Terminal-based scrolling Matrix screen",
+		"branch": "testing"
+	},
+	{
+		"name": "cmus",
+		"description": "cmus upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "coreutils",
+		"description": "GNU core utilities",
+		"branch": "testing"
+	},
+	{
+		"name": "cosign",
+		"description": "Container signing, verification and attestation tool",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-app-library",
+		"description": "COSMIC applications menu",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-applets",
+		"description": "COSMIC desktop component cosmic-applets",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-bg",
+		"description": "Wallpaper service for COSMIC Epoch",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-comp",
+		"description": "Wayland compositor for COSMIC Epoch",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-edit",
+		"description": "COSMIC desktop component cosmic-edit",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-files",
+		"description": "COSMIC desktop component cosmic-files",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-icons",
+		"description": "Icon theme from COSMIC Epoch",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-launcher",
+		"description": "COSMIC application launcher",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-notifications",
+		"description": "COSMIC notifications daemon",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-osd",
+		"description": "COSMIC desktop component cosmic-osd",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-osk",
+		"description": "COSMIC on-screen keyboard",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-panel",
+		"description": "COSMIC panel",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-randr",
+		"description": "Display configuration for COSMIC",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-session",
+		"description": "Login and session startup for COSMIC Epoch",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-settings",
+		"description": "COSMIC desktop component cosmic-settings",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-settings-daemon",
+		"description": "COSMIC audio and desktop settings service",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-term",
+		"description": "COSMIC terminal",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-wallpapers",
+		"description": "Default light and dark wallpapers from COSMIC Epoch",
+		"branch": "testing"
+	},
+	{
+		"name": "cosmic-workspaces",
+		"description": "COSMIC workspace overview",
+		"branch": "testing"
+	},
+	{
+		"name": "cpio",
+		"description": "GNU cpio archiver",
+		"branch": "testing"
+	},
+	{
+		"name": "crane",
+		"description": "Inspect and manipulate OCI and Docker container images",
+		"branch": "testing"
+	},
+	{
+		"name": "croc",
+		"description": "Transfer files between computers with a shared code",
+		"branch": "testing"
+	},
+	{
+		"name": "ctop",
+		"description": "Top-like interface for container metrics",
+		"branch": "testing"
+	},
+	{
+		"name": "curl",
+		"description": "Command line URL transfer tool",
+		"branch": "testing"
+	},
+	{
+		"name": "curlie",
+		"description": "Curl-like command-line tool with expressive syntax",
+		"branch": "testing"
+	},
+	{
+		"name": "d2",
+		"description": "Text-based diagram renderer",
+		"branch": "testing"
+	},
+	{
+		"name": "dasel",
+		"description": "Query, modify and convert JSON, YAML, TOML and CSV",
+		"branch": "testing"
+	},
+	{
+		"name": "dav1d",
+		"description": "AV1 decoder",
+		"branch": "testing"
+	},
+	{
+		"name": "dbus",
+		"description": "D-Bus message bus",
+		"branch": "testing"
+	},
+	{
+		"name": "dejavu-fonts",
+		"description": "DejaVu TrueType fonts",
+		"branch": "testing"
+	},
+	{
+		"name": "delta",
+		"description": "delta upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "deno",
+		"description": "JavaScript and TypeScript runtime and toolchain",
+		"branch": "testing"
+	},
+	{
+		"name": "desktop-file-utils",
+		"description": "Desktop application MIME cache updater",
+		"branch": "testing"
+	},
+	{
+		"name": "difftastic",
+		"description": "Syntax-aware diff viewer",
+		"branch": "testing"
+	},
+	{
+		"name": "diffutils",
+		"description": "GNU file comparison utilities",
+		"branch": "testing"
+	},
+	{
+		"name": "direnv",
+		"description": "Environment switcher for shell sessions",
+		"branch": "testing"
+	},
+	{
+		"name": "dive",
+		"description": "Explore Docker image layers and contents",
+		"branch": "testing"
+	},
+	{
+		"name": "dlv",
+		"description": "Debugger for the Go programming language",
+		"branch": "testing"
+	},
+	{
+		"name": "dosfstools",
+		"description": "Create, check and label FAT filesystems",
+		"branch": "testing"
+	},
+	{
+		"name": "dprint",
+		"description": "Format files with configurable formatter plugins",
+		"branch": "testing"
+	},
+	{
+		"name": "dracut",
+		"description": "Initramfs generator",
+		"branch": "testing"
+	},
+	{
+		"name": "dua",
+		"description": "Inspect disk usage from the terminal",
+		"branch": "testing"
+	},
+	{
+		"name": "duckdb",
+		"description": "In-process analytical SQL database CLI",
+		"branch": "testing"
+	},
+	{
+		"name": "duf",
+		"description": "duf upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "dufs",
+		"description": "Serve local directories over HTTP and WebDAV",
+		"branch": "testing"
+	},
+	{
+		"name": "duktape",
+		"description": "Embeddable JavaScript engine",
+		"branch": "testing"
+	},
+	{
+		"name": "dust",
+		"description": "dust upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "e2fsprogs",
+		"description": "Create, check and maintain ext2, ext3 and ext4 filesystems",
+		"branch": "testing"
+	},
+	{
+		"name": "editorconfig-checker",
+		"description": "Check source files against EditorConfig rules",
+		"branch": "testing"
+	},
+	{
+		"name": "eget",
+		"description": "Download and extract GitHub release assets",
+		"branch": "testing"
+	},
+	{
+		"name": "eksctl",
+		"description": "Manage Amazon EKS Kubernetes clusters",
+		"branch": "testing"
+	},
+	{
+		"name": "expat",
+		"description": "expat runtime library",
+		"branch": "testing"
+	},
+	{
+		"name": "eza",
+		"description": "eza upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "fastfetch",
+		"description": "Show system information in the terminal",
+		"branch": "testing"
+	},
+	{
+		"name": "fd",
+		"description": "fd upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "fdupes",
+		"description": "Find duplicate files by content",
+		"branch": "testing"
+	},
+	{
+		"name": "ffmpeg",
+		"description": "ffmpeg upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "findutils",
+		"description": "GNU find and locate utilities",
+		"branch": "testing"
+	},
+	{
+		"name": "firefox",
+		"description": "Mozilla Firefox web browser from the official Linux binary archive",
+		"branch": "testing"
+	},
+	{
+		"name": "fish",
+		"description": "fish upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "flatpak",
+		"description": "Application distribution and sandboxing",
+		"branch": "testing"
+	},
+	{
+		"name": "flex",
+		"description": "Generate fast lexical scanners from regular-expression rules",
+		"branch": "testing"
+	},
+	{
+		"name": "flux",
+		"description": "GitOps toolkit CLI for Kubernetes",
+		"branch": "testing"
+	},
+	{
+		"name": "fnm",
+		"description": "Install and switch between Node.js versions",
+		"branch": "testing"
+	},
+	{
+		"name": "fontconfig",
+		"description": "Font discovery and configuration library",
+		"branch": "testing"
+	},
+	{
+		"name": "freetype",
+		"description": "Font rasterization library",
+		"branch": "testing"
+	},
+	{
+		"name": "fribidi",
+		"description": "Unicode bidirectional text layout library and command",
+		"branch": "testing"
+	},
+	{
+		"name": "fuse3",
+		"description": "fuse3 for the desktop portal",
+		"branch": "testing"
+	},
+	{
+		"name": "fx",
+		"description": "Terminal JSON viewer and processor",
+		"branch": "testing"
+	},
+	{
+		"name": "fzf",
+		"description": "Fuzzy finder for the terminal",
+		"branch": "testing"
+	},
+	{
+		"name": "g++",
+		"description": "Meta package for the GNU C++ compiler provided by gcc",
+		"branch": "testing"
+	},
+	{
+		"name": "gawk",
+		"description": "GNU awk",
+		"branch": "testing"
+	},
+	{
+		"name": "gcc",
+		"description": "Native Silen GNU C and C++ compiler and standard library headers",
+		"branch": "testing"
+	},
+	{
+		"name": "gdk-pixbuf",
+		"description": "gdk-pixbuf for the desktop portal",
+		"branch": "testing"
+	},
+	{
+		"name": "gdu",
+		"description": "Terminal disk usage analyzer",
+		"branch": "testing"
+	},
+	{
+		"name": "gettext",
+		"description": "GNU translation tools",
+		"branch": "testing"
+	},
+	{
+		"name": "gh",
+		"description": "GitHub command-line client",
+		"branch": "testing"
+	},
+	{
+		"name": "git",
+		"description": "Distributed version control system",
+		"branch": "testing"
+	},
+	{
+		"name": "git-absorb",
+		"description": "Move staged changes into Git fixup commits",
+		"branch": "testing"
+	},
+	{
+		"name": "git-cliff",
+		"description": "Generate changelogs from Git history",
+		"branch": "testing"
+	},
+	{
+		"name": "git-lfs",
+		"description": "Git extension for versioning large files",
+		"branch": "testing"
+	},
+	{
+		"name": "gitleaks",
+		"description": "Scan source and Git history for inadvertently committed secrets",
+		"branch": "testing"
+	},
+	{
+		"name": "gitui",
+		"description": "Fast terminal user interface for Git",
+		"branch": "testing"
+	},
+	{
+		"name": "glib",
+		"description": "GLib application library",
+		"branch": "testing"
+	},
+	{
+		"name": "glibc",
+		"description": "GNU C library runtime",
+		"branch": "testing"
+	},
+	{
+		"name": "glibc-devel",
+		"description": "GNU C library development files",
+		"branch": "testing"
+	},
+	{
+		"name": "glibc-locale",
+		"description": "GNU C library locale data",
+		"branch": "testing"
+	},
+	{
+		"name": "glow",
+		"description": "Render Markdown in a terminal",
+		"branch": "testing"
+	},
+	{
+		"name": "gmp",
+		"description": "GNU multiple precision arithmetic library",
+		"branch": "testing"
+	},
+	{
+		"name": "gnupg",
+		"description": "OpenPGP signature and encryption tools (minimal development build)",
+		"branch": "testing"
+	},
+	{
+		"name": "gnutls",
+		"description": "GNU TLS library",
+		"branch": "testing"
+	},
+	{
+		"name": "go",
+		"description": "Go compiler and standard library from the official Go distribution",
+		"branch": "testing"
+	},
+	{
+		"name": "gocryptfs",
+		"description": "Encrypted overlay filesystem written in Go",
+		"branch": "testing"
+	},
+	{
+		"name": "godot",
+		"description": "godot upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "gojq",
+		"description": "Query and transform JSON using the jq language",
+		"branch": "testing"
+	},
+	{
+		"name": "golangci-lint",
+		"description": "Fast Go linters runner",
+		"branch": "testing"
+	},
+	{
+		"name": "goreleaser",
+		"description": "Build and package command-line projects for release",
+		"branch": "testing"
+	},
+	{
+		"name": "gperf",
+		"description": "GNU perfect hash function generator",
+		"branch": "testing"
+	},
+	{
+		"name": "gpgme",
+		"description": "GnuPG programming interface",
+		"branch": "testing"
+	},
+	{
+		"name": "gping",
+		"description": "Graph network or command latency in the terminal",
+		"branch": "testing"
+	},
+	{
+		"name": "granted",
+		"description": "Switch between AWS roles and profiles",
+		"branch": "testing"
+	},
+	{
+		"name": "grep",
+		"description": "GNU grep",
+		"branch": "testing"
+	},
+	{
+		"name": "grex",
+		"description": "Generate regular expressions from example strings",
+		"branch": "testing"
+	},
+	{
+		"name": "grpcurl",
+		"description": "Command-line gRPC client and reflection tool",
+		"branch": "testing"
+	},
+	{
+		"name": "gsettings-desktop-schemas",
+		"description": "Desktop settings schemas for GIO",
+		"branch": "testing"
+	},
+	{
+		"name": "gst-plugins-base",
+		"description": "GStreamer base libraries and audio and video plugins",
+		"branch": "testing"
+	},
+	{
+		"name": "gstreamer",
+		"description": "GStreamer multimedia framework and command-line tools",
+		"branch": "testing"
+	},
+	{
+		"name": "gtk3",
+		"description": "GTK 3 graphical toolkit for Wayland and X11",
+		"branch": "testing"
+	},
+	{
+		"name": "gum",
+		"description": "Interactive prompts and formatting for shell scripts",
+		"branch": "testing"
+	},
+	{
+		"name": "gvfs",
+		"description": "GIO virtual filesystems and trash support",
+		"branch": "testing"
+	},
+	{
+		"name": "gzip",
+		"description": "GNU gzip",
+		"branch": "testing"
+	},
+	{
+		"name": "hadolint",
+		"description": "Dockerfile linter with ShellCheck integration",
+		"branch": "testing"
+	},
+	{
+		"name": "harfbuzz",
+		"description": "OpenType text shaping libraries",
+		"branch": "testing"
+	},
+	{
+		"name": "hcledit",
+		"description": "Command-line editor for HCL configuration files",
+		"branch": "testing"
+	},
+	{
+		"name": "helix",
+		"description": "Modal text editor with Tree-sitter and language server support",
+		"branch": "testing"
+	},
+	{
+		"name": "hello",
+		"description": "GNU Hello example program",
+		"branch": "testing"
+	},
+	{
+		"name": "helmfile",
+		"description": "Declaratively deploy Kubernetes Helm charts",
+		"branch": "testing"
+	},
+	{
+		"name": "hicolor-icon-theme",
+		"description": "Fallback theme for application icons",
+		"branch": "testing"
+	},
+	{
+		"name": "hledger",
+		"description": "Read plain-text accounting journals and generate financial reports",
+		"branch": "testing"
+	},
+	{
+		"name": "htmlq",
+		"description": "Extract content from HTML using CSS selectors",
+		"branch": "testing"
+	},
+	{
+		"name": "htop",
+		"description": "Interactive process viewer",
+		"branch": "testing"
+	},
+	{
+		"name": "hugo",
+		"description": "Generate static websites from templates and content",
+		"branch": "testing"
+	},
+	{
+		"name": "hyperfine",
+		"description": "hyperfine upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "imagemagick",
+		"description": "imagemagick upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "iperf3",
+		"description": "iperf3 upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "iproute2",
+		"description": "Linux networking utilities",
+		"branch": "testing"
+	},
+	{
+		"name": "jc",
+		"description": "Convert command output and files to structured JSON",
+		"branch": "testing"
+	},
+	{
+		"name": "jdk21",
+		"description": "jdk21 upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "jdk25",
+		"description": "jdk25 upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "jj",
+		"description": "Git-compatible distributed version control system",
+		"branch": "testing"
+	},
+	{
+		"name": "jless",
+		"description": "Interactive JSON viewer for the terminal",
+		"branch": "testing"
+	},
+	{
+		"name": "jq",
+		"description": "Command-line JSON processor",
+		"branch": "testing"
+	},
+	{
+		"name": "jq-lsp",
+		"description": "Language server for jq programs",
+		"branch": "testing"
+	},
+	{
+		"name": "json-glib",
+		"description": "JSON library for GLib",
+		"branch": "testing"
+	},
+	{
+		"name": "just",
+		"description": "just upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "k9s",
+		"description": "Terminal dashboard for Kubernetes",
+		"branch": "testing"
+	},
+	{
+		"name": "kakoune",
+		"description": "Modal text editor with multiple selections",
+		"branch": "testing"
+	},
+	{
+		"name": "kbd",
+		"description": "Linux console keymap loader",
+		"branch": "testing"
+	},
+	{
+		"name": "kmod",
+		"description": "Kernel module management tools",
+		"branch": "testing"
+	},
+	{
+		"name": "kondo",
+		"description": "Find and remove generated files from software projects",
+		"branch": "testing"
+	},
+	{
+		"name": "kopia",
+		"description": "Cross-platform backup and restore tool",
+		"branch": "testing"
+	},
+	{
+		"name": "kubectl",
+		"description": "Command-line client for the Kubernetes API",
+		"branch": "testing"
+	},
+	{
+		"name": "kubectx",
+		"description": "Fast way to switch between Kubernetes contexts",
+		"branch": "testing"
+	},
+	{
+		"name": "kubens",
+		"description": "Fast way to switch between Kubernetes namespaces",
+		"branch": "testing"
+	},
+	{
+		"name": "kubeseal",
+		"description": "Client-side Kubernetes Secret sealing tool",
+		"branch": "testing"
+	},
+	{
+		"name": "kustomize",
+		"description": "Customize Kubernetes manifests using overlays",
+		"branch": "testing"
+	},
+	{
+		"name": "lazydocker",
+		"description": "lazydocker upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "lazygit",
+		"description": "lazygit upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "lefthook",
+		"description": "Fast and powerful Git hooks manager",
+		"branch": "testing"
+	},
+	{
+		"name": "less",
+		"description": "Terminal pager",
+		"branch": "testing"
+	},
+	{
+		"name": "lf",
+		"description": "Terminal file manager written in Go",
+		"branch": "testing"
+	},
+	{
+		"name": "libacl",
+		"description": "POSIX access-control lists and tools",
+		"branch": "testing"
+	},
+	{
+		"name": "libarchive",
+		"description": "Multi-format archive library and bsdtar, bsdcpio and bsdunzip tools",
+		"branch": "testing"
+	},
+	{
+		"name": "libassuan",
+		"description": "GnuPG inter-process communication library",
+		"branch": "testing"
+	},
+	{
+		"name": "libatomic",
+		"description": "GCC atomic operations runtime",
+		"branch": "testing"
+	},
+	{
+		"name": "libattr",
+		"description": "Extended attribute library and tools",
+		"branch": "testing"
+	},
+	{
+		"name": "libbz2",
+		"description": "Shared library and header for bzip2 compression",
+		"branch": "testing"
+	},
+	{
+		"name": "libcap",
+		"description": "libcap for the desktop portal",
+		"branch": "testing"
+	},
+	{
+		"name": "libclc",
+		"description": "LLVM OpenCL builtin libraries for SPIR-V targets",
+		"branch": "testing"
+	},
+	{
+		"name": "libdisplay-info",
+		"description": "Display information parser",
+		"branch": "testing"
+	},
+	{
+		"name": "libdrm",
+		"description": "Userspace libraries for Linux DRM graphics drivers",
+		"branch": "testing"
+	},
+	{
+		"name": "libei",
+		"description": "Client and server libraries for Wayland input emulation",
+		"branch": "testing"
+	},
+	{
+		"name": "libelf",
+		"description": "ELF object file access library",
+		"branch": "testing"
+	},
+	{
+		"name": "libepoxy",
+		"description": "OpenGL dispatch for XWayland",
+		"branch": "testing"
+	},
+	{
+		"name": "libevdev",
+		"description": "Kernel input event device library",
+		"branch": "testing"
+	},
+	{
+		"name": "libevent",
+		"description": "Event notification and asynchronous I/O libraries",
+		"branch": "testing"
+	},
+	{
+		"name": "libffi",
+		"description": "libffi runtime library",
+		"branch": "testing"
+	},
+	{
+		"name": "libfontenc",
+		"description": "libfontenc X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "libfyaml",
+		"description": "YAML parser and emitter",
+		"branch": "testing"
+	},
+	{
+		"name": "libgcc",
+		"description": "libgcc runtime library for Silen Linux",
+		"branch": "testing"
+	},
+	{
+		"name": "libgcrypt",
+		"description": "General purpose cryptographic library",
+		"branch": "testing"
+	},
+	{
+		"name": "libglvnd",
+		"description": "OpenGL vendor dispatch libraries",
+		"branch": "testing"
+	},
+	{
+		"name": "libgpg-error",
+		"description": "Common error library for GnuPG",
+		"branch": "testing"
+	},
+	{
+		"name": "libicu",
+		"description": "Unicode and locale support libraries and tools",
+		"branch": "testing"
+	},
+	{
+		"name": "libinput",
+		"description": "Wayland keyboard and pointer input support",
+		"branch": "testing"
+	},
+	{
+		"name": "libksba",
+		"description": "X.509 certificate library",
+		"branch": "testing"
+	},
+	{
+		"name": "libndp",
+		"description": "Neighbor discovery protocol library",
+		"branch": "testing"
+	},
+	{
+		"name": "libnl",
+		"description": "Netlink protocol libraries",
+		"branch": "testing"
+	},
+	{
+		"name": "libpciaccess",
+		"description": "PCI access library for graphics drivers",
+		"branch": "testing"
+	},
+	{
+		"name": "libpng",
+		"description": "libpng for the desktop portal",
+		"branch": "testing"
+	},
+	{
+		"name": "libpulse",
+		"description": "PulseAudio client libraries and utilities",
+		"branch": "testing"
+	},
+	{
+		"name": "libseat",
+		"description": "Console seat access through logind",
+		"branch": "testing"
+	},
+	{
+		"name": "libseccomp",
+		"description": "Linux system call filtering library",
+		"branch": "testing"
+	},
+	{
+		"name": "libsndfile",
+		"description": "Library for reading and writing audio files",
+		"branch": "testing"
+	},
+	{
+		"name": "libstdc++",
+		"description": "C++ runtime library for Silen Linux",
+		"branch": "testing"
+	},
+	{
+		"name": "libtasn1",
+		"description": "ASN.1 library",
+		"branch": "testing"
+	},
+	{
+		"name": "libtirpc",
+		"description": "Transport-independent ONC RPC library and development files",
+		"branch": "testing"
+	},
+	{
+		"name": "liburcu",
+		"description": "Userspace read-copy-update synchronization libraries",
+		"branch": "testing"
+	},
+	{
+		"name": "libusb",
+		"description": "USB access library",
+		"branch": "testing"
+	},
+	{
+		"name": "libuv",
+		"description": "Asynchronous I/O and event loop library",
+		"branch": "testing"
+	},
+	{
+		"name": "libx11",
+		"description": "libX11 X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "libxau",
+		"description": "libXau X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "libxcb",
+		"description": "libxcb X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "libxcomposite",
+		"description": "X11 Composite extension client library",
+		"branch": "testing"
+	},
+	{
+		"name": "libxcrypt",
+		"description": "Password hashing library",
+		"branch": "testing"
+	},
+	{
+		"name": "libxcursor",
+		"description": "X11 cursor management library",
+		"branch": "testing"
+	},
+	{
+		"name": "libxcvt",
+		"description": "VESA CVT timing library",
+		"branch": "testing"
+	},
+	{
+		"name": "libxdamage",
+		"description": "X11 Damage extension client library",
+		"branch": "testing"
+	},
+	{
+		"name": "libxdmcp",
+		"description": "libXdmcp X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "libxext",
+		"description": "libXext X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "libxfixes",
+		"description": "libXfixes X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "libxfont2",
+		"description": "libXfont2 X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "libxi",
+		"description": "X11 Input extension client library",
+		"branch": "testing"
+	},
+	{
+		"name": "libxkbcommon",
+		"description": "Keyboard layout and keymap library",
+		"branch": "testing"
+	},
+	{
+		"name": "libxkbfile",
+		"description": "libxkbfile X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "libxml2",
+		"description": "XML parser library and command-line tools",
+		"branch": "testing"
+	},
+	{
+		"name": "libxmlb",
+		"description": "Binary XML library",
+		"branch": "testing"
+	},
+	{
+		"name": "libxrandr",
+		"description": "libXrandr X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "libxrender",
+		"description": "libXrender X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "libxshmfence",
+		"description": "libxshmfence X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "libxtst",
+		"description": "X11 Record and XTEST extension client library",
+		"branch": "testing"
+	},
+	{
+		"name": "libxxf86vm",
+		"description": "libXxf86vm X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "linux",
+		"description": "linux for Silen Linux",
+		"branch": "testing"
+	},
+	{
+		"name": "linux-headers",
+		"description": "linux-headers for Silen Linux",
+		"branch": "testing"
+	},
+	{
+		"name": "litestream",
+		"description": "Streaming replication for SQLite databases",
+		"branch": "testing"
+	},
+	{
+		"name": "lldb",
+		"description": "LLVM native debugger and debug adapter",
+		"branch": "testing"
+	},
+	{
+		"name": "llvm",
+		"description": "LLVM compiler infrastructure and development files",
+		"branch": "testing"
+	},
+	{
+		"name": "llvm-spirv",
+		"description": "Translate LLVM bitcode to and from Khronos SPIR-V",
+		"branch": "testing"
+	},
+	{
+		"name": "lnav",
+		"description": "Log file navigator with syntax highlighting and SQL queries",
+		"branch": "testing"
+	},
+	{
+		"name": "lsof",
+		"description": "List open files and sockets by process",
+		"branch": "testing"
+	},
+	{
+		"name": "lua",
+		"description": "Lua 5.4 interpreter and compiler",
+		"branch": "testing"
+	},
+	{
+		"name": "lua54",
+		"description": "Lua 5.4 shared runtime and headers",
+		"branch": "testing"
+	},
+	{
+		"name": "luajit",
+		"description": "Just-in-time compiler for Lua 5.1",
+		"branch": "testing"
+	},
+	{
+		"name": "luarocks",
+		"description": "Package manager for Lua modules",
+		"branch": "testing"
+	},
+	{
+		"name": "lvm2",
+		"description": "Logical Volume Manager",
+		"branch": "testing"
+	},
+	{
+		"name": "lychee",
+		"description": "Check for broken links in documents and websites",
+		"branch": "testing"
+	},
+	{
+		"name": "m4",
+		"description": "GNU macro processor",
+		"branch": "testing"
+	},
+	{
+		"name": "make",
+		"description": "GNU Make build tool",
+		"branch": "testing"
+	},
+	{
+		"name": "mc",
+		"description": "GNU Midnight Commander terminal file manager",
+		"branch": "testing"
+	},
+	{
+		"name": "mdbook",
+		"description": "Build HTML books from Markdown",
+		"branch": "testing"
+	},
+	{
+		"name": "mesa",
+		"description": "Mesa graphics drivers for Intel, AMD, Nouveau and virtual GPUs",
+		"branch": "testing"
+	},
+	{
+		"name": "mesa-build-tools",
+		"description": "Mesa OpenCL shader compiler and SPIR-V binding generator",
+		"branch": "testing"
+	},
+	{
+		"name": "meson",
+		"description": "Meson build system",
+		"branch": "testing"
+	},
+	{
+		"name": "micro",
+		"description": "Modern and intuitive terminal-based text editor",
+		"branch": "testing"
+	},
+	{
+		"name": "miller",
+		"description": "Query and transform tabular and structured data",
+		"branch": "testing"
+	},
+	{
+		"name": "minijinja-cli",
+		"description": "Render Jinja templates at the command line",
+		"branch": "testing"
+	},
+	{
+		"name": "miniserve",
+		"description": "Serve files and directories over HTTP",
+		"branch": "testing"
+	},
+	{
+		"name": "mise",
+		"description": "Manage development tool versions, environments and tasks",
+		"branch": "testing"
+	},
+	{
+		"name": "mold",
+		"description": "Fast linker for ELF executables and shared libraries",
+		"branch": "testing"
+	},
+	{
+		"name": "monolith",
+		"description": "Save a web page and its assets to a single HTML file",
+		"branch": "testing"
+	},
+	{
+		"name": "nano",
+		"description": "GNU terminal text editor",
+		"branch": "testing"
+	},
+	{
+		"name": "nasm",
+		"description": "Netwide Assembler and x86 disassembler",
+		"branch": "testing"
+	},
+	{
+		"name": "ncdu",
+		"description": "ncdu upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "ncurses",
+		"description": "Wide character terminal libraries and descriptions",
+		"branch": "testing"
+	},
+	{
+		"name": "ncurses-compat",
+		"description": "Narrow-character ncurses compatibility libraries",
+		"branch": "testing"
+	},
+	{
+		"name": "ncurses-devel",
+		"description": "Ncurses development files",
+		"branch": "testing"
+	},
+	{
+		"name": "ncurses-utils",
+		"description": "Terminal control utilities",
+		"branch": "testing"
+	},
+	{
+		"name": "neovim",
+		"description": "Modern Vim-based text editor",
+		"branch": "testing"
+	},
+	{
+		"name": "nettle",
+		"description": "Cryptographic library",
+		"branch": "testing"
+	},
+	{
+		"name": "networkmanager",
+		"description": "Network management daemon",
+		"branch": "testing"
+	},
+	{
+		"name": "newt",
+		"description": "Text mode user interface library",
+		"branch": "testing"
+	},
+	{
+		"name": "ninja",
+		"description": "Ninja build runner",
+		"branch": "testing"
+	},
+	{
+		"name": "nnn",
+		"description": "Browse and manage files in a terminal",
+		"branch": "testing"
+	},
+	{
+		"name": "node-exporter",
+		"description": "Export host system metrics for Prometheus",
+		"branch": "testing"
+	},
+	{
+		"name": "nodejs",
+		"description": "Node.js LTS JavaScript runtime and npm from the official distribution",
+		"branch": "testing"
+	},
+	{
+		"name": "npm",
+		"description": "Meta package for npm bundled with Node.js 26.15.0",
+		"branch": "testing"
+	},
+	{
+		"name": "npth",
+		"description": "New portable threads library",
+		"branch": "testing"
+	},
+	{
+		"name": "nushell",
+		"description": "Cross-platform shell with structured data pipelines",
+		"branch": "testing"
+	},
+	{
+		"name": "oha",
+		"description": "HTTP load generator with a live TUI",
+		"branch": "testing"
+	},
+	{
+		"name": "openssh",
+		"description": "Secure Shell client, server and file transfer tools",
+		"branch": "testing"
+	},
+	{
+		"name": "openssl",
+		"description": "TLS and cryptography toolkit",
+		"branch": "testing"
+	},
+	{
+		"name": "opentofu",
+		"description": "Manage infrastructure from declarative configuration",
+		"branch": "testing"
+	},
+	{
+		"name": "oras",
+		"description": "CLI for working with OCI artifacts and registries",
+		"branch": "testing"
+	},
+	{
+		"name": "ostree",
+		"description": "Content-addressed filesystem repository with GPG verification",
+		"branch": "testing"
+	},
+	{
+		"name": "ouch",
+		"description": "Compress and extract common archive formats",
+		"branch": "testing"
+	},
+	{
+		"name": "pam",
+		"description": "Pluggable Authentication Modules",
+		"branch": "testing"
+	},
+	{
+		"name": "pandoc",
+		"description": "pandoc upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "pango",
+		"description": "Layout and rendering libraries for international text",
+		"branch": "testing"
+	},
+	{
+		"name": "parted",
+		"description": "GNU partition table editor and libparted",
+		"branch": "testing"
+	},
+	{
+		"name": "pastel",
+		"description": "Convert and inspect colors from the command line",
+		"branch": "testing"
+	},
+	{
+		"name": "patch",
+		"description": "Apply changes from diff files",
+		"branch": "testing"
+	},
+	{
+		"name": "pciutils",
+		"description": "PCI utilities",
+		"branch": "testing"
+	},
+	{
+		"name": "pcre2",
+		"description": "Perl-compatible regular expression library",
+		"branch": "testing"
+	},
+	{
+		"name": "pcre2-32",
+		"description": "PCRE2 regular expression library for 32-bit code units",
+		"branch": "testing"
+	},
+	{
+		"name": "perl",
+		"description": "Perl language, core modules and development tools",
+		"branch": "testing"
+	},
+	{
+		"name": "pinentry",
+		"description": "Passphrase entry dialog",
+		"branch": "testing"
+	},
+	{
+		"name": "pip",
+		"description": "Meta package for pip bundled with Python 3.14.11",
+		"branch": "testing"
+	},
+	{
+		"name": "pipewire",
+		"description": "Multimedia server with ALSA and PulseAudio support",
+		"branch": "testing"
+	},
+	{
+		"name": "pixman",
+		"description": "Pixel manipulation library",
+		"branch": "testing"
+	},
+	{
+		"name": "pkgconf",
+		"description": "Find compiler and linker flags from pkg-config metadata",
+		"branch": "testing"
+	},
+	{
+		"name": "pkl",
+		"description": "Evaluate and generate configuration written in Pkl",
+		"branch": "testing"
+	},
+	{
+		"name": "pnpm",
+		"description": "Fast, disk-space efficient package manager for Node.js",
+		"branch": "testing"
+	},
+	{
+		"name": "polkit",
+		"description": "PolicyKit authorization framework",
+		"branch": "testing"
+	},
+	{
+		"name": "pop-launcher",
+		"description": "Launcher service and search plugins used by COSMIC",
+		"branch": "testing"
+	},
+	{
+		"name": "popt",
+		"description": "Option parsing library",
+		"branch": "testing"
+	},
+	{
+		"name": "procps-ng",
+		"description": "Process and system utilities",
+		"branch": "testing"
+	},
+	{
+		"name": "procs",
+		"description": "List and inspect processes in the terminal",
+		"branch": "testing"
+	},
+	{
+		"name": "prometheus",
+		"description": "Collect, query and alert on time-series metrics",
+		"branch": "testing"
+	},
+	{
+		"name": "protoc",
+		"description": "Protocol Buffers compiler and well-known type definitions",
+		"branch": "testing"
+	},
+	{
+		"name": "python",
+		"description": "CPython and pip from Astral's Python Build Standalone distribution",
+		"branch": "testing"
+	},
+	{
+		"name": "python-pyparsing",
+		"description": "Python parsing library",
+		"branch": "testing"
+	},
+	{
+		"name": "qpdf",
+		"description": "Transform, inspect and repair PDF files",
+		"branch": "testing"
+	},
+	{
+		"name": "raylib",
+		"description": "Raylib game programming library and development headers",
+		"branch": "testing"
+	},
+	{
+		"name": "rclone",
+		"description": "Copy and synchronize files on local and remote storage",
+		"branch": "testing"
+	},
+	{
+		"name": "readline",
+		"description": "GNU readline library",
+		"branch": "testing"
+	},
+	{
+		"name": "restic",
+		"description": "restic upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "restish",
+		"description": "Interact with JSON and OpenAPI HTTP services",
+		"branch": "testing"
+	},
+	{
+		"name": "rip2",
+		"description": "Move files to a recoverable trash directory",
+		"branch": "testing"
+	},
+	{
+		"name": "ripgrep",
+		"description": "Recursively search files with regular expressions",
+		"branch": "testing"
+	},
+	{
+		"name": "ripsecrets",
+		"description": "Prevent secret keys from being committed to Git",
+		"branch": "testing"
+	},
+	{
+		"name": "rsync",
+		"description": "rsync upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "rtkit",
+		"description": "D-Bus service that grants bounded real-time scheduling",
+		"branch": "testing"
+	},
+	{
+		"name": "ruff",
+		"description": "ruff upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "rust",
+		"description": "rust upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "s5cmd",
+		"description": "Parallel S3 and local filesystem transfer tool",
+		"branch": "testing"
+	},
+	{
+		"name": "scc",
+		"description": "Count lines of code by language",
+		"branch": "testing"
+	},
+	{
+		"name": "sd",
+		"description": "Apply regular expression replacements to text",
+		"branch": "testing"
+	},
+	{
+		"name": "sdl2",
+		"description": "SDL 2 runtime and development SDK backed by SDL 3",
+		"branch": "testing"
+	},
+	{
+		"name": "sdl3",
+		"description": "SDL 3 multimedia library and development files",
+		"branch": "testing"
+	},
+	{
+		"name": "sed",
+		"description": "GNU stream editor",
+		"branch": "testing"
+	},
+	{
+		"name": "shared-mime-info",
+		"description": "Shared MIME type definitions",
+		"branch": "testing"
+	},
+	{
+		"name": "shellcheck",
+		"description": "shellcheck upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "shellharden",
+		"description": "Detect and improve unsafe quoting in shell scripts",
+		"branch": "testing"
+	},
+	{
+		"name": "shfmt",
+		"description": "shfmt upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "shiori",
+		"description": "Manage and archive bookmarks",
+		"branch": "testing"
+	},
+	{
+		"name": "silen-base-files",
+		"description": "Silen base filesystem and configuration",
+		"branch": "testing"
+	},
+	{
+		"name": "silen-live-audio",
+		"description": "Silen desktop audio package selection",
+		"branch": "testing"
+	},
+	{
+		"name": "skim",
+		"description": "Fuzzy finder for the command line",
+		"branch": "testing"
+	},
+	{
+		"name": "slang",
+		"description": "S-Lang library",
+		"branch": "testing"
+	},
+	{
+		"name": "sops",
+		"description": "Encrypt and edit structured configuration files",
+		"branch": "testing"
+	},
+	{
+		"name": "spk",
+		"description": "Silen package manager and updater for existing installations",
+		"branch": "testing"
+	},
+	{
+		"name": "sqlite",
+		"description": "sqlite upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "starship",
+		"description": "starship upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "step",
+		"description": "Swiss Army knife for working with cryptographic workloads",
+		"branch": "testing"
+	},
+	{
+		"name": "stern",
+		"description": "Tail Kubernetes logs across pods and containers",
+		"branch": "testing"
+	},
+	{
+		"name": "strace",
+		"description": "strace upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "syncthing",
+		"description": "Continuous file synchronization program",
+		"branch": "testing"
+	},
+	{
+		"name": "systemd",
+		"description": "System and service manager with seat ACL support",
+		"branch": "testing"
+	},
+	{
+		"name": "taplo",
+		"description": "TOML parser, formatter and validator",
+		"branch": "testing"
+	},
+	{
+		"name": "tar",
+		"description": "GNU tar archiver",
+		"branch": "testing"
+	},
+	{
+		"name": "task",
+		"description": "Run project tasks defined in a Taskfile",
+		"branch": "testing"
+	},
+	{
+		"name": "tcl",
+		"description": "Tool Command Language interpreter and library",
+		"branch": "testing"
+	},
+	{
+		"name": "tealdeer",
+		"description": "Read concise command examples from TLDR pages",
+		"branch": "testing"
+	},
+	{
+		"name": "terragrunt",
+		"description": "Flexible Terraform wrapper with DRY configuration",
+		"branch": "testing"
+	},
+	{
+		"name": "tmux",
+		"description": "Terminal multiplexer with detachable sessions",
+		"branch": "testing"
+	},
+	{
+		"name": "tokei",
+		"description": "Count lines of code, comments and blanks by language",
+		"branch": "testing"
+	},
+	{
+		"name": "tree",
+		"description": "List directories as a tree",
+		"branch": "testing"
+	},
+	{
+		"name": "trivy",
+		"description": "Comprehensive vulnerability and misconfiguration scanner",
+		"branch": "testing"
+	},
+	{
+		"name": "trufflehog",
+		"description": "Find and verify leaked credentials and secrets",
+		"branch": "testing"
+	},
+	{
+		"name": "ty",
+		"description": "Type-check Python code and provide editor diagnostics",
+		"branch": "testing"
+	},
+	{
+		"name": "typos",
+		"description": "Source code spell checker",
+		"branch": "testing"
+	},
+	{
+		"name": "typst",
+		"description": "Compile Typst documents to PDF and other formats",
+		"branch": "testing"
+	},
+	{
+		"name": "tzdata",
+		"description": "Time zone data",
+		"branch": "testing"
+	},
+	{
+		"name": "unzip",
+		"description": "List, test and unpack ZIP archives",
+		"branch": "testing"
+	},
+	{
+		"name": "usbutils",
+		"description": "USB utilities",
+		"branch": "testing"
+	},
+	{
+		"name": "usql",
+		"description": "Universal command-line interface for SQL databases",
+		"branch": "testing"
+	},
+	{
+		"name": "util-linux",
+		"description": "Linux system utilities",
+		"branch": "testing"
+	},
+	{
+		"name": "uv",
+		"description": "uv upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "vale",
+		"description": "Lint prose with reusable style rules",
+		"branch": "testing"
+	},
+	{
+		"name": "vegeta",
+		"description": "Measure HTTP request latency and throughput",
+		"branch": "testing"
+	},
+	{
+		"name": "vim",
+		"description": "Vi Improved terminal text editor",
+		"branch": "testing"
+	},
+	{
+		"name": "vivid",
+		"description": "Syntax highlighting theme generator for LS_COLORS",
+		"branch": "testing"
+	},
+	{
+		"name": "vulkan-loader",
+		"description": "Khronos Vulkan loader",
+		"branch": "testing"
+	},
+	{
+		"name": "wabt",
+		"description": "Assemble, disassemble and inspect WebAssembly modules",
+		"branch": "testing"
+	},
+	{
+		"name": "wasm-tools",
+		"description": "Validate and transform WebAssembly modules and components",
+		"branch": "testing"
+	},
+	{
+		"name": "wasmtime",
+		"description": "Run WebAssembly and WASI applications",
+		"branch": "testing"
+	},
+	{
+		"name": "watchexec",
+		"description": "Run commands in response to filesystem changes",
+		"branch": "testing"
+	},
+	{
+		"name": "wayland",
+		"description": "Wayland client, server, cursor and EGL libraries",
+		"branch": "testing"
+	},
+	{
+		"name": "wayland-protocols",
+		"description": "Protocol definitions for Wayland applications and compositors",
+		"branch": "testing"
+	},
+	{
+		"name": "wayland-scanner",
+		"description": "Generate Wayland protocol headers and C code from XML",
+		"branch": "testing"
+	},
+	{
+		"name": "websocat",
+		"description": "Command-line WebSocket client and server",
+		"branch": "testing"
+	},
+	{
+		"name": "wget",
+		"description": "GNU command-line HTTP, HTTPS and FTP downloader",
+		"branch": "testing"
+	},
+	{
+		"name": "wgo",
+		"description": "Watch Go files and rebuild or rerun on changes",
+		"branch": "testing"
+	},
+	{
+		"name": "which",
+		"description": "Find executables on PATH",
+		"branch": "testing"
+	},
+	{
+		"name": "wireless-regdb",
+		"description": "Wireless regulatory database for Linux",
+		"branch": "testing"
+	},
+	{
+		"name": "wireplumber",
+		"description": "Session and policy manager for PipeWire",
+		"branch": "testing"
+	},
+	{
+		"name": "wpa_supplicant",
+		"description": "Wi-Fi authentication client",
+		"branch": "testing"
+	},
+	{
+		"name": "xdg-dbus-proxy",
+		"description": "Filtering proxy for D-Bus connections",
+		"branch": "testing"
+	},
+	{
+		"name": "xdg-desktop-portal",
+		"description": "xdg-desktop-portal for the desktop portal",
+		"branch": "testing"
+	},
+	{
+		"name": "xdg-desktop-portal-cosmic",
+		"description": "COSMIC desktop component xdg-desktop-portal-cosmic",
+		"branch": "testing"
+	},
+	{
+		"name": "xdg-utils",
+		"description": "Desktop file opening and MIME helpers",
+		"branch": "testing"
+	},
+	{
+		"name": "xh",
+		"description": "Command-line HTTP client",
+		"branch": "testing"
+	},
+	{
+		"name": "xkbcomp",
+		"description": "xkbcomp X11 library or utility",
+		"branch": "testing"
+	},
+	{
+		"name": "xkeyboard-config",
+		"description": "XKB keyboard layouts and rules for X11 and Wayland",
+		"branch": "testing"
+	},
+	{
+		"name": "xorgproto",
+		"description": "X11 protocol headers and pkg-config metadata",
+		"branch": "testing"
+	},
+	{
+		"name": "xq",
+		"description": "Command-line XML and HTML processor",
+		"branch": "testing"
+	},
+	{
+		"name": "xwayland",
+		"description": "X11 server for Wayland sessions",
+		"branch": "testing"
+	},
+	{
+		"name": "xz",
+		"description": "XZ compression utilities",
+		"branch": "testing"
+	},
+	{
+		"name": "yazi",
+		"description": "yazi upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "yq",
+		"description": "Query and transform YAML and other structured data",
+		"branch": "testing"
+	},
+	{
+		"name": "yt-dlp",
+		"description": "yt-dlp upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "ytt",
+		"description": "Template and overlay YAML configuration",
+		"branch": "testing"
+	},
+	{
+		"name": "zellij",
+		"description": "zellij upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "zig",
+		"description": "zig upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "zip",
+		"description": "Create and update ZIP archives",
+		"branch": "testing"
+	},
+	{
+		"name": "zlib",
+		"description": "zlib runtime library",
+		"branch": "testing"
+	},
+	{
+		"name": "zola",
+		"description": "Build static sites from content and templates",
+		"branch": "testing"
+	},
+	{
+		"name": "zoxide",
+		"description": "zoxide upstream package (preview)",
+		"branch": "testing"
+	},
+	{
+		"name": "zstd",
+		"description": "Zstandard compression tools",
+		"branch": "testing"
+	}
+]

@@ -1,0 +1,25 @@
+{
+	"name": "zoxide",
+	"version": "0.11.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "zoxide upstream package (preview)",
+	"license": "MIT",
+	"upstream_url": "https://github.com/ajeetdsouza/zoxide",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates"
+	],
+	"installed_size": 1295218,
+	"filename": "zoxide-0.11.0-1-x86_64.spk",
+	"sha256": "fd399059f1b1c1aea893e75f7980920a50a2480268dc5d24fb3f230968984780",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/zoxide-0.11.0-1-x86_64.spk",
+	"download_size": 610191,
+	"archive_sha256": "fd399059f1b1c1aea893e75f7980920a50a2480268dc5d24fb3f230968984780",
+	"file_count": 4,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/zoxide/SPKBUILD"
+}

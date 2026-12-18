@@ -1,0 +1,22 @@
+{
+	"name": "hugo",
+	"version": "0.172.3",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Generate static websites from templates and content",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/gohugoio/hugo",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 63159549,
+	"filename": "hugo-0.172.3-1-x86_64.spk",
+	"sha256": "6502708b41e99ea8762d9ccbcadb855d893f157c1cc88d20f55f7d23252b4308",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/hugo-0.172.3-1-x86_64.spk",
+	"download_size": 21511662,
+	"archive_sha256": "6502708b41e99ea8762d9ccbcadb855d893f157c1cc88d20f55f7d23252b4308",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/hugo/SPKBUILD"
+}

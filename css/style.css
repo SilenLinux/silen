@@ -40,7 +40,6 @@ body {
 	text-rendering: optimizeLegibility;
 }
 
-body.intro-playing,
 body.menu-open {
 	overflow: hidden;
 }
@@ -285,62 +284,8 @@ dl {
 	transform: rotate(-45deg);
 }
 
-.intro {
-	position: fixed;
-	inset: 0;
-	z-index: 1000;
-	display: grid;
-	place-items: center;
-	background: var(--bg);
-	animation: intro-dismiss 1.9s ease forwards;
-}
-
-html.intro-skip .intro {
-	display: none;
-}
-
-.intro--releasing {
-	animation: none;
-	opacity: 0;
-	pointer-events: none;
-	transition: opacity 0.35s ease;
-}
-
-.intro--finished {
-	display: none;
-}
-
-.intro-pulsar,
 .hero-mark {
 	mask-image: radial-gradient(ellipse at center, #000 68%, transparent 100%);
-}
-
-.intro-pulsar {
-	width: clamp(180px, 32vw, 320px);
-	animation: intro-logo 0.85s ease-out both;
-}
-
-@keyframes intro-dismiss {
-	0%,
-	76% {
-		opacity: 1;
-		visibility: visible;
-	}
-	100% {
-		opacity: 0;
-		visibility: hidden;
-	}
-}
-
-@keyframes intro-logo {
-	from {
-		opacity: 0;
-		transform: scale(0.9);
-	}
-	to {
-		opacity: 1;
-		transform: scale(1);
-	}
 }
 
 .hero {
@@ -1177,9 +1122,5 @@ html.intro-skip .intro {
 
 	html {
 		scroll-behavior: auto;
-	}
-
-	.intro {
-		display: none;
 	}
 }

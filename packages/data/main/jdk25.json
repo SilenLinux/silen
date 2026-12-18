@@ -1,0 +1,32 @@
+{
+	"name": "jdk25",
+	"version": "25.0.5.1+2",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "jdk25 upstream package (preview)",
+	"license": "GPL-2.0-only WITH Classpath-exception-2.0",
+	"upstream_url": "https://adoptium.net/",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates",
+		"zlib",
+		"alsa-lib",
+		"libx11",
+		"libxext",
+		"libxi",
+		"libxrender",
+		"libxtst"
+	],
+	"installed_size": 316677783,
+	"filename": "jdk25-25.0.5.1+2-2-x86_64.spk",
+	"sha256": "754eed09198295a93564caa08d2044adb4b1a7a153dc2cd54a1b7cd4d47890bf",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/jdk25-25.0.5.1+2-2-x86_64.spk",
+	"download_size": 129262306,
+	"archive_sha256": "754eed09198295a93564caa08d2044adb4b1a7a153dc2cd54a1b7cd4d47890bf",
+	"file_count": 195,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/jdk25/SPKBUILD"
+}

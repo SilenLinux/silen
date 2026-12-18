@@ -1,0 +1,25 @@
+{
+	"name": "libevdev",
+	"version": "1.14.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Kernel input event device library",
+	"license": "MIT",
+	"upstream_url": "https://www.freedesktop.org/wiki/Software/libevdev/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 132402,
+	"filename": "libevdev-1.14.0-1-x86_64.spk",
+	"sha256": "96cad3e515b90b129c92c79eec0d2ce00f741c64240349bd80216229f071a62c",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libevdev-1.14.0-1-x86_64.spk",
+	"download_size": 46494,
+	"archive_sha256": "96cad3e515b90b129c92c79eec0d2ce00f741c64240349bd80216229f071a62c",
+	"reverse_depends": [
+		"libei",
+		"libinput"
+	],
+	"file_count": 3,
+	"metadata_ok": true
+}

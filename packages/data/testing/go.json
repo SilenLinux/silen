@@ -1,0 +1,23 @@
+{
+	"name": "go",
+	"version": "1.27.5",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Go compiler and standard library from the official Go distribution",
+	"license": "BSD-3-Clause",
+	"upstream_url": "https://go.dev/",
+	"depends": [
+		"glibc",
+		"ca-certificates"
+	],
+	"installed_size": 244597380,
+	"filename": "go-1.27.5-1-x86_64.spk",
+	"sha256": "188c77b8b5e43f9cefd6d7202c598753f51e1ecd1ebbb5bc251e229a160deb6b",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/go-1.27.5-1-x86_64.spk",
+	"download_size": 68908673,
+	"archive_sha256": "188c77b8b5e43f9cefd6d7202c598753f51e1ecd1ebbb5bc251e229a160deb6b",
+	"file_count": 15675,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/go/SPKBUILD"
+}

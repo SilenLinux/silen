@@ -1,0 +1,28 @@
+{
+	"name": "parted",
+	"version": "3.8",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "GNU partition table editor and libparted",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://www.gnu.org/software/parted/",
+	"depends": [
+		"glibc",
+		"util-linux"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf"
+	],
+	"installed_size": 2268805,
+	"filename": "parted-3.8-1-x86_64.spk",
+	"sha256": "2e1dc9c8c6f482bbddbd847e605d05424c33050203966729be26e6a7fdf4d478",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.8/parted-3.8-1-x86_64.spk",
+	"download_size": 941096,
+	"archive_sha256": "2e1dc9c8c6f482bbddbd847e605d05424c33050203966729be26e6a7fdf4d478",
+	"file_count": 21,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/core/parted/SPKBUILD"
+}

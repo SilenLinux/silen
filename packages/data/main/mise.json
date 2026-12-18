@@ -1,0 +1,21 @@
+{
+	"name": "mise",
+	"version": "2026.12.9",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Manage development tool versions, environments and tasks",
+	"license": "MIT",
+	"upstream_url": "https://github.com/jdx/mise",
+	"depends": [
+		"ca-certificates"
+	],
+	"installed_size": 189711620,
+	"filename": "mise-2026.12.9-1-x86_64.spk",
+	"sha256": "7f97923ab469346438156a3fc3b4e944f75bfa213fd165452f4b2dac58495a26",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/mise-2026.12.9-1-x86_64.spk",
+	"download_size": 58210356,
+	"archive_sha256": "7f97923ab469346438156a3fc3b4e944f75bfa213fd165452f4b2dac58495a26",
+	"file_count": 2,
+	"metadata_ok": true
+}

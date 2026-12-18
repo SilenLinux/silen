@@ -1,0 +1,25 @@
+{
+	"name": "libacl",
+	"version": "2.3.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "POSIX access-control lists and tools",
+	"license": "LGPL-2.1-or-later AND GPL-2.0-or-later",
+	"upstream_url": "https://savannah.nongnu.org/projects/acl/",
+	"depends": [
+		"glibc",
+		"libattr"
+	],
+	"installed_size": 536462,
+	"filename": "libacl-2.3.2-1-x86_64.spk",
+	"sha256": "31593d777f75a276e7d72d4083d679a5196616634690d762942917cba6e12181",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/libacl-2.3.2-1-x86_64.spk",
+	"download_size": 110813,
+	"archive_sha256": "31593d777f75a276e7d72d4083d679a5196616634690d762942917cba6e12181",
+	"reverse_depends": [
+		"systemd"
+	],
+	"file_count": 58,
+	"metadata_ok": true
+}

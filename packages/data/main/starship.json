@@ -1,0 +1,25 @@
+{
+	"name": "starship",
+	"version": "1.28.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "starship upstream package (preview)",
+	"license": "ISC",
+	"upstream_url": "https://github.com/starship/starship",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates"
+	],
+	"installed_size": 12178968,
+	"filename": "starship-1.28.0-1-x86_64.spk",
+	"sha256": "ffa92dd682018fd383d348800a0ed900ae1bf326b6b4f0c33ec03a9b8c4f91a9",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/starship-1.28.0-1-x86_64.spk",
+	"download_size": 4752039,
+	"archive_sha256": "ffa92dd682018fd383d348800a0ed900ae1bf326b6b4f0c33ec03a9b8c4f91a9",
+	"file_count": 1,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/starship/SPKBUILD"
+}

@@ -1,0 +1,19 @@
+{
+	"name": "carapace",
+	"version": "1.8.6",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Generate shell completions for command-line programs",
+	"license": "MIT",
+	"upstream_url": "https://github.com/carapace-sh/carapace-bin",
+	"installed_size": 117617866,
+	"filename": "carapace-1.8.6-1-x86_64.spk",
+	"sha256": "b4528689cffa44c415236673da6a8e6bccb9b9c4596b5a7bef89ba30b9149173",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/carapace-1.8.6-1-x86_64.spk",
+	"download_size": 18681529,
+	"archive_sha256": "b4528689cffa44c415236673da6a8e6bccb9b9c4596b5a7bef89ba30b9149173",
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/carapace/SPKBUILD"
+}

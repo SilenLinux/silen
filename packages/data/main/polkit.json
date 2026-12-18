@@ -1,0 +1,38 @@
+{
+	"name": "polkit",
+	"version": "128",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "PolicyKit authorization framework",
+	"license": "LGPL-2.1-or-later",
+	"upstream_url": "https://github.com/polkit-org/polkit",
+	"depends": [
+		"glibc",
+		"glib",
+		"expat",
+		"systemd",
+		"dbus",
+		"pam",
+		"duktape"
+	],
+	"build_depends": [
+		"gcc",
+		"meson",
+		"ninja",
+		"pkgconf",
+		"python",
+		"gettext"
+	],
+	"installed_size": 819831,
+	"filename": "polkit-128-1-x86_64.spk",
+	"sha256": "744fe787f2cd4b88eb23f49cc791fde063eb49e78c0eaae1ba6b28356cdaca7a",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/polkit-128-1-x86_64.spk",
+	"download_size": 223527,
+	"archive_sha256": "744fe787f2cd4b88eb23f49cc791fde063eb49e78c0eaae1ba6b28356cdaca7a",
+	"reverse_depends": [
+		"flatpak"
+	],
+	"file_count": 80,
+	"metadata_ok": true
+}

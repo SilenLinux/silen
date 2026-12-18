@@ -1,0 +1,25 @@
+{
+	"name": "libusb",
+	"version": "1.0.30",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "USB access library",
+	"license": "LGPL-2.1-or-later",
+	"upstream_url": "https://libusb.info/",
+	"depends": [
+		"glibc",
+		"systemd"
+	],
+	"installed_size": 491439,
+	"filename": "libusb-1.0.30-1-x86_64.spk",
+	"sha256": "0e2d8fa1b86db3ad26ac168e8bc4f8da33b4f1ca7391c170f8a2467ef226d488",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/libusb-1.0.30-1-x86_64.spk",
+	"download_size": 226305,
+	"archive_sha256": "0e2d8fa1b86db3ad26ac168e8bc4f8da33b4f1ca7391c170f8a2467ef226d488",
+	"reverse_depends": [
+		"usbutils"
+	],
+	"file_count": 3,
+	"metadata_ok": true
+}

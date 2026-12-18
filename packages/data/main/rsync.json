@@ -1,0 +1,30 @@
+{
+	"name": "rsync",
+	"version": "3.5.2",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "rsync upstream package (preview)",
+	"license": "GPL-3.0-or-later",
+	"upstream_url": "https://rsync.samba.org/",
+	"depends": [
+		"glibc",
+		"zlib",
+		"popt",
+		"openssl"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"python"
+	],
+	"installed_size": 2604183,
+	"filename": "rsync-3.5.2-1-x86_64.spk",
+	"sha256": "d96fa36878542fb98e85e1fb615548116a4edbb400dc50ed355c08900ed3eb55",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/rsync-3.5.2-1-x86_64.spk",
+	"download_size": 1209237,
+	"archive_sha256": "d96fa36878542fb98e85e1fb615548116a4edbb400dc50ed355c08900ed3eb55",
+	"file_count": 14,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/rsync/SPKBUILD"
+}

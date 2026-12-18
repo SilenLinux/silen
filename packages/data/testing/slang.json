@@ -1,0 +1,26 @@
+{
+	"name": "slang",
+	"version": "2.3.3",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "S-Lang library",
+	"license": "GPL-2.0-or-later",
+	"upstream_url": "https://www.jedsoft.org/slang/",
+	"depends": [
+		"glibc",
+		"zlib"
+	],
+	"installed_size": 3943098,
+	"filename": "slang-2.3.3-1-x86_64.spk",
+	"sha256": "b0784b9cb20049ded6e3e508723ab14fc1633d6ef1b331f1ff46fd34243bc3e9",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.4/slang-2.3.3-1-x86_64.spk",
+	"download_size": 1134824,
+	"archive_sha256": "b0784b9cb20049ded6e3e508723ab14fc1633d6ef1b331f1ff46fd34243bc3e9",
+	"reverse_depends": [
+		"networkmanager",
+		"newt"
+	],
+	"file_count": 152,
+	"metadata_ok": true
+}

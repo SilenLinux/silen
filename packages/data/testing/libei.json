@@ -1,0 +1,36 @@
+{
+	"name": "libei",
+	"version": "1.6.0",
+	"release": 3,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Client and server libraries for Wayland input emulation",
+	"license": "MIT",
+	"upstream_url": "https://gitlab.freedesktop.org/libinput/libei",
+	"depends": [
+		"glibc",
+		"systemd",
+		"libevdev",
+		"libxkbcommon"
+	],
+	"build_depends": [
+		"gcc",
+		"meson",
+		"ninja",
+		"pkg-config",
+		"python",
+		"python-jinja2"
+	],
+	"installed_size": 480728,
+	"filename": "libei-1.6.0-3-x86_64.spk",
+	"sha256": "e8f6d3deeaa7ec795a845753f166be177c8cc8f5604cf406100c54cfa05cacda",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/libei-1.6.0-3-x86_64.spk",
+	"download_size": 147870,
+	"archive_sha256": "e8f6d3deeaa7ec795a845753f166be177c8cc8f5604cf406100c54cfa05cacda",
+	"reverse_depends": [
+		"xwayland"
+	],
+	"file_count": 5,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/libei/SPKBUILD"
+}

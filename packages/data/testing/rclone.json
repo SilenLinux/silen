@@ -1,0 +1,25 @@
+{
+	"name": "rclone",
+	"version": "1.76.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Copy and synchronize files on local and remote storage",
+	"license": "MIT",
+	"upstream_url": "https://github.com/rclone/rclone",
+	"depends": [
+		"ca-certificates"
+	],
+	"build_depends": [
+		"libarchive"
+	],
+	"installed_size": 88185520,
+	"filename": "rclone-1.76.1-1-x86_64.spk",
+	"sha256": "4afb3399ca502a9769efd997cf17f6eae7ec6b3a6c76d1599c280d0c5cf38470",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.2/rclone-1.76.1-1-x86_64.spk",
+	"download_size": 29715569,
+	"archive_sha256": "4afb3399ca502a9769efd997cf17f6eae7ec6b3a6c76d1599c280d0c5cf38470",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/rclone/SPKBUILD"
+}

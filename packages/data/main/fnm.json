@@ -1,0 +1,26 @@
+{
+	"name": "fnm",
+	"version": "1.39.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Install and switch between Node.js versions",
+	"license": "GPL-3.0-only",
+	"upstream_url": "https://github.com/Schniz/fnm",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"ca-certificates"
+	],
+	"build_depends": [
+		"libarchive"
+	],
+	"installed_size": 7409776,
+	"filename": "fnm-1.39.0-1-x86_64.spk",
+	"sha256": "41a5dbd3083d4c5731da5c1f41804ff05f23d9032e3dc1fecc97f6cfc5dc8034",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/fnm-1.39.0-1-x86_64.spk",
+	"download_size": 3302895,
+	"archive_sha256": "41a5dbd3083d4c5731da5c1f41804ff05f23d9032e3dc1fecc97f6cfc5dc8034",
+	"file_count": 3,
+	"metadata_ok": true
+}

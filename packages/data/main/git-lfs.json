@@ -1,0 +1,22 @@
+{
+	"name": "git-lfs",
+	"version": "3.8.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Git extension for versioning large files",
+	"license": "MIT",
+	"upstream_url": "https://github.com/git-lfs/git-lfs",
+	"depends": [
+		"glibc",
+		"git"
+	],
+	"installed_size": 14086793,
+	"filename": "git-lfs-3.8.1-1-x86_64.spk",
+	"sha256": "332505c66f4e7986124c4729d8cbdf46bfe0dd93f6fa9e800e1129f71efba551",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/git-lfs-3.8.1-1-x86_64.spk",
+	"download_size": 5612846,
+	"archive_sha256": "332505c66f4e7986124c4729d8cbdf46bfe0dd93f6fa9e800e1129f71efba551",
+	"file_count": 36,
+	"metadata_ok": true
+}

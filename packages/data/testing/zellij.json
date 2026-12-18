@@ -1,0 +1,25 @@
+{
+	"name": "zellij",
+	"version": "0.46.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "zellij upstream package (preview)",
+	"license": "MIT",
+	"upstream_url": "https://github.com/zellij-org/zellij",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"libstdc++",
+		"ca-certificates"
+	],
+	"installed_size": 84024976,
+	"filename": "zellij-0.46.1-1-x86_64.spk",
+	"sha256": "502a7ed1fbafe9111c646594ffde48b83114f856dc2e125b335baa8e6fc6d47f",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.15.1/zellij-0.46.1-1-x86_64.spk",
+	"download_size": 32717746,
+	"archive_sha256": "502a7ed1fbafe9111c646594ffde48b83114f856dc2e125b335baa8e6fc6d47f",
+	"file_count": 1,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/zellij/SPKBUILD"
+}

@@ -1,0 +1,27 @@
+{
+	"name": "libxau",
+	"version": "1.0.12",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "libXau X11 library or utility",
+	"license": "MIT",
+	"upstream_url": "https://www.x.org/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 23963,
+	"filename": "libxau-1.0.12-1-x86_64.spk",
+	"sha256": "9e374c17b739954f365877d4a4d1309c91360e4f9f7d0b298018a0c6815260f6",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.12.2/libxau-1.0.12-1-x86_64.spk",
+	"download_size": 9624,
+	"archive_sha256": "9e374c17b739954f365877d4a4d1309c91360e4f9f7d0b298018a0c6815260f6",
+	"reverse_depends": [
+		"flatpak",
+		"libxcb",
+		"xwayland"
+	],
+	"file_count": 11,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/libxau/SPKBUILD"
+}

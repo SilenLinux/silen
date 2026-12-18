@@ -1,0 +1,28 @@
+{
+	"name": "btop",
+	"version": "1.4.8",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Resource monitor for the terminal",
+	"license": "Apache-2.0",
+	"upstream_url": "https://github.com/aristocratos/btop",
+	"depends": [
+		"glibc",
+		"libstdc++",
+		"libgcc"
+	],
+	"build_depends": [
+		"gcc",
+		"make"
+	],
+	"installed_size": 2030873,
+	"filename": "btop-1.4.8-1-x86_64.spk",
+	"sha256": "958971c40f436587c5153770fe957686b6adb428f8ab89ea070bff91de882124",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.11/btop-1.4.8-1-x86_64.spk",
+	"download_size": 838742,
+	"archive_sha256": "958971c40f436587c5153770fe957686b6adb428f8ab89ea070bff91de882124",
+	"file_count": 47,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/btop/SPKBUILD"
+}

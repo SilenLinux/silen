@@ -1,0 +1,27 @@
+{
+	"name": "fuse3",
+	"version": "3.18.3",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "fuse3 for the desktop portal",
+	"license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+	"upstream_url": "https://github.com/libfuse/libfuse",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 494815,
+	"filename": "fuse3-3.18.3-2-x86_64.spk",
+	"sha256": "99e832dc7aa4221a4286ade039bf7b8365586ec81423b5f92463e705d02eb168",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/fuse3-3.18.3-2-x86_64.spk",
+	"download_size": 145935,
+	"archive_sha256": "99e832dc7aa4221a4286ade039bf7b8365586ec81423b5f92463e705d02eb168",
+	"reverse_depends": [
+		"flatpak",
+		"gocryptfs",
+		"xdg-desktop-portal"
+	],
+	"file_count": 8,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/fuse3/SPKBUILD"
+}

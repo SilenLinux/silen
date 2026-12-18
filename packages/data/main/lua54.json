@@ -1,0 +1,26 @@
+{
+	"name": "lua54",
+	"version": "5.4.9",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Lua 5.4 shared runtime and headers",
+	"license": "MIT",
+	"upstream_url": "https://www.lua.org/",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 374701,
+	"filename": "lua54-5.4.9-1-x86_64.spk",
+	"sha256": "e46e8af729cf10fc1bb76daface53c2dc7bfee0a3d480c84b91ffd862936ecf6",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/lua54-5.4.9-1-x86_64.spk",
+	"download_size": 176366,
+	"archive_sha256": "e46e8af729cf10fc1bb76daface53c2dc7bfee0a3d480c84b91ffd862936ecf6",
+	"reverse_depends": [
+		"luarocks",
+		"wireplumber"
+	],
+	"file_count": 8,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/lua54/SPKBUILD"
+}

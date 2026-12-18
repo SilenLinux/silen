@@ -1,0 +1,21 @@
+{
+	"name": "gping",
+	"version": "1.21.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Graph network or command latency in the terminal",
+	"license": "MIT",
+	"upstream_url": "https://github.com/orf/gping",
+	"depends": [
+		"bash"
+	],
+	"installed_size": 3779267,
+	"filename": "gping-1.21.0-1-x86_64.spk",
+	"sha256": "b40d831d3ab0e3999cc4384993f202287fb0b7943543e16d05be5a3dce53ea66",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/gping-1.21.0-1-x86_64.spk",
+	"download_size": 1489941,
+	"archive_sha256": "b40d831d3ab0e3999cc4384993f202287fb0b7943543e16d05be5a3dce53ea66",
+	"file_count": 2,
+	"metadata_ok": true
+}

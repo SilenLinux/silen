@@ -1,0 +1,29 @@
+{
+	"name": "cosmic-session",
+	"version": "1.12.0",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Login and session startup for COSMIC Epoch",
+	"license": "GPL-3.0-only",
+	"upstream_url": "https://github.com/pop-os/cosmic-session",
+	"depends": [
+		"glibc",
+		"libgcc",
+		"cosmic-comp",
+		"systemd"
+	],
+	"build_depends": [
+		"gcc",
+		"rust"
+	],
+	"installed_size": 6860997,
+	"filename": "cosmic-session-1.12.0-2-x86_64.spk",
+	"sha256": "9b357e6e262e7a91404fb114f4606274632593998778dfb7df705cfba88aa8c4",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-session-1.12.0-2-x86_64.spk",
+	"download_size": 2272101,
+	"archive_sha256": "9b357e6e262e7a91404fb114f4606274632593998778dfb7df705cfba88aa8c4",
+	"file_count": 7,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/cosmic-session/SPKBUILD"
+}

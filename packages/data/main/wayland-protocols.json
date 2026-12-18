@@ -1,0 +1,23 @@
+{
+	"name": "wayland-protocols",
+	"version": "1.50",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Protocol definitions for Wayland applications and compositors",
+	"license": "MIT",
+	"upstream_url": "https://gitlab.freedesktop.org/wayland/wayland-protocols",
+	"build_depends": [
+		"meson",
+		"ninja"
+	],
+	"installed_size": 885560,
+	"filename": "wayland-protocols-1.50-1-x86_64.spk",
+	"sha256": "127300882bb834537ed7ecbc699b6dada1d8e518fcfbd86e1c7d2300cfe469b9",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/wayland-protocols-1.50-1-x86_64.spk",
+	"download_size": 157186,
+	"archive_sha256": "127300882bb834537ed7ecbc699b6dada1d8e518fcfbd86e1c7d2300cfe469b9",
+	"file_count": 60,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/wayland-protocols/SPKBUILD"
+}

@@ -1,0 +1,25 @@
+{
+	"name": "gsettings-desktop-schemas",
+	"version": "49.1",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Desktop settings schemas for GIO",
+	"license": "LGPL-2.1-or-later",
+	"upstream_url": "https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas",
+	"depends": [
+		"glibc"
+	],
+	"installed_size": 161774,
+	"filename": "gsettings-desktop-schemas-49.1-1-x86_64.spk",
+	"sha256": "fd0cff096bbfd4b6e55053fa66300aa0c2baa1eef6f421eae74846ba07dd51ca",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/gsettings-desktop-schemas-49.1-1-x86_64.spk",
+	"download_size": 36984,
+	"archive_sha256": "fd0cff096bbfd4b6e55053fa66300aa0c2baa1eef6f421eae74846ba07dd51ca",
+	"reverse_depends": [
+		"gvfs"
+	],
+	"file_count": 33,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/gsettings-desktop-schemas/SPKBUILD"
+}

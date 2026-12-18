@@ -1,0 +1,17 @@
+{
+	"last_sync": "2026-12-18T15:03:39Z",
+	"branches": {
+		"experimental": {
+			"available": false,
+			"error": "repository index not published"
+		},
+		"main": {
+			"available": true,
+			"count": 439
+		},
+		"testing": {
+			"available": true,
+			"count": 439
+		}
+	}
+}

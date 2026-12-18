@@ -1,0 +1,18 @@
+{
+	"name": "ctop",
+	"version": "0.7.7",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Top-like interface for container metrics",
+	"license": "MIT",
+	"upstream_url": "https://github.com/bcicen/ctop",
+	"installed_size": 13607124,
+	"filename": "ctop-0.7.7-1-x86_64.spk",
+	"sha256": "b39cd02fa50210b3152bd3564124dcbc833aadafdebc0e6e18c1e9053b96f1c0",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/ctop-0.7.7-1-x86_64.spk",
+	"download_size": 5026134,
+	"archive_sha256": "b39cd02fa50210b3152bd3564124dcbc833aadafdebc0e6e18c1e9053b96f1c0",
+	"file_count": 2,
+	"metadata_ok": true
+}

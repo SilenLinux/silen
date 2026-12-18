@@ -1,0 +1,31 @@
+{
+	"name": "cmus",
+	"version": "2.13.1",
+	"release": 2,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "cmus upstream package (preview)",
+	"license": "GPL-2.0-or-later",
+	"upstream_url": "https://cmus.github.io/",
+	"depends": [
+		"glibc",
+		"ncurses",
+		"alsa-lib",
+		"ffmpeg",
+		"systemd"
+	],
+	"build_depends": [
+		"gcc",
+		"make",
+		"pkgconf"
+	],
+	"installed_size": 2226857,
+	"filename": "cmus-2.13.1-2-x86_64.spk",
+	"sha256": "84a4501f6234aa57ae6631781f77750c4f4ad356aaecb3de8ce0a490c9751868",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.17.1/cmus-2.13.1-2-x86_64.spk",
+	"download_size": 967675,
+	"archive_sha256": "84a4501f6234aa57ae6631781f77750c4f4ad356aaecb3de8ce0a490c9751868",
+	"file_count": 32,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/cmus/SPKBUILD"
+}

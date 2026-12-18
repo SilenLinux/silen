@@ -1,0 +1,26 @@
+{
+	"name": "cosmic-randr",
+	"version": "1.12.0",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "testing",
+	"description": "Display configuration for COSMIC",
+	"license": "MPL-2.0",
+	"upstream_url": "https://github.com/pop-os/cosmic-randr",
+	"depends": [
+		"glibc",
+		"libgcc"
+	],
+	"installed_size": 3019509,
+	"filename": "cosmic-randr-1.12.0-1-x86_64.spk",
+	"sha256": "9f235503a600969f52643b31b4cff4f48a649a084f30a87c80b5ccb727104a36",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.13/cosmic-randr-1.12.0-1-x86_64.spk",
+	"download_size": 1007808,
+	"archive_sha256": "9f235503a600969f52643b31b4cff4f48a649a084f30a87c80b5ccb727104a36",
+	"reverse_depends": [
+		"cosmic-settings"
+	],
+	"file_count": 2,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/desktop/cosmic-randr/SPKBUILD"
+}

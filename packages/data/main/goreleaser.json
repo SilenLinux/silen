@@ -1,0 +1,23 @@
+{
+	"name": "goreleaser",
+	"version": "2.20.6",
+	"release": 1,
+	"arch": "x86_64",
+	"branch": "main",
+	"description": "Build and package command-line projects for release",
+	"license": "MIT",
+	"upstream_url": "https://github.com/goreleaser/goreleaser",
+	"depends": [
+		"git",
+		"ca-certificates"
+	],
+	"installed_size": 92855077,
+	"filename": "goreleaser-2.20.6-1-x86_64.spk",
+	"sha256": "ede58d337c916b217b8ece6d33011382b3c33c1a83cc0fa4610f5e6ea979fa5f",
+	"url": "https://github.com/SilenLinux/packages/releases/download/packages-2026.12.16/goreleaser-2.20.6-1-x86_64.spk",
+	"download_size": 28327769,
+	"archive_sha256": "ede58d337c916b217b8ece6d33011382b3c33c1a83cc0fa4610f5e6ea979fa5f",
+	"file_count": 3,
+	"metadata_ok": true,
+	"recipe_url": "https://github.com/SilenLinux/packages/tree/main/extra/goreleaser/SPKBUILD"
+}
