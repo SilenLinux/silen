@@ -11,8 +11,8 @@
 package main
 
 import (
-	"bytes"
 	"archive/tar"
+	"bytes"
 	"crypto/ed25519"
 	"encoding/hex"
 	"encoding/json"
@@ -58,10 +58,10 @@ var recipeDir string
 var recipeMap map[string]string
 
 const (
-	dataDir     = "packages/data"
-	searchDir   = "packages/data/search"
+	dataDir         = "packages/data"
+	searchDir       = "packages/data/search"
 	downloadTimeout = 300 * time.Second
-	workers     = 8
+	workers         = 8
 )
 
 type indexRecord struct {
@@ -112,9 +112,9 @@ type packageDetail struct {
 }
 
 type indexPage struct {
-	Branch   string             `json:"branch"`
-	Count    int                `json:"count"`
-	Packages []indexRecordJSON  `json:"packages"`
+	Branch   string            `json:"branch"`
+	Count    int               `json:"count"`
+	Packages []indexRecordJSON `json:"packages"`
 }
 
 type indexRecordJSON struct {
@@ -182,6 +182,9 @@ func main() {
 	}
 	if err := writeSearchIndexes(); err != nil {
 		fatal("write search indexes: %v", err)
+	}
+	if err := writeEmbeddedBundle(); err != nil {
+		fatal("write embedded bundle: %v", err)
 	}
 	fmt.Println("sync complete")
 }
@@ -554,12 +557,15 @@ func syncBranch(b branchConfig) branchStatus {
 }
 
 type namedSlice struct {
-	records  []indexRecord
-	details  []packageDetail
+	records []indexRecord
+	details []packageDetail
 }
 
-func (s namedSlice) Len() int           { return len(s.records) }
-func (s namedSlice) Swap(i, j int)      { s.records[i], s.records[j] = s.records[j], s.records[i]; s.details[i], s.details[j] = s.details[j], s.details[i] }
+func (s namedSlice) Len() int { return len(s.records) }
+func (s namedSlice) Swap(i, j int) {
+	s.records[i], s.records[j] = s.records[j], s.records[i]
+	s.details[i], s.details[j] = s.details[j], s.details[i]
+}
 func (s namedSlice) Less(i, j int) bool { return s.records[i].Name < s.records[j].Name }
 
 func orderByName(records []indexRecord, details []packageDetail) namedSlice {
@@ -844,4 +850,91 @@ func writeSearchIndexes() error {
 		return err
 	}
 	return writeJSON(filepath.Join(searchDir, "files.json"), fileMap)
+}
+
+type embeddedBranch struct {
+	Index   indexPage                `json:"index"`
+	Details map[string]packageDetail `json:"details"`
+}
+
+type embeddedBundle struct {
+	Sync           syncStatus                `json:"sync"`
+	Branches       map[string]embeddedBranch `json:"branches"`
+	SearchPackages []searchPackage           `json:"search_packages"`
+	Files          map[string][]string       `json:"files"`
+}
+
+// writeEmbeddedBundle writes a JavaScript bundle with all package indexes,
+// descriptions, details and file mappings so the package pages can render
+// instantly and still work when opened directly from disk without a web
+// server. The bundle is regenerated on every repository sync.
+func writeEmbeddedBundle() error {
+	bundle := embeddedBundle{
+		Branches:       map[string]embeddedBranch{},
+		SearchPackages: []searchPackage{},
+		Files:          map[string][]string{},
+	}
+
+	syncRaw, err := os.ReadFile(filepath.Join(dataDir, "sync.json"))
+	if err != nil {
+		return err
+	}
+	if err := json.Unmarshal(syncRaw, &bundle.Sync); err != nil {
+		return err
+	}
+
+	searchRaw, err := os.ReadFile(filepath.Join(searchDir, "packages.json"))
+	if err == nil {
+		json.Unmarshal(searchRaw, &bundle.SearchPackages)
+	}
+	filesRaw, err := os.ReadFile(filepath.Join(searchDir, "files.json"))
+	if err == nil {
+		json.Unmarshal(filesRaw, &bundle.Files)
+	}
+
+	entries, err := os.ReadDir(dataDir)
+	if err != nil {
+		return err
+	}
+	for _, e := range entries {
+		if !e.IsDir() || e.Name() == "search" || e.Name() == "cache" {
+			continue
+		}
+		branch := e.Name()
+		indexRaw, err := os.ReadFile(filepath.Join(dataDir, branch, "index.json"))
+		if err != nil {
+			continue
+		}
+		var page indexPage
+		if err := json.Unmarshal(indexRaw, &page); err != nil {
+			continue
+		}
+		details := map[string]packageDetail{}
+		branchDir := filepath.Join(dataDir, branch)
+		files, err := os.ReadDir(branchDir)
+		if err == nil {
+			for _, f := range files {
+				if f.IsDir() || !strings.HasSuffix(f.Name(), ".json") || f.Name() == "index.json" {
+					continue
+				}
+				raw, err := os.ReadFile(filepath.Join(branchDir, f.Name()))
+				if err != nil {
+					continue
+				}
+				var d packageDetail
+				if json.Unmarshal(raw, &d) == nil && d.Name != "" {
+					details[d.Name] = d
+				}
+			}
+		}
+		bundle.Branches[branch] = embeddedBranch{Index: page, Details: details}
+	}
+
+	raw, err := json.Marshal(bundle)
+	if err != nil {
+		return err
+	}
+	out := append([]byte("window.SILEN_PACKAGE_BUNDLE = "), raw...)
+	out = append(out, []byte(";\n")...)
+	return os.WriteFile(filepath.Join(dataDir, "bundle.js"), out, 0o644)
 }

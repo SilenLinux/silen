@@ -2,14 +2,13 @@
 	'use strict';
 
 	const BASE = 'data';
-	const PAGE_SIZE = 50;
+	const BUNDLE = window.SILEN_PACKAGE_BUNDLE || null;
 
 	const state = {
 		branch: 'main',
 		query: '',
 		sort: 'name',
 		dir: 'asc',
-		page: 1,
 		records: [],
 		filtered: [],
 		details: {},
@@ -81,9 +80,27 @@
 		}
 	}
 
+	function bundleBranch(branch) {
+		return BUNDLE && BUNDLE.branches ? BUNDLE.branches[branch] || null : null;
+	}
+
+	function bundleDescriptions() {
+		const map = {};
+		if (BUNDLE && Array.isArray(BUNDLE.search_packages)) {
+			for (const row of BUNDLE.search_packages) {
+				if (row && row.name && row.description) map[row.branch + ':' + row.name] = row.description;
+			}
+		}
+		return map;
+	}
+
 	let descriptions = null;
 	async function loadDescriptions() {
 		if (descriptions) return descriptions;
+		if (BUNDLE) {
+			descriptions = bundleDescriptions();
+			return descriptions;
+		}
 		try {
 			const res = await fetch(`${BASE}/search/packages.json`);
 			if (!res.ok) throw new Error('search index unavailable');
@@ -100,21 +117,43 @@
 	}
 
 	async function loadBranch() {
-		setStatus('Loading packages...');
 		state.error = '';
-		if (els.list) els.list.innerHTML = '';
 		if (els.empty) els.empty.hidden = true;
-		if (els.pagination) els.pagination.hidden = true;
 		if (els.count) els.count.textContent = '0';
 		updateSortButtons();
 
+		const branchInfo = BUNDLE && BUNDLE.sync && BUNDLE.sync.branches ? BUNDLE.sync.branches[state.branch] : null;
+		if (branchInfo && branchInfo.available === false) {
+			state.records = [];
+			state.error = branchInfo.error || 'branch unavailable';
+			setStatus('Branch unavailable: ' + state.error, true);
+			syncMeta(BUNDLE.sync);
+			render();
+			return;
+		}
+
+		const embedded = bundleBranch(state.branch);
+		if (embedded && embedded.index) {
+			const descMap = bundleDescriptions();
+			state.records = (embedded.index.packages || []).map((rec) => ({
+				...rec,
+				description: descMap[state.branch + ':' + rec.name] || rec.description || ''
+			}));
+			syncMeta(BUNDLE.sync);
+			setStatus('');
+			render();
+			return;
+		}
+
+		setStatus('Loading packages...');
+		if (els.list) els.list.innerHTML = '';
 		let sync = null;
 		try {
 			const syncRes = await fetch(`${BASE}/sync.json`);
 			if (syncRes.ok) sync = await syncRes.json();
-			const branchInfo = sync && sync.branches ? sync.branches[state.branch] : null;
-			if (branchInfo && branchInfo.available === false) {
-				throw new Error(branchInfo.error || 'branch unavailable');
+			const info = sync && sync.branches ? sync.branches[state.branch] : null;
+			if (info && info.available === false) {
+				throw new Error(info.error || 'branch unavailable');
 			}
 			const [idxRes, descMap] = await Promise.all([
 				fetch(`${BASE}/${state.branch}/index.json`),
@@ -137,7 +176,6 @@
 			render();
 			return;
 		}
-		state.page = 1;
 		syncMeta(sync);
 		setStatus('');
 		render();
@@ -170,7 +208,6 @@
 		if (state.error) {
 			if (els.list) els.list.innerHTML = '';
 			showEmpty(state.error, 'Try another branch or reload the page.');
-			if (els.pagination) els.pagination.hidden = true;
 			if (els.count) els.count.textContent = '0';
 			updateSortButtons();
 			return;
@@ -181,22 +218,16 @@
 		const sorted = sortRecords(filtered);
 
 		const total = filtered.length;
-		const pages = Math.max(1, Math.ceil(total / PAGE_SIZE));
-		if (state.page > pages) state.page = pages;
-		const start = (state.page - 1) * PAGE_SIZE;
-		const page = sorted.slice(start, start + PAGE_SIZE);
 
 		if (els.count) els.count.textContent = total;
 
 		if (els.list) {
 			els.list.innerHTML = '';
-			if (page.length === 0) {
+			if (sorted.length === 0) {
 				showEmpty('No packages match this search.', 'Try another keyword, change branch or clear the search. The experimental index is not published yet.');
-				if (els.pagination) els.pagination.hidden = true;
 			} else {
 				if (els.empty) els.empty.hidden = true;
-				if (els.pagination) els.pagination.hidden = false;
-				for (const rec of page) {
+				for (const rec of sorted) {
 					const row = document.createElement('a');
 					row.className = 'pkg-row';
 					row.href = `?name=${encodeURIComponent(rec.name)}&branch=${state.branch}`;
@@ -215,44 +246,10 @@
 					});
 					els.list.appendChild(row);
 				}
-				renderPagination(total, pages);
 			}
 		}
 
 		updateSortButtons();
-	}
-
-	function renderPagination(total, pages) {
-		if (!els.pagination) return;
-		els.pagination.innerHTML = '';
-		const show = (p, label) => {
-			const a = document.createElement('a');
-			a.href = '#';
-			a.textContent = label;
-			a.className = p === state.page ? 'pkg-page-current' : '';
-			if (p === state.page) a.setAttribute('aria-current', 'page');
-			a.addEventListener('click', (e) => {
-				e.preventDefault();
-				if (p !== state.page) { state.page = p; render(); }
-			});
-			els.pagination.appendChild(a);
-		};
-		show(1, 'First');
-		const lo = Math.max(1, state.page - 2), hi = Math.min(pages, state.page + 2);
-		if (lo > 1) {
-			const d = document.createElement('span');
-			d.textContent = '...';
-			d.className = 'pkg-ellipsis';
-			els.pagination.appendChild(d);
-		}
-		for (let p = lo; p <= hi; p++) show(p, String(p));
-		if (hi < pages) {
-			const d = document.createElement('span');
-			d.textContent = '...';
-			d.className = 'pkg-ellipsis';
-			els.pagination.appendChild(d);
-		}
-		show(pages, 'Last');
 	}
 
 	function updateSortButtons() {
@@ -293,9 +290,15 @@
 		window.scrollTo({ top: 0, behavior: 'auto' });
 
 		try {
-			const res = await fetch(`${BASE}/${state.branch}/${encodeURIComponent(name)}.json`);
-			if (!res.ok) throw new Error('package not found');
-			const d = await res.json();
+			let d = null;
+			const embedded = bundleBranch(state.branch);
+			if (embedded && embedded.details && embedded.details[name]) {
+				d = embedded.details[name];
+			} else {
+				const res = await fetch(`${BASE}/${state.branch}/${encodeURIComponent(name)}.json`);
+				if (!res.ok) throw new Error('package not found');
+				d = await res.json();
+			}
 			state.details[name] = d;
 			renderDetail(d);
 			const url = detailUrl(d.name || name);
@@ -433,7 +436,6 @@
 		if (els.branch) {
 			els.branch.addEventListener('change', () => {
 				state.branch = els.branch.value;
-				state.page = 1;
 				state.records = [];
 				const params = new URLSearchParams(window.location.search);
 				params.set('branch', state.branch);
@@ -447,7 +449,6 @@
 			els.search.addEventListener('input', () => {
 				state.query = els.search.value.trim();
 				if (els.clear) els.clear.hidden = state.query.length === 0;
-				state.page = 1;
 				const params = new URLSearchParams(window.location.search);
 				if (state.query) params.set('q', state.query);
 				else params.delete('q');
@@ -462,7 +463,6 @@
 				els.search.value = '';
 				state.query = '';
 				els.clear.hidden = true;
-				state.page = 1;
 				const params = new URLSearchParams(window.location.search);
 				params.delete('q');
 				params.delete('name');
@@ -478,7 +478,6 @@
 				const s = btn.dataset.sort;
 				if (s === state.sort) state.dir = state.dir === 'asc' ? 'desc' : 'asc';
 				else { state.sort = s; state.dir = 'asc'; }
-				state.page = 1;
 				render();
 			});
 		}
@@ -499,6 +498,10 @@
 	async function loadFileIndex() {
 		if (fileIndexLoaded) return fileIndex;
 		fileIndexLoaded = true;
+		if (BUNDLE && BUNDLE.files) {
+			fileIndex = BUNDLE.files;
+			return fileIndex;
+		}
 		try {
 			const res = await fetch(`${BASE}/search/files.json`);
 			if (!res.ok) throw new Error('file index unavailable');

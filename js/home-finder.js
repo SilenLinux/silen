@@ -28,6 +28,20 @@
 		if (records) return records;
 		if (loading) return loading;
 		loading = (async () => {
+			const bundle = window.SILEN_PACKAGE_BUNDLE;
+			if (bundle && bundle.branches && bundle.branches.main && bundle.branches.main.index) {
+				const descMap = {};
+				for (const row of (bundle.search_packages || [])) {
+					if (row && row.branch === 'main' && row.name && row.description) {
+						descMap[row.name] = row.description;
+					}
+				}
+				records = (bundle.branches.main.index.packages || []).map((rec) => ({
+					...rec,
+					description: descMap[rec.name] || ''
+				}));
+				return records;
+			}
 			try {
 				const [indexRes, descRes] = await Promise.all([
 					fetch('packages/data/main/index.json'),
@@ -96,7 +110,7 @@
 			const item = document.createElement('li');
 			const link = document.createElement('a');
 			link.className = 'finder-result';
-			link.href = 'packages/?name=' + encodeURIComponent(rec.name) + '&branch=main';
+			link.href = 'packages/index.html?name=' + encodeURIComponent(rec.name) + '&branch=main';
 			const desc = rec.description || (rec.depends || []).join(', ') || 'No description';
 			link.innerHTML = '<span><span class="finder-name">' + esc(rec.name) + '</span><span class="finder-desc">' + esc(desc) + '</span></span><span class="finder-ver">' + esc(rec.version + '-' + rec.release) + '</span>';
 			item.appendChild(link);
@@ -131,7 +145,7 @@
 	form.addEventListener('submit', (event) => {
 		event.preventDefault();
 		const query = input.value.trim();
-		window.location.href = 'packages/' + (query ? '?q=' + encodeURIComponent(query) : '');
+		window.location.href = 'packages/index.html' + (query ? '?q=' + encodeURIComponent(query) : '');
 	});
 
 	document.querySelectorAll('[data-home-query]').forEach((button) => {
