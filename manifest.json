@@ -1,11 +1,11 @@
 {
 	"name": "Silen Linux",
 	"short_name": "Silen Linux",
-	"description": "Silen Linux 2.0 — Event Horizon. An independent, rolling-release Linux distribution with its own package manager, software repository and system infrastructure.",
+	"description": "Silen Linux 2.0 - Event Horizon. An independent, rolling-release Linux distribution with its own package manager, software repository and system infrastructure.",
 	"start_url": "/",
 	"display": "standalone",
-	"background_color": "#050607",
-	"theme_color": "#050607",
+	"background_color": "#060013",
+	"theme_color": "#060013",
 	"orientation": "portrait",
 	"icons": [
 		{
