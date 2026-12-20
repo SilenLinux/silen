@@ -3,8 +3,8 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Silen Linux desktop - COSMIC by default plus Hyprland Niri SwayFX and Umbriel in progress">
-	<meta name="theme-color" content="#060013">
+	<meta name="description" content="Silen Linux desktop - COSMIC by default plus Hyprland Niri and Umbriel in progress">
+	<meta name="theme-color" content="#0b0c0f">
 	<meta name="color-scheme" content="dark">
 	<link rel="icon" type="image/png" sizes="16x16" href="assets/silen-icon-16.png?v=2">
 	<link rel="icon" type="image/png" sizes="32x32" href="assets/silen-icon-32.png?v=2">
@@ -15,7 +15,7 @@
 	<meta property="og:title" content="Desktop - Silen Linux">
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="https://silenlinux.org/desktop.html">
-	<meta property="og:description" content="Silen Linux desktop - COSMIC plus Hyprland Niri SwayFX and Umbriel in progress">
+	<meta property="og:description" content="Silen Linux desktop - COSMIC plus Hyprland Niri and Umbriel in progress">
 	<meta property="og:image" content="https://silenlinux.org/assets/silen-preview.png?v=2">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
@@ -173,7 +173,7 @@
 			<div class="container">
 				<h2 id="wayland-desktops-heading">Additional Wayland desktops</h2>
 				<div class="prose section-intro" style="margin-top:0;">
-					<p>We're also working on more <strong>Wayland</strong> desktops and compositors and everything below is <strong>in progress</strong> and installs with <code>spk</code> our package manager</p>
+					<p>We're also working on more <strong>Wayland</strong> desktops and compositors. They're separate options in the installer and everything below is <strong>in progress</strong></p>
 				</div>
 				<div class="desktop-envs" aria-label="Wayland desktop environments">
 					<article class="desktop-card" aria-labelledby="hyprland-heading">
@@ -181,10 +181,6 @@
 						<p>A dynamic tiling Wayland compositor with lots of eye candy and smart window management</p>
 						<div class="desktop-meta">
 							<span class="status-chip in-progress" title="In progress">In progress</span>
-							<span class="install-hint">spk install hyprland</span>
-						</div>
-						<div class="note">
-							<strong>Rice option in the installer:</strong> when you install from the Silen ISO you can pick Hyprland <strong>with</strong> or <strong>without</strong> a rice (meaning pre-made dotfiles and theme)
 						</div>
 					</article>
 					<article class="desktop-card" aria-labelledby="niri-heading">
@@ -192,42 +188,26 @@
 						<p>A scrollable tiling Wayland compositor built around productivity and a nice smooth workflow</p>
 						<div class="desktop-meta">
 							<span class="status-chip in-progress" title="In progress">In progress</span>
-							<span class="install-hint">spk install niri</span>
-						</div>
-					</article>
-					<article class="desktop-card" aria-labelledby="swayfx-heading">
-						<h3 id="swayfx-heading">SwayFX</h3>
-						<p>Basically Sway with extra effects and animations same tiling behavior underneath</p>
-						<div class="desktop-meta">
-							<span class="status-chip in-progress" title="In progress">In progress</span>
-							<span class="install-hint">spk install swayfx</span>
 						</div>
 					</article>
 					<article class="desktop-card" aria-labelledby="umbriel-heading">
 						<h3 id="umbriel-heading">Umbriel</h3>
-						<p>A Wayland compositor similar to Noctalia's Umbriel (not ours), still in development</p>
+						<p>Noctalia's Umbriel compositor (not Silen's), still in development</p>
 						<div class="desktop-meta">
 							<span class="status-chip in-progress" title="In progress">In progress</span>
-							<span class="install-hint">spk install umbriel</span>
 						</div>
 					</article>
 				</div>
 			</div>
 		</section>
 
-		<section class="section" aria-labelledby="install-spk-heading">
+		<section class="section" aria-labelledby="install-desktop-heading">
 			<div class="container">
-				<h2 id="install-spk-heading">Install a Wayland desktop with SPK</h2>
+				<h2 id="install-desktop-heading">Install a Wayland desktop</h2>
 				<div class="prose">
-					<p>SPK is Silen's package manager so to install one of these in-progress Wayland desktops sync the repos first and then install the package:</p>
+					<p>The Silen installer offers Hyprland, Niri and Umbriel alongside COSMIC. During install or a desktop switch SPK removes the old desktop packages and installs the one you picked</p>
 				</div>
-				<pre class="terminal"><code>sudo spk sync
-sudo spk install hyprland
-# or:
-# sudo spk install niri
-# sudo spk install swayfx
-# sudo spk install umbriel</code></pre>
-				<p style="margin-top:12px;">After install start your session from a display manager (like SDDM) or launch it manually from a TTY and since these are still in progress some stuff might be missing or change between releases</p>
+				<p style="margin-top:12px;">These are still in progress so some stuff might be missing or change between releases</p>
 				<p style="margin-top:12px;"><a href="spk.html">Learn more about SPK</a> &middot; <a href="https://github.com/SilenLinux/spk" target="_blank" rel="noopener">SPK on GitHub</a></p>
 			</div>
 		</section>

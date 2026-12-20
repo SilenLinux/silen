@@ -4,7 +4,7 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta name="description" content="Silen Linux 2.0 Event Horizon - independent rolling-release Linux for x86_64 with our own package manager signed repo COSMIC desktop and graphical installer">
-	<meta name="theme-color" content="#060013">
+	<meta name="theme-color" content="#0b0c0f">
 	<meta name="color-scheme" content="dark">
 	<link rel="icon" type="image/png" sizes="16x16" href="assets/silen-icon-16.png?v=2">
 	<link rel="icon" type="image/png" sizes="32x32" href="assets/silen-icon-32.png?v=2">
@@ -148,13 +148,13 @@
 			<div class="container">
 				<h2 id="event-horizon-heading">Event Horizon 2.0 - Released</h2>
 				<div class="prose section-intro">
-					<p>Silen Linux 2.0 codename Event Horizon is our own independent distro and isn't based on Fedora anymore we've got our own package manager signed repo and system setup while the old 1.x releases still sit on the <code>main</code> branch as Fedora-based history and the independent 2.0 base lives on the <code>event-horizon</code> branch</p>
+					<p>Silen Linux 2.0 codename Event Horizon is our own independent distro and isn't based on Fedora anymore we've got our own package manager signed repo and system setup while the old 1.x releases are Fedora-based history</p>
 				</div>
 				<ul class="feature-list">
-					<li><strong>Independent distro</strong> - not based on anything else we build and maintain it ourselves</li>
-					<li><strong>Rolling release</strong> - just keep updating no version upgrades to worry about</li>
+					<li><strong>Independent distro</strong> - not based on another distro built and maintained by us</li>
+					<li><strong>Rolling release</strong> - updates come as packages are ready instead of big version jumps</li>
 					<li><strong>SPK package manager</strong> - our own thing for native SPK packages signed repos and Ed25519 checks</li>
-					<li><strong>Signed repo</strong> - metadata and packages are all signed</li>
+					<li><strong>Signed repo</strong> - the index is signed with Ed25519 and package hashes are checked</li>
 					<li><strong>COSMIC desktop</strong> - what you get by default</li>
 					<li><strong>Graphical installer</strong> - installs right from the ISO and unpacks the filesystem offline</li>
 					<li><strong>systemd</strong> - handles init and system management</li>
@@ -303,7 +303,7 @@
 					</article>
 					<article class="card">
 						<h3>Signed repository</h3>
-						<p>Everything in the repo is signed with 170+ packages so far stuff like Firefox Git Python Go Node.js Neovim Vim CMake OpenSSH Wget COSMIC bits and the usual Linux utilities</p>
+						<p>Signed packages include Firefox Git OpenSSH Wget CMake Vim Nano Htop and the usual Linux utilities</p>
 					</article>
 					<article class="card">
 						<h3>Installing packages</h3>
@@ -327,7 +327,7 @@
 				</div>
 				<div class="card-grid">
 					<article class="card">
-						<h3 style="color:var(--accent);">Released</h3>
+						<h3 style="color:var(--text-soft);">Released</h3>
 						<ul class="feature-list" style="margin-top:8px;">
 							<li>Independent Linux system</li>
 							<li>SPK package manager</li>
@@ -342,17 +342,17 @@
 							<li>Native Qt6 packages</li>
 							<li>COSMIC graphical login</li>
 							<li>Silen Welcome</li>
-							<li>Full system upgrade support</li>
 							<li>More packages being added</li>
-							<li>Hardware testing and release prep</li>
 						</ul>
 					</article>
 					<article class="card">
 						<h3 style="color:var(--text-soft);">Ongoing</h3>
-						<p style="color:var(--muted); margin-top:8px;">Nothing right now</p>
-						<div class="note">
-							<strong>Version 2.5 Afterglow</strong> is still in dev should be out around early January
-						</div>
+						<ul class="feature-list" style="margin-top:8px;">
+							<li>Version 2.5 Beta development</li>
+							<li>Full system upgrades</li>
+							<li>Additional Wayland desktop options</li>
+							<li>Hardware testing and Secure Boot signing</li>
+						</ul>
 					</article>
 				</div>
 			</div>
@@ -391,7 +391,6 @@
 						<p>The default one a modern Wayland desktop with tiling and floating windows settings all in one app app launcher customizable panel and dock plus PipeWire audio and NetworkManager</p>
 						<div class="desktop-meta">
 							<span class="status-chip" title="Default">Default</span>
-							<span class="install-hint">spk install cosmic</span>
 						</div>
 					</article>
 					<article class="desktop-card" aria-labelledby="hyprland-heading">
@@ -399,10 +398,6 @@
 						<p>A dynamic tiling Wayland compositor with lots of eye candy and smart window management</p>
 						<div class="desktop-meta">
 							<span class="status-chip in-progress" title="In progress">In progress</span>
-							<span class="install-hint">spk install hyprland</span>
-						</div>
-						<div class="note">
-							<strong>Rice option in the installer:</strong> when you install from the Silen ISO you can pick Hyprland <strong>with</strong> or <strong>without</strong> a rice (meaning pre-made dotfiles and theme)
 						</div>
 					</article>
 					<article class="desktop-card" aria-labelledby="niri-heading">
@@ -410,36 +405,18 @@
 						<p>A scrollable tiling Wayland compositor built around productivity and a nice smooth workflow</p>
 						<div class="desktop-meta">
 							<span class="status-chip in-progress" title="In progress">In progress</span>
-							<span class="install-hint">spk install niri</span>
-						</div>
-					</article>
-					<article class="desktop-card" aria-labelledby="swayfx-heading">
-						<h3 id="swayfx-heading">SwayFX</h3>
-						<p>Basically Sway with extra effects and animations same tiling behavior underneath</p>
-						<div class="desktop-meta">
-							<span class="status-chip in-progress" title="In progress">In progress</span>
-							<span class="install-hint">spk install swayfx</span>
 						</div>
 					</article>
 					<article class="desktop-card" aria-labelledby="umbriel-heading">
 						<h3 id="umbriel-heading">Umbriel</h3>
-						<p>A Wayland compositor similar to Noctalia's Umbriel (not ours), still in development</p>
+						<p>Noctalia's Umbriel compositor (not Silen's), still in development</p>
 						<div class="desktop-meta">
 							<span class="status-chip in-progress" title="In progress">In progress</span>
-							<span class="install-hint">spk install umbriel</span>
 						</div>
 					</article>
 				</div>
 
-				<div class="terminal" style="margin-top:26px;">
-					<code>sudo spk sync
-sudo spk install hyprland
-# or:
-# sudo spk install niri
-# sudo spk install swayfx
-# sudo spk install umbriel</code>
-				</div>
-				<p style="margin-top:12px; color:var(--muted); font-size:14px;">Since these are still in progress some stuff might be missing or change between releases so start your session from a display manager (like SDDM) or launch it manually from a TTY</p>
+				<p>The installer offers Hyprland, Niri and Umbriel alongside COSMIC. Since these are still in progress some stuff might be missing or change between releases</p>
 			</div>
 		</section>
 
