@@ -3,8 +3,8 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Silen Linux community: GitHub source, package recipes, SPK, releases and Discord. Learn how to report issues, test hardware and contribute.">
-	<meta name="theme-color" content="#080B10">
+	<meta name="description" content="Silen Linux community: GitHub source, package recipes, SPK, releases and Discord.">
+	<meta name="theme-color" content="#0C0912">
 	<meta name="color-scheme" content="dark">
 	<link rel="icon" type="image/png" sizes="16x16" href="assets/silen-icon-16.png?v=3">
 	<link rel="icon" type="image/png" sizes="32x32" href="assets/silen-icon-32.png?v=3">
@@ -16,17 +16,17 @@
 	<meta property="og:title" content="Community - Silen Linux">
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="https://silenlinux.org/community.html">
-	<meta property="og:description" content="Silen Linux community: GitHub source, package recipes, SPK, releases and Discord. Learn how to report issues, test hardware and contribute.">
+	<meta property="og:description" content="Silen Linux community: GitHub source, package recipes, SPK, releases and Discord.">
 	<meta property="og:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
 	<meta property="og:site_name" content="Silen Linux">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="Community - Silen Linux">
-	<meta name="twitter:description" content="Silen Linux community: GitHub source, package recipes, SPK, releases and Discord. Learn how to report issues, test hardware and contribute.">
+	<meta name="twitter:description" content="Silen Linux community: GitHub source, package recipes, SPK, releases and Discord.">
 	<meta name="twitter:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
 	<link rel="preload" href="assets/fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
-	<link rel="stylesheet" href="css/style.css?v=4">
+	<link rel="stylesheet" href="css/style.css?v=5">
 	<noscript>
 		<style>
 			.nav-toggle { display: none; }
@@ -65,13 +65,7 @@
 		<section class="page-head" aria-labelledby="community-title">
 			<div class="wrap">
 				<h1 id="community-title">Community</h1>
-				<p class="lead">Silen is a small open project. Source code, package recipes and SPK are on GitHub, releases are published there, and questions or bug reports are welcome on Discord.</p>
-				<ul class="inline-facts">
-					<li>Issues and pull requests</li>
-					<li>Discord</li>
-					<li>Public releases</li>
-					<li>Hardware reports welcome</li>
-				</ul>
+				<p class="lead">Source code, package recipes and SPK are on GitHub. Questions and bug reports are welcome on Discord.</p>
 			</div>
 		</section>
 
@@ -79,35 +73,31 @@
 			<div class="wrap split">
 				<div>
 					<h2 id="where-heading">Where to find us</h2>
-					<div class="prose mt-md">
-						<p>Silen is maintained by Avren, with website redesign work and contributions from <a href="https://github.com/pb9e" target="_blank" rel="noopener">pb9e</a>. The project does not have a company or support contract behind it; development happens in the open on GitHub.</p>
-						<p>For bugs, include the Silen version, hardware details and relevant logs, but remove network names, addresses, serial numbers and passwords first. Hardware test reports are especially useful while physical GPU, Wi-Fi and Secure Boot work is still pending.</p>
-					</div>
+					<p class="lead mt-md">Maintained by Avren, with website contributions from <a href="https://github.com/pb9e" target="_blank" rel="noopener">pb9e</a>.</p>
 					<div class="btn-row">
 						<a class="btn btn--primary" href="https://github.com/SilenLinux/SilenLinux/issues" target="_blank" rel="noopener">Open an issue</a>
-						<a class="btn" href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Join Discord</a>
 					</div>
 				</div>
 				<div class="link-list">
 					<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">
 						<strong>GitHub source</strong>
-						<span>Distribution source, build system, installer and release tags.</span>
+						<span>Source, build system, installer and releases.</span>
 					</a>
 					<a href="https://github.com/SilenLinux/packages" target="_blank" rel="noopener">
 						<strong>Packages</strong>
-						<span>SPKBUILD recipes, desktop configurations and repository publication.</span>
+						<span>Recipes and repository configuration.</span>
 					</a>
 					<a href="https://github.com/SilenLinux/spk" target="_blank" rel="noopener">
 						<strong>SPK</strong>
-						<span>Package manager source, archive format and release tooling.</span>
+						<span>Package manager source and tooling.</span>
 					</a>
 					<a href="https://github.com/SilenLinux/SilenLinux/releases" target="_blank" rel="noopener">
 						<strong>Releases</strong>
-						<span>Event Horizon 2.0 ISOs, checksums and previous releases.</span>
+						<span>ISOs, checksums and previous releases.</span>
 					</a>
 					<a href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">
 						<strong>Discord</strong>
-						<span>Ask questions, discuss development and share test results.</span>
+						<span>Questions, development chat and test reports.</span>
 					</a>
 				</div>
 			</div>
@@ -116,30 +106,21 @@
 		<section class="section section--alt" id="contribute" aria-labelledby="contribute-heading">
 			<div class="wrap">
 				<h2 id="contribute-heading">Contributing</h2>
-				<p class="prose mt-md">You do not need to be a distribution developer to make a useful contribution. Clear reports and focused pull requests help a small project a lot.</p>
 				<ul class="item-list mt-lg">
 					<li class="item">
 						<strong>Report issues</strong>
-						<p>Open an issue on the SilenLinux repository with steps to reproduce, expected and actual behavior, and the relevant logs. Say whether you are on a live session or an installed system.</p>
+						<p>Include version, steps to reproduce, logs and whether you use live or installed.</p>
 					</li>
 					<li class="item">
 						<strong>Test hardware</strong>
-						<p>Reports from real GPUs, Wi-Fi adapters and UEFI firmware are useful because physical hardware testing is still pending. Share the image profile, kernel and driver details from the documentation hardware checks.</p>
+						<p>GPU, Wi-Fi and UEFI reports help. Include image, kernel and driver versions.</p>
 					</li>
 					<li class="item">
 						<strong>Send pull requests</strong>
-						<p>Fixes and improvements to the distribution, package recipes, SPK or this website are welcome on GitHub. Keep changes focused and explain what was tested.</p>
-					</li>
-					<li class="item">
-						<strong>Try unreleased desktops carefully</strong>
-						<p>Development editions for Hyprland, Niri and Umbriel-Noctalia are not public downloads. Follow the <a href="afterglow.html">Afterglow page</a> for status instead of treating test artifacts as releases.</p>
+						<p>Focused fixes to the distro, recipes, SPK or site. Say what you tested.</p>
 					</li>
 				</ul>
 				<div class="link-list mt-lg">
-					<a href="https://github.com/SilenLinux/SilenLinux/issues" target="_blank" rel="noopener">
-						<strong>Issues</strong>
-						<span>Report bugs and hardware results.</span>
-					</a>
 					<a href="https://github.com/SilenLinux/SilenLinux/pulls" target="_blank" rel="noopener">
 						<strong>Pull requests</strong>
 						<span>Contribute fixes to the distribution.</span>
@@ -148,9 +129,9 @@
 						<strong>Build guide</strong>
 						<span>Build images and test locally.</span>
 					</a>
-					<a href="about.html#contributors">
-						<strong>Contributors</strong>
-						<span>Who works on the project.</span>
+					<a href="afterglow.html">
+						<strong>Afterglow 2.5</strong>
+						<span>Development status and unreleased desktops.</span>
 					</a>
 				</div>
 			</div>
@@ -161,11 +142,7 @@
 				<div>
 					<h2 id="conduct-heading">Keep it specific and safe</h2>
 				</div>
-				<div class="prose">
-					<p>Keep discussion focused on the technical problem. Include the image name, whether it is a live session or installed system, and the commands or logs that show the issue. For installer problems, mention the disk layout and whether UEFI boot worked.</p>
-					<p>Do not paste passwords, Wi-Fi names, IP addresses, serial numbers or other private system data into public issues or chat. If a log contains them, remove those lines before sharing.</p>
-					<p>Keep collaboration respectful and focused on the problem being solved.</p>
-				</div>
+				<p class="prose">Keep discussion focused on the technical problem. Remove passwords, Wi-Fi names, IP addresses and serial numbers from logs before sharing.</p>
 			</div>
 		</section>
 	</main>
@@ -190,6 +167,6 @@
 		</div>
 	</footer>
 
-<script src="js/main.js"></script>
+	<script src="js/main.js"></script>
 </body>
 </html>

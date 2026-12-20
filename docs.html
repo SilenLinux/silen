@@ -3,8 +3,8 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Silen Linux 2.0 documentation: install from the live image, SPK package commands, repository branches, desktops, NVIDIA profiles, building ISOs and known limitations.">
-	<meta name="theme-color" content="#080B10">
+	<meta name="description" content="Silen Linux documentation: install Event Horizon 2.0, use SPK, manage packages and desktops, and build images from source.">
+	<meta name="theme-color" content="#0C0912">
 	<meta name="color-scheme" content="dark">
 	<link rel="icon" type="image/png" sizes="16x16" href="assets/silen-icon-16.png?v=3">
 	<link rel="icon" type="image/png" sizes="32x32" href="assets/silen-icon-32.png?v=3">
@@ -16,17 +16,17 @@
 	<meta property="og:title" content="Documentation - Silen Linux">
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="https://silenlinux.org/docs.html">
-	<meta property="og:description" content="Silen Linux 2.0 documentation: install from the live image, SPK package commands, repository branches, desktops, NVIDIA profiles, building ISOs and known limitations.">
+	<meta property="og:description" content="Silen Linux documentation: install Event Horizon 2.0, use SPK, manage packages and desktops, and build images from source.">
 	<meta property="og:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
 	<meta property="og:site_name" content="Silen Linux">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="Documentation - Silen Linux">
-	<meta name="twitter:description" content="Silen Linux 2.0 documentation: install from the live image, SPK package commands, repository branches, desktops, NVIDIA profiles, building ISOs and known limitations.">
+	<meta name="twitter:description" content="Silen Linux documentation: install Event Horizon 2.0, use SPK, manage packages and desktops, and build images from source.">
 	<meta name="twitter:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
 	<link rel="preload" href="assets/fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
-	<link rel="stylesheet" href="css/style.css?v=4">
+	<link rel="stylesheet" href="css/style.css?v=5">
 	<noscript>
 		<style>
 			.nav-toggle { display: none; }
@@ -65,7 +65,7 @@
 		<section class="page-head" aria-labelledby="docs-title">
 			<div class="wrap">
 				<h1 id="docs-title">Documentation</h1>
-				<p class="lead">Practical notes for installing Event Horizon 2.0, using SPK, managing desktops and building images from the SilenLinux source tree.</p>
+				<p class="lead">Install Event Horizon 2.0, use SPK and build Silen images.</p>
 			</div>
 		</section>
 
@@ -88,20 +88,17 @@
 					<section class="doc-section" id="start">
 						<h2>Start here</h2>
 						<div class="prose">
-							<p>Silen Linux 2.0 (Event Horizon) is the current release. There are three x86_64 UEFI images: Standard for open-source graphics, NVIDIA for the 610 driver branch, and NVIDIA Legacy for the 580 branch.</p>
-							<p>Download the ISO and <code>SHA256SUMS</code> from the <a href="download.html">downloads page</a>, then check the image before writing it to USB. The full sizes and hashes are listed on the downloads page.</p>
+							<p>Silen Linux 2.0 (Event Horizon) is the current release. Three x86_64 UEFI images are available: Standard, NVIDIA 610 and NVIDIA Legacy 580.</p>
+							<p>Download an ISO and <code>SHA256SUMS</code>, verify the image, then write it to USB and boot in UEFI mode.</p>
 						</div>
 						<div class="code-row">
 							<code>sha256sum -c --ignore-missing SHA256SUMS</code>
 							<button class="copy-btn" type="button" data-copy="sha256sum -c --ignore-missing SHA256SUMS">Copy</button>
 						</div>
-						<div class="prose">
-							<p>Write the verified image to a USB drive, boot the target machine in UEFI mode, and use Install Silen from the live desktop. The installer works offline from files already inside the image.</p>
-						</div>
 						<div class="link-list mt-md">
 							<a href="download.html">
 								<strong>Downloads</strong>
-								<span>ISOs, sizes, SHA-256 checksums and release notes.</span>
+								<span>ISOs, checksums and release notes.</span>
 							</a>
 							<a href="download.html#install">
 								<strong>Install steps</strong>
@@ -117,18 +114,18 @@
 					<section class="doc-section" id="install">
 						<h2>Install and live session</h2>
 						<div class="prose">
-							<p>UEFI starts GRUB, which loads Linux and its matching Dracut initramfs. The live image mounts a SquashFS root with a writable overlay and starts systemd. Changes made in the live session are temporary.</p>
-							<p>The live console login is <code>silen</code> with password <code>silen</code>. The root account is locked. On tty1 the live image starts the desktop and opens Install Silen once; you can reopen it from the application launcher. Use <code>Ctrl+Alt+F2</code> for a regular console.</p>
+							<p>GRUB loads Linux and its Dracut initramfs. The live image mounts a SquashFS root with a writable overlay and starts systemd. Changes in the live session are temporary.</p>
+							<p>Console login is <code>silen</code> with password <code>silen</code>; root is locked. The live desktop opens Install Silen once; reopen it from the launcher. Use <code>Ctrl+Alt+F2</code> for a console.</p>
 						</div>
 						<ul class="plain-list">
-							<li><strong>Graphical installer.</strong> Disk selection and partitioning, user account creation and installation of the prepared filesystem.</li>
-							<li><strong>Offline by design.</strong> Package archives needed for the installed system are unpacked from the image instead of downloaded during setup.</li>
-							<li><strong>First boot.</strong> The installed system uses ext4 by default, boots to a graphical login, and opens Silen Welcome on first boot.</li>
-							<li><strong>Live package changes.</strong> The overlay lasts only for the live session. Install a local archive with <code>sudo spk get ./NAME.spk</code>.</li>
+							<li><strong>Graphical installer.</strong> Disk setup, user creation and install of the prepared filesystem.</li>
+							<li><strong>Offline.</strong> Packages for the installed system unpack from the image.</li>
+							<li><strong>First boot.</strong> ext4 by default, graphical login and Silen Welcome.</li>
+							<li><strong>Local packages.</strong> Install a local archive with <code>sudo spk get ./NAME.spk</code>.</li>
 						</ul>
 						<h3>Networking on the live image</h3>
 						<div class="prose">
-							<p>NetworkManager handles wired DHCP and DNS through systemd-resolved. For Wi-Fi, use the text interface or the command line. Replace <code>NETWORK_NAME</code> with your wireless network name.</p>
+							<p>NetworkManager handles wired DHCP and DNS through systemd-resolved. For Wi-Fi, replace <code>NETWORK_NAME</code> with your network name.</p>
 						</div>
 						<div class="code-row">
 							<code>sudo nmtui</code>
@@ -138,14 +135,14 @@
 							<code>sudo nmcli --ask device wifi connect "NETWORK_NAME"</code>
 							<button class="copy-btn" type="button" data-copy="sudo nmcli --ask device wifi connect &quot;NETWORK_NAME&quot;">Copy</button>
 						</div>
-						<p class="note note--warn"><strong>Testing status.</strong> Physical GPU and Wi-Fi testing is pending, and Secure Boot signing is not complete. The tested path is virtual machines and build checks. Keep network names, addresses, serial numbers and passwords out of shared logs.</p>
+						<p class="note note--warn"><strong>Testing status.</strong> Physical GPU, Wi-Fi and Secure Boot signing are untested. Keep names, addresses, serial numbers and passwords out of shared logs.</p>
 					</section>
 
 					<section class="doc-section" id="spk">
 						<h2>SPK commands</h2>
 						<div class="prose">
-							<p>SPK is the Silen package manager. It checks the Ed25519 signature on the repository index and the SHA-256 of the selected archive before installation. Main is the default branch; testing is also published. The experimental index is not published, and the SPK branch command accepts <code>main</code> or <code>testing</code>.</p>
-							<p>Search, info and <code>ls -a</code> can read the synced index as a regular user. Syncing, installing, removing and updating require root on Silen.</p>
+							<p>SPK checks Ed25519 repository index signatures and SHA-256 archive digests before installation. Main is the default branch; testing is also published. The experimental index is not published.</p>
+							<p>Search, info and <code>ls -a</code> read the synced index as a regular user. Syncing, installing, removing, updating and branch changes need root.</p>
 						</div>
 						<div class="commands">
 							<div class="command"><code>spk branch</code><span>Check the active branch</span></div>
@@ -166,66 +163,63 @@
 						</div>
 						<h3>Branches and updates</h3>
 						<div class="prose">
-							<p><code>sudo spk get NAME --branch testing</code> resolves one request against testing without changing the active branch selection. After switching branches, run <code>sudo spk sync</code> to refresh that branch's signed index.</p>
-							<p><code>sudo spk update</code> upgrades from the synced active branch. SPK refuses automatic downgrades and holds kernel upgrades until the boot files can be updated together. Edited configuration is preserved when the upstream file is unchanged; if both versions changed, reconcile the local configuration before retrying.</p>
-							<p>To install the current updater alongside the copy provided by older Silen images, install the <code>spk</code> package and run <code>sudo spk-next update</code>, then use <code>sudo spk up</code> for self-updates. See the <a href="https://github.com/SilenLinux/spk" target="_blank" rel="noopener">SPK README</a> for archive format and signing details.</p>
+							<p><code>sudo spk get NAME --branch testing</code> resolves one request against testing without changing the active branch. After switching branches, run <code>sudo spk sync</code>.</p>
+							<p><code>sudo spk update</code> upgrades from the synced active branch. SPK refuses automatic downgrades and holds kernel upgrades until boot files can be updated together. Edited configuration is preserved when the upstream file is unchanged.</p>
+							<p>To install the current updater alongside older Silen images, install <code>spk</code> and run <code>sudo spk-next update</code>, then use <code>sudo spk up</code> for self-updates. See the <a href="https://github.com/SilenLinux/spk" target="_blank" rel="noopener">SPK README</a> for archive format and signing details.</p>
 						</div>
 					</section>
 
 					<section class="doc-section" id="packages">
 						<h2>Packages and repository</h2>
 						<div class="prose">
-							<p>The <a href="packages/">package finder</a> reads JSON metadata generated from the published signed SPK repository indexes. It supports branch selection, name, version and dependency search, sorting, pagination, file search and a detail view with dependencies, reverse dependencies and the install command.</p>
-							<p>Main and testing are published with their own signed indexes and shared package archives. The experimental branch is listed in the finder but reports that its repository index is not published when selected.</p>
-							<p>The site's package database is refreshed by a scheduled GitHub Actions workflow that reads the signed indexes and verifies indexes against the repository public key. Package metadata and file manifests are served as static JSON files; the finder does not need a backend server.</p>
+							<p>The <a href="packages/">package finder</a> reads static JSON generated from published signed SPK repository indexes. It supports branch selection, search, sorting, pagination, file search and package details.</p>
+							<p>Main and testing are published with separate signed indexes and shared package archives. Experimental is listed in the finder but has no published index.</p>
 						</div>
 						<ul class="plain-list">
-							<li><strong>Finder data.</strong> Branch indexes live under <code>packages/data/{main,testing}/index.json</code> and per-package detail files sit beside them.</li>
-							<li><strong>Sync status.</strong> <code>packages/data/sync.json</code> records available branches, counts and the last sync time shown in the finder.</li>
-							<li><strong>File search.</strong> The file search reads a published file index. When that index is empty, the finder says so instead of returning guessed results; package metadata search continues to work.</li>
-							<li><strong>Package recipes.</strong> Recipes are organised under <code>core</code>, <code>extra</code> and <code>desktop</code> in the <a href="https://github.com/SilenLinux/packages" target="_blank" rel="noopener">packages repository</a>.</li>
+							<li><strong>Finder data.</strong> Branch indexes live under <code>packages/data/{main,testing}/index.json</code>, with per-package detail files beside them.</li>
+							<li><strong>Sync status.</strong> <code>packages/data/sync.json</code> records branches, counts and the last sync time.</li>
+							<li><strong>File search.</strong> Reads <code>packages/data/search/files.json</code>. If the index is empty, the finder reports that instead of guessing.</li>
+							<li><strong>Recipes.</strong> Organised under <code>core</code>, <code>extra</code> and <code>desktop</code> in the <a href="https://github.com/SilenLinux/packages" target="_blank" rel="noopener">packages repository</a>.</li>
 						</ul>
 					</section>
 
 					<section class="doc-section" id="desktops">
 						<h2>Desktops</h2>
 						<div class="prose">
-							<p>Public Event Horizon 2.0 images ship COSMIC. Hyprland is in development for Afterglow 2.5. Umbriel-Noctalia and Niri are coming soon and are not public downloads.</p>
-							<p>Development builds for additional Wayland desktops share a base with Mesa, XWayland, PipeWire, WirePlumber, SPK, Flatpak and the Qt installer. The builder keeps Files and its icons from COSMIC and replaces the COSMIC session, panel, launcher and portal with the selected edition.</p>
-							<p>The current public downloads do not include Hyprland, Niri or Umbriel-Noctalia ISOs. Development screenshots on the <a href="desktop.html">desktops page</a> and <a href="afterglow.html">Afterglow page</a> are labelled as development artifacts.</p>
+							<p>Event Horizon 2.0 ships COSMIC. Hyprland is in development; Umbriel and Niri are coming soon.</p>
+							<p>Development editions share Mesa, XWayland, PipeWire, WirePlumber, SPK, Flatpak and the Qt installer. The builder keeps Files from COSMIC and replaces the session, panel, launcher and portal for the selected edition.</p>
 						</div>
-						<h3>Development desktop shortcuts</h3>
-						<p class="prose">Niri and Umbriel use Super+Space for Fuzzel, Super+Return for Kitty, Super+E for Files, Super+B for Firefox, Super+Q to close a window, Print for a screenshot and Super+Shift+Escape to exit the session. Hyprland uses the upstream example configuration: Super+Q opens Kitty, Super+C closes a window and Super with a number switches workspaces.</p>
+						<h3>Development shortcuts</h3>
+						<p class="prose">Niri and Umbriel shortcuts: Super+Space opens Fuzzel, Super+Return Kitty, Super+E Files, Super+B Firefox, Super+Q closes a window, Print takes a screenshot and Super+Shift+Escape exits. Hyprland uses the upstream example: Super+Q opens Kitty, Super+C closes a window and Super plus a number switches workspaces.</p>
 					</section>
 
 					<section class="doc-section" id="nvidia">
 						<h2>NVIDIA profiles</h2>
 						<div class="prose">
-							<p>The NVIDIA 610 image includes packages for GPUs on the current proprietary branch. The NVIDIA Legacy 580 image targets older cards on the legacy branch. Choose by NVIDIA's supported products lists before downloading.</p>
+							<p>Pick the image matching your card's driver branch.</p>
 						</div>
 						<ul class="plain-list">
-							<li><strong>NVIDIA 610 supported products.</strong> <a href="https://download.nvidia.com/XFree86/Linux-x86_64/610.57.04/README/supportedchips.html" target="_blank" rel="noopener">NVIDIA 610.57.04 supported chips list</a>.</li>
-							<li><strong>NVIDIA 580 supported products.</strong> <a href="https://download.nvidia.com/XFree86/Linux-x86_64/580.196.11/README/supportedchips.html" target="_blank" rel="noopener">NVIDIA 580.196.11 supported chips list</a>.</li>
-							<li><strong>Virtual machines.</strong> Virtual graphics test the fallback path when the guest has no supported NVIDIA GPU. Physical acceleration still needs hardware testing.</li>
+							<li><strong>NVIDIA 610.</strong> <a href="https://download.nvidia.com/XFree86/Linux-x86_64/610.57.04/README/supportedchips.html" target="_blank" rel="noopener">Supported chips list</a>.</li>
+							<li><strong>NVIDIA 580.</strong> <a href="https://download.nvidia.com/XFree86/Linux-x86_64/580.196.11/README/supportedchips.html" target="_blank" rel="noopener">Supported chips list</a>.</li>
 						</ul>
 						<h3>Useful checks</h3>
 						<pre class="code-block"><code>modinfo -F version nvidia
 cat /proc/driver/nvidia/version
 nvidia-smi</code></pre>
-						<p class="prose">On a running NVIDIA image with a compatible card, those commands report the loaded driver version and GPU state. With no supported GPU, the image falls back in virtual machines but physical acceleration is not validated yet.</p>
+						<p class="prose">These report the loaded driver and GPU state. VMs without a supported NVIDIA GPU use fallback graphics.</p>
 					</section>
 
 					<section class="doc-section" id="build">
 						<h2>Build from source</h2>
 						<div class="prose">
-							<p>Building requires GNU Make, Bash, Git, rootless Podman, curl, GnuPG with gpgv, Python 3, tar, XZ, Zstandard, Coreutils, systemd-hwdb and util-linux with flock. The first build prepares the development container and compiles the independent system; later builds reuse valid artifacts. Set <code>JOBS=4</code> to limit parallel compile jobs.</p>
+							<p>Requires GNU Make, Bash, Git, rootless Podman, curl, GnuPG with gpgv, Python 3, tar, XZ, Zstandard, Coreutils, systemd-hwdb and util-linux with flock. The first build prepares the container and system; later builds reuse valid artifacts. Set <code>JOBS=4</code> to limit compile jobs.</p>
 						</div>
 						<pre class="code-block"><code>git clone --recurse-submodules https://github.com/SilenLinux/SilenLinux.git
 cd SilenLinux
 make help
 make iso</code></pre>
 						<div class="prose">
-							<p>The ISO and its SHA-256 sidecar are written under <code>out/iso/</code>. Additional targets build NVIDIA, Wayland edition and kernel updates:</p>
+							<p>Images and their SHA-256 sidecars are written under <code>out/iso/</code>. Additional targets:</p>
 						</div>
 						<pre class="code-block"><code>make nvidia-iso
 make nvidia-iso-legacy
@@ -236,15 +230,14 @@ make nvidia-iso hyprland
 make nvidia-iso-legacy hyprland
 make kernel</code></pre>
 						<ul class="plain-list">
-							<li><strong>Wayland edition packages.</strong> Stage the SPKs listed in <code>config/wayland/common.list</code> and the edition lists under <code>out/packages/</code>. These packages stay local until signed repository publication.</li>
-							<li><strong>Image names.</strong> Standard is <code>silen-linux-x86_64.iso</code>; NVIDIA images add <code>-nvidia</code> or <code>-nvidia-legacy</code>; editions use names such as <code>silen-linux-hyprland-x86_64.iso</code>.</li>
-							<li><strong>Verify a local build.</strong> Run <code>sha256sum -c silen-linux-x86_64.iso.sha256</code> from <code>out/iso/</code>, substituting the image name.</li>
-							<li><strong>Clean targets.</strong> <code>make clean</code> removes temporary build files and obsolete images while keeping current artifacts; <code>make distclean</code> removes all of <code>out/</code>.</li>
+							<li><strong>Wayland packages.</strong> Stage the SPKs listed in <code>config/wayland/common.list</code> and the edition lists under <code>out/packages/</code>.</li>
+							<li><strong>Verify a build.</strong> Run <code>sha256sum -c silen-linux-x86_64.iso.sha256</code> from <code>out/iso/</code>, substituting the image name.</li>
+							<li><strong>Clean targets.</strong> <code>make clean</code> removes temporary files; <code>make distclean</code> removes all of <code>out/</code>.</li>
 						</ul>
 						<div class="link-list mt-md">
 							<a href="https://github.com/SilenLinux/SilenLinux/blob/main/docs/build.md" target="_blank" rel="noopener">
 								<strong>Build guide</strong>
-								<span>Full prerequisites, edition staging and VM test details.</span>
+								<span>Prerequisites, edition staging and VM tests.</span>
 							</a>
 							<a href="https://github.com/SilenLinux/SilenLinux/blob/main/docs/architecture.md" target="_blank" rel="noopener">
 								<strong>Architecture</strong>
@@ -255,25 +248,19 @@ make kernel</code></pre>
 
 					<section class="doc-section" id="limits">
 						<h2>Known limitations</h2>
-						<div class="prose">
-							<p>Silen 2.0 is a real release, but some areas are still being validated. These limits are listed so expectations stay accurate.</p>
-						</div>
 						<ul class="plain-list">
-							<li><strong>Hardware testing.</strong> Physical GPU and Wi-Fi testing is pending. Virtual machine tests cover the software path, not every device or firmware combination.</li>
-							<li><strong>Secure Boot.</strong> Secure Boot signing is pending, so firmware must be configured to boot the image without validating a signed shim.</li>
-							<li><strong>Package build image.</strong> The official independent package build image for <code>spk build</code> is still in development. Recipe builds exist, but contributors need to verify the build environment.</li>
-							<li><strong>Afterglow 2.5.</strong> Hyprland, Niri, Umbriel-Noctalia and Quickshell work is not released. Quickshell packages remain experimental and excluded from public release pending packaging and real Wayland testing.</li>
-							<li><strong>Experimental branch.</strong> The package finder lists experimental, but the published index does not exist yet. SPK branch switching currently accepts main and testing.</li>
-							<li><strong>Installer scope.</strong> The public 2.0 images are fixed COSMIC profiles. Multi-desktop selection in development edition images is not part of the public 2.0 release.</li>
+							<li><strong>Hardware.</strong> Physical GPU and Wi-Fi testing is pending. VM tests cover the software path only.</li>
+							<li><strong>Secure Boot.</strong> Signing is pending, so firmware must boot the image without a signed shim.</li>
+							<li><strong>Package build image.</strong> The official independent SPK build image is still in development.</li>
+							<li><strong>Afterglow 2.5.</strong> Hyprland, Niri, Umbriel and Quickshell are not released. Quickshell packages remain experimental.</li>
+							<li><strong>Experimental branch.</strong> Listed in the finder but not published. SPK accepts main and testing.</li>
+							<li><strong>Installer scope.</strong> Public 2.0 images are fixed COSMIC profiles.</li>
 						</ul>
-						<p class="note note--warn"><strong>Upgrade note.</strong> Kernel upgrades are held by SPK until the bootloader and initramfs can be updated together. Do not force partial kernel upgrades by hand unless you are prepared to repair boot files.</p>
+						<p class="note note--warn"><strong>Upgrade note.</strong> Kernel upgrades are held by SPK until the bootloader and initramfs can be updated together. Do not force partial kernel upgrades by hand.</p>
 					</section>
 
 					<section class="doc-section" id="links">
 						<h2>Source documents</h2>
-						<div class="prose">
-							<p>These links point to the source repositories where the detailed build, package and architecture documentation lives.</p>
-						</div>
 						<div class="link-list">
 							<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">
 								<strong>SilenLinux</strong>
@@ -281,7 +268,7 @@ make kernel</code></pre>
 							</a>
 							<a href="https://github.com/SilenLinux/SilenLinux/blob/main/docs/packages.md" target="_blank" rel="noopener">
 								<strong>Package guide</strong>
-								<span>SPK install, branch and update behavior on Silen.</span>
+								<span>SPK install, branch and update behavior.</span>
 							</a>
 							<a href="https://github.com/SilenLinux/SilenLinux/blob/main/docs/architecture.md" target="_blank" rel="noopener">
 								<strong>Architecture</strong>
@@ -289,11 +276,11 @@ make kernel</code></pre>
 							</a>
 							<a href="https://github.com/SilenLinux/spk" target="_blank" rel="noopener">
 								<strong>SPK</strong>
-								<span>CLI usage, archive format, release keys and build tooling.</span>
+								<span>CLI usage, archive format, keys and tooling.</span>
 							</a>
 							<a href="https://github.com/SilenLinux/packages" target="_blank" rel="noopener">
 								<strong>Packages</strong>
-								<span>SPKBUILD recipes and signed repository publication.</span>
+								<span>SPKBUILD recipes and repository publication.</span>
 							</a>
 							<a href="https://github.com/SilenLinux/packages/blob/main/docs/SPKBUILD.md" target="_blank" rel="noopener">
 								<strong>SPKBUILD</strong>
@@ -326,6 +313,6 @@ make kernel</code></pre>
 		</div>
 	</footer>
 
-<script src="js/main.js"></script>
+	<script src="js/main.js"></script>
 </body>
 </html>

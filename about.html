@@ -3,30 +3,30 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="About Silen Linux: an independent rolling-release x86_64 UEFI distribution with its own base, SPK package manager, signed repository, offline installer and COSMIC desktop.">
-	<meta name="theme-color" content="#080B10">
+	<meta name="description" content="About Silen Linux: an independent rolling-release x86_64 UEFI distribution with SPK, signed repositories and an offline installer.">
+	<meta name="theme-color" content="#0C0912">
 	<meta name="color-scheme" content="dark">
 	<link rel="icon" type="image/png" sizes="16x16" href="assets/silen-icon-16.png?v=3">
 	<link rel="icon" type="image/png" sizes="32x32" href="assets/silen-icon-32.png?v=3">
 	<link rel="icon" type="image/png" sizes="96x96" href="assets/silen-icon-96.png?v=3">
 	<link rel="apple-touch-icon" sizes="180x180" href="assets/silen-icon-180.png?v=3">
 	<link rel="manifest" href="manifest.json?v=3">
-	<title>About Silen Linux</title>
+	<title>About - Silen Linux</title>
 	<link rel="canonical" href="https://silenlinux.org/about.html">
-	<meta property="og:title" content="About Silen Linux">
+	<meta property="og:title" content="About - Silen Linux">
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="https://silenlinux.org/about.html">
-	<meta property="og:description" content="About Silen Linux: an independent rolling-release x86_64 UEFI distribution with its own base, SPK package manager, signed repository, offline installer and COSMIC desktop.">
+	<meta property="og:description" content="About Silen Linux: an independent rolling-release x86_64 UEFI distribution with SPK, signed repositories and an offline installer.">
 	<meta property="og:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
 	<meta property="og:site_name" content="Silen Linux">
 	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:title" content="About Silen Linux">
-	<meta name="twitter:description" content="About Silen Linux: an independent rolling-release x86_64 UEFI distribution with its own base, SPK package manager, signed repository, offline installer and COSMIC desktop.">
+	<meta name="twitter:title" content="About - Silen Linux">
+	<meta name="twitter:description" content="About Silen Linux: an independent rolling-release x86_64 UEFI distribution with SPK, signed repositories and an offline installer.">
 	<meta name="twitter:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
 	<link rel="preload" href="assets/fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
-	<link rel="stylesheet" href="css/style.css?v=4">
+	<link rel="stylesheet" href="css/style.css?v=5">
 	<noscript>
 		<style>
 			.nav-toggle { display: none; }
@@ -65,13 +65,7 @@
 		<section class="page-head" aria-labelledby="about-title">
 			<div class="wrap">
 				<h1 id="about-title">About Silen Linux</h1>
-				<p class="lead">Silen is an independent rolling-release Linux distribution for x86_64 PCs with UEFI. The project builds its own base, package manager, signed repository and installer instead of following another distribution's release cycle.</p>
-				<ul class="inline-facts">
-					<li>Independent since 2.0</li>
-					<li>COSMIC default desktop</li>
-					<li>SPK package manager</li>
-					<li>Open source on GitHub</li>
-				</ul>
+				<p class="lead">An independent rolling-release Linux distribution with SPK, signed repositories and an offline installer.</p>
 			</div>
 		</section>
 
@@ -80,12 +74,7 @@
 				<div>
 					<h2 id="what-heading">What Silen is</h2>
 				</div>
-				<div class="prose">
-					<p>Silen is not a remix of another distribution. The live userspace and toolchain are built from upstream sources, with Silen's own packaging and system integration. The base uses glibc, Bash, systemd and a merged <code>/usr</code>, and installed systems use ext4 by default.</p>
-					<p>Event Horizon 2.0 moved the project off its Fedora-based 1.x history. Releases follow a rolling model: packages update as they are ready instead of waiting for a versioned distribution upgrade.</p>
-					<p>SPK is the native package manager, written in Go. It installs binary <code>.spk</code> archives, verifies Ed25519 signed repository indexes and SHA-256 archive checks, resolves dependencies and tracks file ownership. Flatpak is supported alongside native packages for sandboxed applications.</p>
-					<p>COSMIC is the default desktop, with a shared Wayland base for additional editions under development. The graphical installer unpacks a prepared filesystem from the live image, so setup works offline.</p>
-				</div>
+				<p class="prose">Silen is an independent distribution, not a remix. The base uses glibc, Bash, systemd and a merged <code>/usr</code>, with ext4 by default on installed systems. Packages update through SPK as they are ready.</p>
 			</div>
 		</section>
 
@@ -97,11 +86,11 @@
 				<dl class="facts">
 					<div class="fact">
 						<dt>Release model</dt>
-						<dd><strong>Independent rolling release.</strong> Packages update through SPK instead of versioned distribution upgrades. Kernel updates are coordinated with boot files.</dd>
+						<dd><strong>Independent rolling release.</strong> Packages update through SPK.</dd>
 					</div>
 					<div class="fact">
 						<dt>Architecture</dt>
-						<dd><strong>x86_64 PCs with UEFI.</strong> GRUB starts Linux and a matching Dracut initramfs from the live image.</dd>
+						<dd><strong>x86_64 UEFI.</strong> GRUB loads Linux and a matching Dracut initramfs.</dd>
 					</div>
 					<div class="fact">
 						<dt>Base</dt>
@@ -109,31 +98,27 @@
 					</div>
 					<div class="fact">
 						<dt>Package manager</dt>
-						<dd><strong>SPK, written in Go.</strong> Native binary packages, dependency resolution, ownership tracking, install and remove, branch selection and package upgrades.</dd>
+						<dd><strong>SPK, written in Go.</strong> Native binary packages with dependency handling and ownership tracking.</dd>
 					</div>
 					<div class="fact">
 						<dt>Repository</dt>
-						<dd><strong>Signed SPK repository.</strong> Ed25519 index signatures, SHA-256 archive checks and published main and testing branches. The experimental index is not published.</dd>
+						<dd><strong>Signed SPK repository.</strong> Main and testing branches with Ed25519 index signatures.</dd>
 					</div>
 					<div class="fact">
 						<dt>Desktop</dt>
-						<dd><strong>COSMIC.</strong> Default Wayland desktop on Event Horizon 2.0. Hyprland, Niri and Umbriel-Noctalia are in development or coming soon.</dd>
+						<dd><strong>COSMIC.</strong> Default Wayland desktop on Event Horizon 2.0. Hyprland is in development; Umbriel and Niri are coming soon.</dd>
 					</div>
 					<div class="fact">
 						<dt>Installer</dt>
-						<dd><strong>Graphical offline installer.</strong> Disk selection and partitioning, user creation, graphical login and Silen Welcome on first boot.</dd>
-					</div>
-					<div class="fact">
-						<dt>Applications</dt>
-						<dd><strong>Native SPK packages plus Flatpak.</strong> Firefox, COSMIC applications and native Qt6 packages are part of the current system. PipeWire and WirePlumber provide audio; NetworkManager handles networking.</dd>
+						<dd><strong>Graphical offline installer.</strong> Disk setup, user creation and graphical login.</dd>
 					</div>
 					<div class="fact">
 						<dt>Current release</dt>
-						<dd><strong>Event Horizon 2.0.</strong> Published 17 December 2026 with Standard, NVIDIA and NVIDIA Legacy x86_64 images. <a href="download.html">Download and checksums</a>.</dd>
+						<dd><strong>Event Horizon 2.0.</strong> Published 17 December 2026. <a href="download.html">Download</a>.</dd>
 					</div>
 					<div class="fact">
 						<dt>Next release</dt>
-						<dd><strong>Afterglow 2.5, in development.</strong> No public ISO yet. <a href="afterglow.html">Follow the status page</a>.</dd>
+						<dd><strong>Afterglow 2.5.</strong> In development, with no public ISO yet. <a href="afterglow.html">Status</a>.</dd>
 					</div>
 				</dl>
 			</div>
@@ -142,27 +127,22 @@
 		<section class="section" id="principles" aria-labelledby="principles-heading">
 			<div class="wrap">
 				<h2 id="principles-heading">How the project works</h2>
-				<p class="prose mt-md">Silen is a small project, so the choices favour a connected system that can be understood and maintained end to end.</p>
 				<ul class="item-list mt-lg">
 					<li class="item">
-						<strong>Independent, not isolated</strong>
-						<p>Silen uses existing open-source projects where they make sense, including the Linux kernel, GNU tools, COSMIC and PipeWire. The base, packaging, signing and integration are Silen's own.</p>
+						<strong>Independent base</strong>
+						<p>Built from upstream sources with Silen packaging and system integration.</p>
 					</li>
 					<li class="item">
-						<strong>One native package path</strong>
-						<p>Native software goes through SPK with signed metadata, archive verification, dependency handling and ownership tracking. Flatpak sits alongside it for sandboxed applications.</p>
+						<strong>SPK first</strong>
+						<p>Native packages use signed metadata, archive checks and dependency tracking. Flatpak is also supported.</p>
 					</li>
 					<li class="item">
-						<strong>Rolling, without surprise jumps</strong>
-						<p>Updates arrive as packages are ready. SPK refuses automatic downgrades, preserves unchanged edited configuration, and holds kernel updates until boot files can be updated together.</p>
-					</li>
-					<li class="item">
-						<strong>Honest release status</strong>
-						<p>Available, in development and coming soon are kept separate across the website. Experimental builds are not presented as finished features, and hardware limitations are stated plainly.</p>
+						<strong>Rolling updates</strong>
+						<p>Updates ship when packages are ready. Kernel updates wait until boot files can be updated together.</p>
 					</li>
 					<li class="item">
 						<strong>Open development</strong>
-						<p>Distribution source, package recipes and SPK are public on GitHub. The website package database is regenerated from the same signed indexes the system uses.</p>
+						<p>Source code, package recipes and SPK are public on GitHub.</p>
 					</li>
 				</ul>
 			</div>
@@ -172,12 +152,9 @@
 			<div class="wrap split">
 				<div>
 					<h2 id="contributors-heading">Contributors</h2>
-					<div class="prose mt-md">
-						<p>Silen is maintained by Avren. <a href="https://github.com/pb9e" target="_blank" rel="noopener">pb9e</a> contributed to the website redesign and is listed as a project contributor. Issues, pull requests and hardware test reports from the community are welcome.</p>
-						<p>There is no claim of a large team or company behind the project. It is a focused, developer-built distribution with public source code and release artifacts.</p>
-					</div>
+					<p class="lead mt-md">Maintained by Avren, with website contributions from <a href="https://github.com/pb9e" target="_blank" rel="noopener">pb9e</a>.</p>
 					<div class="btn-row">
-						<a class="btn btn--primary" href="community.html">Community and GitHub</a>
+						<a class="btn btn--primary" href="community.html">Community</a>
 						<a class="btn" href="docs.html">Documentation</a>
 					</div>
 				</div>
@@ -231,6 +208,6 @@
 		</div>
 	</footer>
 
-<script src="js/main.js"></script>
+	<script src="js/main.js"></script>
 </body>
 </html>

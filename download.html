@@ -3,30 +3,30 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Download Silen Linux 2.0 Event Horizon for x86_64 UEFI systems. Standard, NVIDIA and NVIDIA Legacy ISO images with exact sizes, SHA-256 checksums, verification and install notes.">
-	<meta name="theme-color" content="#080B10">
+	<meta name="description" content="Download Silen Linux 2.0 Event Horizon for x86_64 UEFI systems. Standard, NVIDIA and NVIDIA Legacy images with checksums and install notes.">
+	<meta name="theme-color" content="#0C0912">
 	<meta name="color-scheme" content="dark">
 	<link rel="icon" type="image/png" sizes="16x16" href="assets/silen-icon-16.png?v=3">
 	<link rel="icon" type="image/png" sizes="32x32" href="assets/silen-icon-32.png?v=3">
 	<link rel="icon" type="image/png" sizes="96x96" href="assets/silen-icon-96.png?v=3">
 	<link rel="apple-touch-icon" sizes="180x180" href="assets/silen-icon-180.png?v=3">
 	<link rel="manifest" href="manifest.json?v=3">
-	<title>Download Silen Linux 2.0</title>
+	<title>Download - Silen Linux</title>
 	<link rel="canonical" href="https://silenlinux.org/download.html">
-	<meta property="og:title" content="Download Silen Linux 2.0">
+	<meta property="og:title" content="Download - Silen Linux">
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="https://silenlinux.org/download.html">
-	<meta property="og:description" content="Download Silen Linux 2.0 Event Horizon for x86_64 UEFI systems. Standard, NVIDIA and NVIDIA Legacy ISO images with exact sizes, SHA-256 checksums, verification and install notes.">
+	<meta property="og:description" content="Download Silen Linux 2.0 Event Horizon for x86_64 UEFI systems. Standard, NVIDIA and NVIDIA Legacy images with checksums and install notes.">
 	<meta property="og:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
 	<meta property="og:site_name" content="Silen Linux">
 	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:title" content="Download Silen Linux 2.0">
-	<meta name="twitter:description" content="Download Silen Linux 2.0 Event Horizon for x86_64 UEFI systems. Standard, NVIDIA and NVIDIA Legacy ISO images with exact sizes, SHA-256 checksums, verification and install notes.">
+	<meta name="twitter:title" content="Download - Silen Linux">
+	<meta name="twitter:description" content="Download Silen Linux 2.0 Event Horizon for x86_64 UEFI systems. Standard, NVIDIA and NVIDIA Legacy images with checksums and install notes.">
 	<meta name="twitter:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
 	<link rel="preload" href="assets/fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
-	<link rel="stylesheet" href="css/style.css?v=4">
+	<link rel="stylesheet" href="css/style.css?v=5">
 	<noscript>
 		<style>
 			.nav-toggle { display: none; }
@@ -65,22 +65,14 @@
 		<section class="page-head" aria-labelledby="downloads-title">
 			<div class="wrap">
 				<h1 id="downloads-title">Download Silen 2.0</h1>
-				<p class="lead">Event Horizon is the current release. Three x86_64 UEFI images cover open-source graphics and two NVIDIA driver branches. Verify each image before writing it to USB.</p>
-				<ul class="inline-facts">
-					<li>Release 2.0</li>
-					<li>Published 17 December 2026</li>
-					<li>Git tag 2.0</li>
-					<li>SHA256SUMS available</li>
-				</ul>
+				<p class="lead">Event Horizon is the current release. x86_64 UEFI images for open-source and NVIDIA graphics. Verify each image before writing it to USB.</p>
 			</div>
 		</section>
 
 		<section class="section section--compact" id="images" aria-labelledby="images-heading">
 			<div class="wrap">
-				<div class="heading-row">
-					<h2 id="images-heading">Images</h2>
-				</div>
-				<p class="prose">All assets come from the public <code>2.0</code> GitHub release. Sizes are exact byte counts from the release assets, and the checksums match the release <a href="https://github.com/SilenLinux/SilenLinux/releases/download/2.0/SHA256SUMS" target="_blank" rel="noopener">SHA256SUMS</a> file.</p>
+				<h2 id="images-heading">Images</h2>
+				<p class="prose mt-md">Hosted in the public <code>2.0</code> GitHub release. Checksums match <a href="https://github.com/SilenLinux/SilenLinux/releases/download/2.0/SHA256SUMS" target="_blank" rel="noopener">SHA256SUMS</a>.</p>
 
 				<div class="download-list mt-md">
 					<article class="download" id="iso-standard" aria-labelledby="iso-standard-name">
@@ -88,7 +80,6 @@
 							<h2 id="iso-standard-name">Standard</h2>
 							<span class="download-role">Open-source graphics</span>
 						</div>
-						<p>For Intel and AMD graphics using Mesa and open-source drivers. Choose this if you do not need a proprietary NVIDIA driver.</p>
 						<dl class="facts">
 							<div class="fact">
 								<dt>File</dt>
@@ -113,7 +104,6 @@
 							<h2 id="iso-nvidia-name">NVIDIA</h2>
 							<span class="download-role">NVIDIA 610 series</span>
 						</div>
-						<p>For newer NVIDIA cards supported by the current proprietary driver branch. The NVIDIA 610 userspace driver packages are included on the image.</p>
 						<dl class="facts">
 							<div class="fact">
 								<dt>File</dt>
@@ -138,7 +128,6 @@
 							<h2 id="iso-nvidia-legacy-name">NVIDIA Legacy</h2>
 							<span class="download-role">NVIDIA 580 series</span>
 						</div>
-						<p>For older NVIDIA cards supported by the legacy 580 driver branch. Check NVIDIA's supported products list for your card before choosing this image.</p>
 						<dl class="facts">
 							<div class="fact">
 								<dt>File</dt>
@@ -161,8 +150,7 @@
 
 				<div class="btn-row">
 					<a class="btn" href="https://github.com/SilenLinux/SilenLinux/releases/download/2.0/SHA256SUMS" target="_blank" rel="noopener">Download SHA256SUMS</a>
-					<a class="btn" href="https://github.com/SilenLinux/SilenLinux/releases/tag/2.0" target="_blank" rel="noopener">GitHub release page</a>
-					<a class="btn" href="https://github.com/SilenLinux/SilenLinux/releases" target="_blank" rel="noopener">All releases</a>
+					<a class="btn" href="https://github.com/SilenLinux/SilenLinux/releases/tag/2.0" target="_blank" rel="noopener">GitHub release</a>
 				</div>
 			</div>
 		</section>
@@ -171,23 +159,20 @@
 			<div class="wrap split">
 				<div>
 					<h2 id="selection-heading">Choose an image</h2>
-					<div class="prose mt-md">
-						<p>The images differ in the graphics stack they carry. They share the same Silen base, COSMIC desktop, SPK, Flatpak and offline installer.</p>
-					</div>
-					<p class="note note--warn mt-md"><strong>Hardware support is still being verified.</strong> Physical GPU and Wi-Fi testing is pending, and Secure Boot signing is not done yet. The images are built and tested in virtual machines, but working support on every machine cannot be promised.</p>
+					<p class="lead mt-md">The images differ only in graphics drivers.</p>
 				</div>
 				<dl class="facts">
 					<div class="fact">
 						<dt>Standard</dt>
-						<dd><strong>Intel, AMD or other open-source drivers.</strong> Uses Mesa and open-source graphics. Start here unless you need a proprietary NVIDIA driver.</dd>
+						<dd><strong>Intel, AMD or other open-source drivers.</strong> Uses Mesa.</dd>
 					</div>
 					<div class="fact">
 						<dt>NVIDIA 610</dt>
-						<dd><strong>Newer NVIDIA cards on the 610 branch.</strong> Compare your GPU with <a href="https://download.nvidia.com/XFree86/Linux-x86_64/610.57.04/README/supportedchips.html" target="_blank" rel="noopener">NVIDIA's 610 supported products list</a>.</dd>
+						<dd><strong>Newer NVIDIA cards.</strong> <a href="https://download.nvidia.com/XFree86/Linux-x86_64/610.57.04/README/supportedchips.html" target="_blank" rel="noopener">Supported products</a>.</dd>
 					</div>
 					<div class="fact">
 						<dt>NVIDIA Legacy 580</dt>
-						<dd><strong>Older NVIDIA cards on the 580 branch.</strong> Compare your GPU with <a href="https://download.nvidia.com/XFree86/Linux-x86_64/580.196.11/README/supportedchips.html" target="_blank" rel="noopener">NVIDIA's 580 supported products list</a>.</dd>
+						<dd><strong>Older NVIDIA cards.</strong> <a href="https://download.nvidia.com/XFree86/Linux-x86_64/580.196.11/README/supportedchips.html" target="_blank" rel="noopener">Supported products</a>.</dd>
 					</div>
 				</dl>
 			</div>
@@ -197,20 +182,13 @@
 			<div class="wrap split">
 				<div>
 					<h2 id="checksums-heading">Verify before you write</h2>
-					<div class="prose mt-md">
-						<p>Download the ISO and <code>SHA256SUMS</code> into the same directory. The command below checks only files that are present and reports <code>OK</code> when a digest matches.</p>
-						<p>The same three digests are printed above and published in the <a href="https://github.com/SilenLinux/SilenLinux/releases/download/2.0/SHA256SUMS" target="_blank" rel="noopener">release SHA256SUMS file</a>.</p>
-					</div>
-					<p class="note mt-md"><strong>Checksum mismatch?</strong> Delete the downloaded file and download it again. Do not write an image whose digest does not match the release file.</p>
+					<p class="lead mt-md">Download the ISO and <code>SHA256SUMS</code> into one directory, then run:</p>
+					<p class="note mt-md">If the checksum does not match, delete the image and download it again.</p>
 				</div>
 				<div>
 					<pre class="code-block"><code>curl -fsSLO https://github.com/SilenLinux/SilenLinux/releases/download/2.0/SHA256SUMS
 curl -fsSLO https://github.com/SilenLinux/SilenLinux/releases/download/2.0/silen-linux-x86_64.iso
 sha256sum -c --ignore-missing SHA256SUMS</code></pre>
-					<div class="code-row">
-						<code>sha256sum -c --ignore-missing SHA256SUMS</code>
-						<button class="copy-btn" type="button" data-copy="sha256sum -c --ignore-missing SHA256SUMS">Copy</button>
-					</div>
 				</div>
 			</div>
 		</section>
@@ -220,34 +198,30 @@ sha256sum -c --ignore-missing SHA256SUMS</code></pre>
 				<h2 id="install-heading">Install from USB</h2>
 				<div class="split mt-md">
 					<figure class="screenshot">
-						<img src="assets/web/installer-welcome.webp" width="1280" height="800" loading="lazy" alt="Install Silen welcome screen on the Event Horizon 2.0 live image">
-						<figcaption>Install Silen opens from the live image and unpacks the prepared filesystem without downloading packages.</figcaption>
+						<img src="assets/web/installer-welcome.webp" width="1280" height="800" loading="lazy" alt="Install Silen welcome screen on the COSMIC live desktop">
+						<figcaption>Install Silen on the live desktop.</figcaption>
 					</figure>
 					<ol class="steps">
 						<li>
-							<h3>Verify the ISO</h3>
-							<p>Check the downloaded image against <code>SHA256SUMS</code> using the command above.</p>
-						</li>
-						<li>
 							<h3>Write the image to USB</h3>
-							<p>Identify the USB device with <code>lsblk</code> first. Replace <code>/dev/sdX</code> with the whole device, not a partition. Writing the image erases the target drive.</p>
+							<p>Identify the device with <code>lsblk</code>, then replace <code>/dev/sdX</code>. Writing erases the target drive.</p>
 							<pre class="code-block"><code>sudo dd if=silen-linux-x86_64.iso of=/dev/sdX bs=4M status=progress conv=fsync</code></pre>
 						</li>
 						<li>
 							<h3>Boot in UEFI mode</h3>
-							<p>UEFI starts GRUB and the live image starts COSMIC on tty1. Install Silen opens once and can be reopened from the launcher. The live console login is <code>silen</code> with password <code>silen</code>; root is locked.</p>
+							<p>Live session starts COSMIC and opens Install Silen once. Console login: <code>silen</code> / <code>silen</code>; root locked.</p>
 						</li>
 						<li>
 							<h3>Complete the offline install</h3>
-							<p>The installer handles disk selection and partitioning, creates your user account and installs the prepared filesystem. Installed systems use ext4 by default, boot to a graphical login and open Silen Welcome on first boot.</p>
+							<p>Handles partitioning and user creation; ext4 by default, then graphical login.</p>
 						</li>
 						<li>
-							<h3>Network notes</h3>
-							<p>Wired networking uses NetworkManager with DHCP. For Wi-Fi on the live image, run <code>sudo nmtui</code> or <code>sudo nmcli --ask device wifi connect "NETWORK_NAME"</code>. Live session changes are temporary. Use <code>Ctrl+Alt+F2</code> for a console.</p>
+							<h3>Network on the live image</h3>
+							<p>Wired via NetworkManager. Wi-Fi: <code>sudo nmtui</code>. Console: <code>Ctrl+Alt+F2</code>.</p>
 						</li>
 					</ol>
 				</div>
-				<p class="note note--warn mt-md"><strong>Before you start:</strong> the installer writes to the selected disk. Back up important data first. Live session changes are temporary until you install.</p>
+				<p class="note note--warn mt-md"><strong>Before you start:</strong> the installer erases the selected disk. Back up important data first.</p>
 				<div class="btn-row">
 					<a class="btn" href="docs.html#install">Installation documentation</a>
 					<a class="btn" href="docs.html#spk">SPK usage</a>
@@ -259,24 +233,18 @@ sha256sum -c --ignore-missing SHA256SUMS</code></pre>
 			<div class="wrap split">
 				<div>
 					<h2 id="release-notes-heading">Release notes</h2>
-					<p class="prose mt-md">Silen Linux 2.0 Event Horizon, published 17 December 2026, tag 2.0.</p>
-					<div class="btn-row">
-						<a class="btn btn--small" href="https://github.com/SilenLinux/SilenLinux/releases/tag/2.0" target="_blank" rel="noopener">GitHub release</a>
-						<a class="btn btn--small" href="https://github.com/SilenLinux/SilenLinux/releases/download/2.0/SHA256SUMS" target="_blank" rel="noopener">SHA256SUMS</a>
-					</div>
+					<p class="lead mt-md">Silen Linux 2.0 Event Horizon, published 17 December 2026.</p>
 				</div>
 				<div>
 					<ul class="plain-list">
-						<li><strong>Independent system.</strong> Silen 2.0 is no longer based on Fedora. The base uses glibc, Bash, systemd and a merged <code>/usr</code>, targeting x86_64 PCs with UEFI.</li>
-						<li><strong>SPK package manager.</strong> Native <code>.spk</code> binary packages with Ed25519 signed indexes, SHA-256 archive checks, dependency resolution, file ownership tracking and main and testing branches.</li>
-						<li><strong>COSMIC desktop.</strong> A Wayland COSMIC session with Firefox, Files, Edit, Settings and Terminal.</li>
-						<li><strong>Graphical offline installer.</strong> Disk selection and partitioning, user creation, graphical login and Silen Welcome on first boot.</li>
-						<li><strong>Graphics profiles.</strong> Standard, NVIDIA 610 and NVIDIA Legacy 580 ISO images.</li>
-						<li><strong>Live networking and audio.</strong> NetworkManager with DHCP, NetworkManager Wi-Fi, systemd-resolved and PipeWire with WirePlumber.</li>
-						<li><strong>Applications alongside native packages.</strong> Flatpak support and native Qt6 packages.</li>
-						<li><strong>Rolling updates.</strong> <code>sudo spk update</code> upgrades packages from the synced active branch. Kernel updates are held until the boot files can be updated together.</li>
+						<li><strong>Independent base.</strong> glibc, Bash, systemd and merged <code>/usr</code> on x86_64 UEFI.</li>
+						<li><strong>SPK.</strong> Signed indexes, archive checks, dependencies and main and testing branches.</li>
+						<li><strong>COSMIC.</strong> Wayland desktop with Firefox, Files, Edit, Settings and Terminal.</li>
+						<li><strong>Installer.</strong> Offline graphical install with Silen Welcome.</li>
+						<li><strong>Graphics.</strong> Standard, NVIDIA 610 and NVIDIA Legacy 580.</li>
+						<li><strong>System.</strong> NetworkManager, PipeWire, WirePlumber, Flatpak and Qt6.</li>
 					</ul>
-					<p class="note mt-md"><strong>Known limitations in 2.0:</strong> physical GPU and Wi-Fi testing is pending, Secure Boot signing is pending, and the official independent SPK build image is still in development. Quickshell integration is experimental and is not included in 2.0.</p>
+					<p class="note mt-md"><strong>Known limitations:</strong> physical GPU and Wi-Fi testing and Secure Boot signing are pending. The official SPK build image is in development. Quickshell is not included in 2.0.</p>
 				</div>
 			</div>
 		</section>
@@ -285,14 +253,14 @@ sha256sum -c --ignore-missing SHA256SUMS</code></pre>
 			<div class="wrap split">
 				<div>
 					<h2 id="previous-heading">Previous release</h2>
-					<p class="prose mt-md">Silen 1.5 Beyond Light predates the independent 2.0 base and was Fedora-based. It remains available from its original GitHub release for historical reference.</p>
+					<p class="prose mt-md">Silen 1.5 Beyond Light (Fedora-based) is archived on GitHub.</p>
 					<div class="btn-row">
 						<a class="btn" href="https://github.com/SilenLinux/SilenLinux/releases/tag/v1.5" target="_blank" rel="noopener">v1.5 release page</a>
 					</div>
 				</div>
 				<div>
 					<h2>Afterglow 2.5</h2>
-					<p class="prose mt-md">No Afterglow ISO has been published yet. The Event Horizon 2.0 images above are the current downloads.</p>
+					<p class="prose mt-md">No Afterglow ISO yet. 2.0 is current.</p>
 					<div class="btn-row">
 						<a class="btn" href="afterglow.html">Afterglow 2.5 status</a>
 					</div>
@@ -321,6 +289,6 @@ sha256sum -c --ignore-missing SHA256SUMS</code></pre>
 		</div>
 	</footer>
 
-<script src="js/main.js"></script>
+	<script src="js/main.js"></script>
 </body>
 </html>
