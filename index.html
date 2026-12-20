@@ -179,7 +179,7 @@
 				</div>
 
 				<div class="release-list">
-					<article class="release reveal reveal-delay-1" aria-labelledby="release-standard">
+					<article class="release reveal reveal-delay-1" id="iso-standard" aria-labelledby="release-standard">
 						<div class="release-title">
 							<h3 id="release-standard">Standard</h3>
 							<span class="release-version">2.0</span>
@@ -197,7 +197,7 @@
 					<h3 style="margin-top:0; font-size:1.5rem; font-weight:700; letter-spacing:-0.02em;">NVIDIA drivers</h3>
 					<p style="color:var(--text-soft); font-size:15px; margin-bottom:16px;">Dedicated ISO images for NVIDIA graphics, built with the proprietary driver pre-configured so you do not need to set it up manually.</p>
 					<div class="nvidia-grid">
-						<article class="nvidia-card reveal reveal-delay-3">
+						<article class="nvidia-card reveal reveal-delay-3" id="iso-nvidia">
 							<h4>NVIDIA</h4>
 							<p>For supported modern NVIDIA graphics cards. Ships with the current proprietary NVIDIA driver (610 series).</p>
 							<p class="release-file" style="margin-top:8px;"><code>silen-linux-nvidia-x86_64.iso</code></p>
@@ -205,7 +205,7 @@
 								<a class="btn btn-primary" href="https://github.com/SilenLinux/SilenLinux/releases/download/2.0/silen-linux-nvidia-x86_64.iso" target="_blank" rel="noopener">Download ISO</a>
 							</div>
 						</article>
-						<article class="nvidia-card reveal reveal-delay-4">
+						<article class="nvidia-card reveal reveal-delay-4" id="iso-nvidia-legacy">
 							<h4>NVIDIA Legacy</h4>
 							<p>For older NVIDIA GPUs requiring the legacy proprietary driver branch (580 series) on supported older cards.</p>
 							<p class="release-file" style="margin-top:8px;"><code>silen-linux-nvidia-legacy-x86_64.iso</code></p>
@@ -245,20 +245,17 @@
 					<p>Silen Linux 2.0 offers three ISO profiles, each configured for a specific graphics environment so you do not have to configure drivers manually.</p>
 				</div>
 				<div class="card-grid">
-					<a class="card reveal reveal-delay-1" href="https://github.com/SilenLinux/SilenLinux/releases/download/2.0/silen-linux-x86_64.iso" target="_blank" rel="noopener">
+					<a class="card reveal reveal-delay-1" href="#iso-standard">
 						<h3>Standard</h3>
 						<p>For Intel, AMD and supported open-source graphics drivers. Uses Mesa and open graphics drivers.</p>
-						<span class="card-cta">Download ISO &rarr;</span>
 					</a>
-					<a class="card reveal reveal-delay-2" href="https://github.com/SilenLinux/SilenLinux/releases/download/2.0/silen-linux-nvidia-x86_64.iso" target="_blank" rel="noopener">
+					<a class="card reveal reveal-delay-2" href="#iso-nvidia">
 						<h3>NVIDIA</h3>
 						<p>For supported modern NVIDIA graphics cards with the current proprietary driver (610 series).</p>
-						<span class="card-cta">Download ISO &rarr;</span>
 					</a>
-					<a class="card reveal reveal-delay-3" href="https://github.com/SilenLinux/SilenLinux/releases/download/2.0/silen-linux-nvidia-legacy-x86_64.iso" target="_blank" rel="noopener">
+					<a class="card reveal reveal-delay-3" href="#iso-nvidia-legacy">
 						<h3>NVIDIA Legacy</h3>
 						<p>For older NVIDIA graphics cards requiring the legacy driver branch (580 series).</p>
-						<span class="card-cta">Download ISO &rarr;</span>
 					</a>
 				</div>
 				<div class="prose" style="margin-top:1.5rem;">
@@ -327,7 +324,7 @@
 			<div class="container">
 				<h2 id="status-heading">Release status</h2>
 				<div class="prose section-intro">
-					<p>A look at what has shipped and what is still in progress for Event Horizon 2.0.</p>
+					<p>A look at what has shipped and what is still in progress. Event Horizon 2.0 is released and version 2.5 Afterglow is in development.</p>
 				</div>
 				<div class="card-grid">
 					<article class="card reveal reveal-delay-1">
@@ -342,11 +339,6 @@
 							<li>Networking and audio infrastructure.</li>
 							<li>Offline installation backend.</li>
 							<li>Successful installed-system boot in QEMU.</li>
-						</ul>
-					</article>
-					<article class="card reveal reveal-delay-2">
-						<h3 style="color:var(--text-soft);">Ongoing</h3>
-						<ul class="feature-list" style="margin-top:8px;">
 							<li>Graphical installer integration.</li>
 							<li>Native Qt6 packaging.</li>
 							<li>COSMIC graphical login.</li>
@@ -355,6 +347,13 @@
 							<li>Continued package expansion.</li>
 							<li>Hardware testing and release preparation.</li>
 						</ul>
+					</article>
+					<article class="card reveal reveal-delay-2">
+						<h3 style="color:var(--text-soft);">Ongoing</h3>
+						<p style="color:var(--muted); margin-top:8px;">Nothing coming up as of right now.</p>
+						<div class="note">
+							<strong>Version 2.5 Afterglow</strong> is in development and is expected around early January.
+						</div>
 					</article>
 				</div>
 			</div>

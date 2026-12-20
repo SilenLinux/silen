@@ -709,6 +709,15 @@ h3 {
 .release {
 	padding: 22px 0;
 	border-bottom: 1px solid var(--line);
+	scroll-margin-top: calc(var(--nav-h) + 28px);
+	transition: background var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+.release.iso-highlighted {
+	border-radius: var(--radius);
+	padding-inline: 16px;
+	background: rgba(160, 122, 229, 0.09);
+	box-shadow: 0 0 0 1px var(--accent), 0 0 28px rgba(160, 122, 229, 0.24);
 }
 
 .release:last-child {
@@ -830,14 +839,6 @@ a.card:hover h3 {
 	color: var(--accent-strong);
 }
 
-.card-cta {
-	display: inline-block;
-	margin-top: 14px;
-	color: var(--accent);
-	font-size: 13px;
-	font-weight: 600;
-}
-
 /* ---------- NVIDIA section ---------- */
 .nvidia-section {
 	background: linear-gradient(180deg, rgba(160,122,229,0.04) 0%, rgba(160,122,229,0.01) 100%);
@@ -879,6 +880,16 @@ a.card:hover h3 {
 .nvidia-card:hover {
 	border-color: var(--accent);
 	transform: translateY(-2px);
+}
+
+.nvidia-card.iso-highlighted {
+	border-color: var(--accent);
+	background: rgba(160, 122, 229, 0.1);
+	box-shadow: 0 0 0 1px var(--accent), 0 0 28px rgba(160, 122, 229, 0.24);
+}
+
+.nvidia-card[id^="iso-"] {
+	scroll-margin-top: calc(var(--nav-h) + 28px);
 }
 
 .nvidia-card h4 {
