@@ -164,8 +164,63 @@ const navLinks = document.getElementById('nav-links');
 		items.forEach((el) => observer.observe(el));
 	}
 
+	function initIsoHighlight() {
+		const targets = Array.from(document.querySelectorAll('[id^="iso-"]'));
+		if (!targets.length) return;
+
+		function clear() {
+			targets.forEach((target) => target.classList.remove('iso-highlighted'));
+		}
+
+		function highlight(id) {
+			const target = document.getElementById(id);
+			if (!target || !target.id.startsWith('iso-')) return;
+			clear();
+			target.classList.add('iso-highlighted');
+		}
+
+		function applyFromUrl() {
+			const params = new URLSearchParams(window.location.search);
+			const profile = params.get('iso');
+			if (profile) {
+				const candidate = 'iso-' + profile.replace(/[^a-z0-9-]/gi, '').toLowerCase();
+				if (document.getElementById(candidate)) {
+					highlight(candidate);
+					return;
+				}
+			}
+			if (window.location.hash.startsWith('#iso-')) {
+				highlight(window.location.hash.slice(1));
+			} else {
+				clear();
+			}
+		}
+
+		document.addEventListener('click', (event) => {
+			const link = event.target.closest('a');
+			if (!link) return;
+			const href = link.getAttribute('href') || '';
+			const hashIndex = href.indexOf('#iso-');
+			if (hashIndex === -1) return;
+			const id = href.slice(hashIndex + 1);
+			if (!document.getElementById(id)) return;
+			highlight(id);
+			if (href.startsWith('#')) {
+				try {
+					window.history.replaceState(null, '', '#' + id);
+				} catch (error) {
+					/* ignore history errors */
+				}
+			}
+		});
+
+		window.addEventListener('hashchange', applyFromUrl);
+		applyFromUrl();
+	}
+
 	initScrollReveal();
 	initNavigation();
 	initScrollSpy();
 	initAnchorScrolling();
+	initIsoHighlight();
 })();
