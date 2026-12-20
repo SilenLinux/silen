@@ -30,7 +30,6 @@
 	<noscript>
 		<style>
 			.intro { display: none !important; }
-			.reveal { opacity: 1 !important; transform: none !important; }
 			@media (max-width: 860px) {
 				html { scroll-padding-top: 0; }
 				.site-header { position: static; height: auto; }
@@ -83,11 +82,11 @@
 
 	<main id="main">
 		<!-- Hero -->
-		<section class="hero reveal reveal-delay-1" id="top" aria-labelledby="hero-title">
+		<section class="hero" id="top" aria-labelledby="hero-title">
 			<span class="anchor-alias" id="hero" aria-hidden="true"></span>
 
 			<div class="container hero-inner">
-				<div class="hero-copy reveal reveal-delay-2">
+				<div class="hero-copy">
 					<h1 class="hero-title" id="hero-title">Silen Linux<br>Built our own way</h1>
 					<p class="hero-sub">An independent rolling-release Linux for x86_64 PCs with UEFI and we've built our own package manager signed repo and system tools</p>
 					<p class="hero-sub">Reliable by default powerful when you want it</p>
@@ -97,14 +96,14 @@
 					</div>
 				</div>
 
-				<div class="hero-mark reveal reveal-delay-3">
+				<div class="hero-mark">
 					<img src="assets/silen-icon.png?v=2" alt="" width="512" height="512">
 				</div>
 			</div>
 		</section>
 
 		<!-- About -->
-		<section class="section reveal reveal-delay-2" id="about" aria-labelledby="about-heading">
+		<section class="section" id="about" aria-labelledby="about-heading">
 			<div class="container">
 				<h2 id="about-heading">About Silen</h2>
 				<div class="prose section-intro">
@@ -145,7 +144,7 @@
 		</section>
 
 		<!-- Event Horizon -->
-		<section class="section reveal reveal-delay-3" id="event-horizon" aria-labelledby="event-horizon-heading">
+		<section class="section" id="event-horizon" aria-labelledby="event-horizon-heading">
 			<div class="container">
 				<h2 id="event-horizon-heading">Event Horizon 2.0 - Released</h2>
 				<div class="prose section-intro">
@@ -171,7 +170,7 @@
 		</section>
 
 		<!-- Downloads -->
-		<section class="section reveal reveal-delay-4" id="downloads" aria-labelledby="downloads-heading">
+		<section class="section" id="downloads" aria-labelledby="downloads-heading">
 			<div class="container">
 				<h2 id="downloads-heading">Downloads</h2>
 				<div class="prose section-intro">
@@ -179,7 +178,7 @@
 				</div>
 
 				<div class="release-list">
-					<article class="release reveal reveal-delay-1" id="iso-standard" aria-labelledby="release-standard">
+					<article class="release" id="iso-standard" aria-labelledby="release-standard">
 						<div class="release-title">
 							<h3 id="release-standard">Standard</h3>
 							<span class="release-version">2.0</span>
@@ -193,11 +192,11 @@
 				</div>
 
 				<!-- NVIDIA section (own section) -->
-				<div class="nvidia-section reveal reveal-delay-2">
+				<div class="nvidia-section">
 					<h3 style="margin-top:0; font-size:1.5rem; font-weight:700; letter-spacing:-0.02em;">NVIDIA drivers</h3>
 					<p style="color:var(--text-soft); font-size:15px; margin-bottom:16px;">Separate NVIDIA ISOs with the proprietary driver already set up so you don't have to mess with it yourself</p>
 					<div class="nvidia-grid">
-						<article class="nvidia-card reveal reveal-delay-3" id="iso-nvidia">
+						<article class="nvidia-card" id="iso-nvidia">
 							<h4>NVIDIA</h4>
 							<p>For newer NVIDIA cards on the current proprietary driver (610 series)</p>
 							<p class="release-file" style="margin-top:8px;"><code>silen-linux-nvidia-x86_64.iso</code></p>
@@ -205,7 +204,7 @@
 								<a class="btn btn-primary" href="https://github.com/SilenLinux/SilenLinux/releases/download/2.0/silen-linux-nvidia-x86_64.iso" target="_blank" rel="noopener">Download ISO</a>
 							</div>
 						</article>
-						<article class="nvidia-card reveal reveal-delay-4" id="iso-nvidia-legacy">
+						<article class="nvidia-card" id="iso-nvidia-legacy">
 							<h4>NVIDIA Legacy</h4>
 							<p>For older NVIDIA cards that need the legacy branch (580 series)</p>
 							<p class="release-file" style="margin-top:8px;"><code>silen-linux-nvidia-legacy-x86_64.iso</code></p>
@@ -217,10 +216,10 @@
 				</div>
 
 				<!-- Previous releases UNDER the text -->
-				<div class="prev-releases reveal reveal-delay-5">
+				<div class="prev-releases">
 					<h3>Previous releases</h3>
 					<div class="release-list" style="border-top:0;">
-						<article class="release reveal reveal-delay-1" aria-labelledby="release-beyond-light">
+						<article class="release" aria-labelledby="release-beyond-light">
 							<div class="release-title">
 								<h3 id="release-beyond-light">Beyond Light</h3>
 								<span class="release-version">1.5</span>
@@ -238,22 +237,22 @@
 		</section>
 
 		<!-- Hardware -->
-		<section class="section reveal reveal-delay-2" id="hardware" aria-labelledby="hardware-heading">
+		<section class="section" id="hardware" aria-labelledby="hardware-heading">
 			<div class="container">
 				<h2 id="hardware-heading">Hardware support</h2>
 				<div class="prose section-intro">
 					<p>2.0 comes with three ISOs each set up for a different graphics stack so you don't have to mess with drivers yourself</p>
 				</div>
 				<div class="card-grid">
-					<a class="card reveal reveal-delay-1" href="#iso-standard">
+					<a class="card" href="#iso-standard">
 						<h3>Standard</h3>
 						<p>For Intel and AMD graphics running open-source drivers uses Mesa</p>
 					</a>
-					<a class="card reveal reveal-delay-2" href="#iso-nvidia">
+					<a class="card" href="#iso-nvidia">
 						<h3>NVIDIA</h3>
 						<p>For newer NVIDIA cards on the current proprietary driver (610 series)</p>
 					</a>
-					<a class="card reveal reveal-delay-3" href="#iso-nvidia-legacy">
+					<a class="card" href="#iso-nvidia-legacy">
 						<h3>NVIDIA Legacy</h3>
 						<p>Older NVIDIA cards that need the legacy branch (580 series)</p>
 					</a>
@@ -265,7 +264,7 @@
 		</section>
 
 		<!-- Installation -->
-		<section class="section reveal reveal-delay-3" id="installation" aria-labelledby="installation-heading">
+		<section class="section" id="installation" aria-labelledby="installation-heading">
 			<div class="container">
 				<h2 id="installation-heading">Installation</h2>
 				<div class="prose section-intro">
@@ -291,22 +290,22 @@
 		</section>
 
 		<!-- Repository / SPK -->
-		<section class="section reveal reveal-delay-4" id="repository" aria-labelledby="repository-heading">
+		<section class="section" id="repository" aria-labelledby="repository-heading">
 			<div class="container">
 				<h2 id="repository-heading">Software repository &amp; SPK</h2>
 				<div class="prose section-intro">
 					<p>Silen runs its own repo full of native binary packages all managed with SPK - our package manager written in Go</p>
 				</div>
 				<div class="card-grid">
-					<article class="card reveal reveal-delay-1">
+					<article class="card">
 						<h3>SPK package manager</h3>
 						<p>Does native SPK packages signed repos Ed25519 signatures SHA-256 checks dependency resolution and tracking what owns what</p>
 					</article>
-					<article class="card reveal reveal-delay-2">
+					<article class="card">
 						<h3>Signed repository</h3>
 						<p>Everything in the repo is signed with 170+ packages so far stuff like Firefox Git Python Go Node.js Neovim Vim CMake OpenSSH Wget COSMIC bits and the usual Linux utilities</p>
 					</article>
-					<article class="card reveal reveal-delay-3">
+					<article class="card">
 						<h3>Installing packages</h3>
 						<p><code>sudo spk sync</code> refreshes the repos <code>sudo spk ls</code> lists what's available and <code>sudo spk get ./NAME.spk</code> installs a local file</p>
 					</article>
@@ -320,14 +319,14 @@
 		</section>
 
 		<!-- Status -->
-		<section class="section reveal reveal-delay-5" id="status" aria-labelledby="status-heading">
+		<section class="section" id="status" aria-labelledby="status-heading">
 			<div class="container">
 				<h2 id="status-heading">Release status</h2>
 				<div class="prose section-intro">
 					<p>What's out now and what's next</p>
 				</div>
 				<div class="card-grid">
-					<article class="card reveal reveal-delay-1">
+					<article class="card">
 						<h3 style="color:var(--accent);">Released</h3>
 						<ul class="feature-list" style="margin-top:8px;">
 							<li>Independent Linux system</li>
@@ -348,7 +347,7 @@
 							<li>Hardware testing and release prep</li>
 						</ul>
 					</article>
-					<article class="card reveal reveal-delay-2">
+					<article class="card">
 						<h3 style="color:var(--text-soft);">Ongoing</h3>
 						<p style="color:var(--muted); margin-top:8px;">Nothing right now</p>
 						<div class="note">
@@ -360,7 +359,7 @@
 		</section>
 
 		<!-- Why Silen -->
-		<section class="section reveal reveal-delay-1" id="why" aria-labelledby="why-heading">
+		<section class="section" id="why" aria-labelledby="why-heading">
 			<div class="container">
 				<h2 id="why-heading">Why Silen</h2>
 				<div class="prose section-intro">
@@ -379,7 +378,7 @@
 		</section>
 
 		<!-- Desktop -->
-		<section class="section reveal reveal-delay-2" id="desktop" aria-labelledby="desktop-heading">
+		<section class="section" id="desktop" aria-labelledby="desktop-heading">
 			<div class="container">
 				<h2 id="desktop-heading">Desktop environments</h2>
 				<div class="prose section-intro">
@@ -387,7 +386,7 @@
 				</div>
 
 				<div class="desktop-envs">
-					<article class="desktop-card reveal reveal-delay-1" aria-labelledby="cosmic-heading">
+					<article class="desktop-card" aria-labelledby="cosmic-heading">
 						<h3 id="cosmic-heading">COSMIC</h3>
 						<p>The default one a modern Wayland desktop with tiling and floating windows settings all in one app app launcher customizable panel and dock plus PipeWire audio and NetworkManager</p>
 						<div class="desktop-meta">
@@ -395,7 +394,7 @@
 							<span class="install-hint">spk install cosmic</span>
 						</div>
 					</article>
-					<article class="desktop-card reveal reveal-delay-2" aria-labelledby="hyprland-heading">
+					<article class="desktop-card" aria-labelledby="hyprland-heading">
 						<h3 id="hyprland-heading">Hyprland</h3>
 						<p>A dynamic tiling Wayland compositor with lots of eye candy and smart window management</p>
 						<div class="desktop-meta">
@@ -406,7 +405,7 @@
 							<strong>Rice option in the installer:</strong> when you install from the Silen ISO you can pick Hyprland <strong>with</strong> or <strong>without</strong> a rice (meaning pre-made dotfiles and theme)
 						</div>
 					</article>
-					<article class="desktop-card reveal reveal-delay-3" aria-labelledby="niri-heading">
+					<article class="desktop-card" aria-labelledby="niri-heading">
 						<h3 id="niri-heading">Niri</h3>
 						<p>A scrollable tiling Wayland compositor built around productivity and a nice smooth workflow</p>
 						<div class="desktop-meta">
@@ -414,7 +413,7 @@
 							<span class="install-hint">spk install niri</span>
 						</div>
 					</article>
-					<article class="desktop-card reveal reveal-delay-4" aria-labelledby="swayfx-heading">
+					<article class="desktop-card" aria-labelledby="swayfx-heading">
 						<h3 id="swayfx-heading">SwayFX</h3>
 						<p>Basically Sway with extra effects and animations same tiling behavior underneath</p>
 						<div class="desktop-meta">
@@ -422,9 +421,9 @@
 							<span class="install-hint">spk install swayfx</span>
 						</div>
 					</article>
-					<article class="desktop-card reveal reveal-delay-5" aria-labelledby="umbriel-heading">
+					<article class="desktop-card" aria-labelledby="umbriel-heading">
 						<h3 id="umbriel-heading">Umbriel</h3>
-						<p>Our own Wayland compositor for Silen still in development</p>
+						<p>A Wayland compositor similar to Noctalia's Umbriel (not ours), still in development</p>
 						<div class="desktop-meta">
 							<span class="status-chip in-progress" title="In progress">In progress</span>
 							<span class="install-hint">spk install umbriel</span>
@@ -432,7 +431,7 @@
 					</article>
 				</div>
 
-				<div class="terminal reveal reveal-delay-1" style="margin-top:26px;">
+				<div class="terminal" style="margin-top:26px;">
 					<code>sudo spk sync
 sudo spk install hyprland
 # or:
@@ -445,7 +444,7 @@ sudo spk install hyprland
 		</section>
 
 		<!-- Community -->
-		<section class="section reveal reveal-delay-3" id="community" aria-labelledby="community-heading">
+		<section class="section" id="community" aria-labelledby="community-heading">
 			<div class="container">
 				<h2 id="community-heading">Community</h2>
 				<div class="prose section-intro">
@@ -497,19 +496,6 @@ sudo spk install hyprland
 		(() => {
 			'use strict';
 			const REDUCED = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)').matches : false;
-
-			// Scroll reveal
-			const observerOptions = { threshold: 0.12, rootMargin: '0px 0px -80px 0px' };
-			const observer = new IntersectionObserver((entries) => {
-				entries.forEach((entry) => {
-					if (entry.isIntersecting) {
-						entry.target.classList.add('revealed');
-						observer.unobserve(entry.target);
-					}
-				});
-			}, observerOptions);
-
-			document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
 			// Existing nav/scroll logic
 			const root = document.documentElement;
