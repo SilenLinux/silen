@@ -3,50 +3,39 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Silen Linux community - code releases Discord and development">
-	<meta name="theme-color" content="#0b0c0f">
+	<meta name="description" content="Get involved with Silen Linux: GitHub source, package recipes, SPK, release artifacts, issue reporting, hardware testing and the community Discord.">
+	<meta name="theme-color" content="#0b0a0d">
 	<meta name="color-scheme" content="dark">
-	<link rel="icon" type="image/png" sizes="16x16" href="assets/silen-icon-16.png?v=2">
-	<link rel="icon" type="image/png" sizes="32x32" href="assets/silen-icon-32.png?v=2">
-	<link rel="icon" type="image/png" sizes="96x96" href="assets/silen-icon-96.png?v=2">
-	<link rel="apple-touch-icon" sizes="180x180" href="assets/silen-icon-180.png?v=2">
-	<link rel="manifest" href="manifest.json?v=2">
+	<link rel="icon" type="image/png" sizes="16x16" href="assets/silen-icon-16.png?v=3">
+	<link rel="icon" type="image/png" sizes="32x32" href="assets/silen-icon-32.png?v=3">
+	<link rel="icon" type="image/png" sizes="96x96" href="assets/silen-icon-96.png?v=3">
+	<link rel="apple-touch-icon" sizes="180x180" href="assets/silen-icon-180.png?v=3">
+	<link rel="manifest" href="manifest.json?v=3">
 	<title>Community - Silen Linux</title>
+	<link rel="canonical" href="https://silenlinux.org/community.html">
 	<meta property="og:title" content="Community - Silen Linux">
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="https://silenlinux.org/community.html">
-	<meta property="og:description" content="Silen Linux community">
-	<meta property="og:image" content="https://silenlinux.org/assets/silen-preview.png?v=2">
+	<meta property="og:description" content="Get involved with Silen Linux: GitHub source, package recipes, SPK, release artifacts, issue reporting, hardware testing and the community Discord.">
+	<meta property="og:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
 	<meta property="og:image:alt" content="Silen Linux preview card with the pulsar logo and site summary">
 	<meta property="og:site_name" content="Silen Linux">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="Community - Silen Linux">
-	<meta name="twitter:description" content="Silen Linux community">
-	<meta name="twitter:image" content="https://silenlinux.org/assets/silen-preview.png?v=2">
+	<meta name="twitter:description" content="Get involved with Silen Linux: GitHub source, package recipes, SPK, release artifacts, issue reporting, hardware testing and the community Discord.">
+	<meta name="twitter:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
 	<meta name="twitter:image:alt" content="Silen Linux preview card with the pulsar logo and site summary">
-	<link rel="stylesheet" href="css/style.css?v=2">
+	<link rel="stylesheet" href="css/style.css?v=3">
 	<noscript>
 		<style>
-			.intro { display: none !important; }
-			@media (max-width: 860px) {
-				html { scroll-padding-top: 0; }
-				.site-header { position: static; height: auto; }
-				.nav-inner { flex-wrap: wrap; gap: 12px; padding-block: 12px; }
+			@media (max-width: 1060px) {
+				.site-header { position: static; }
+				.header-inner { height: auto; min-height: var(--header-h); flex-wrap: wrap; gap: 0.5rem 1.5rem; padding-block: 0.65rem; }
 				.nav-toggle { display: none; }
-				.nav-links {
-					display: flex;
-					position: static;
-					flex-direction: row;
-					flex-wrap: wrap;
-					gap: 4px 18px;
-					max-height: none;
-					padding: 0;
-					border: 0;
-					overflow: visible;
-				}
-				.nav-links a { height: auto; padding: 4px 0; border: 0; font-size: 13px; }
+				.primary-nav { position: static; display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; width: 100%; max-height: none; padding: 0; border-bottom: 0; overflow: visible; }
+				.primary-nav a { padding: 0.35rem 0; border-bottom: 0; font-family: var(--font-body); font-size: 0.82rem; }
 			}
 		</style>
 	</noscript>
@@ -54,63 +43,204 @@
 <body>
 	<a class="skip-link" href="#main">Skip to content</a>
 
-
 	<header class="site-header" id="nav">
-		<div class="nav-inner">
+		<div class="header-inner">
 			<a class="brand" href="index.html" aria-label="Silen Linux home">
-				<img src="assets/silen-icon-96.png?v=2" alt="" width="40" height="40">
-				<span>Silen Linux</span>
+				<img src="assets/silen-icon-96.png?v=3" alt="" width="28" height="28">
+				<span><span class="brand-name">Silen Linux</span><span class="brand-tag">Independent Linux</span></span>
 			</a>
 			<button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
 				<span class="nav-toggle-line"></span>
 				<span class="nav-toggle-line"></span>
 			</button>
-			<nav class="nav-links" id="nav-links" aria-label="Primary">
-				<a href="about.html">About</a>
-				<a href="event-horizon.html">Event Horizon</a>
+			<nav class="primary-nav" id="nav-links" aria-label="Primary">
+				<a href="index.html">Home</a>
 				<a href="download.html">Downloads</a>
 				<a href="packages/">Packages</a>
-				<a href="community.html" class="is-active" aria-current="page">Community</a>
-				<a href="search.html">Search</a>
+				<a href="desktop.html">Desktops</a>
+				<a href="about.html">About</a>
+				<a href="docs.html">Documentation</a>
+				<a href="community.html" aria-current="page">Community</a>
 			</nav>
 		</div>
 	</header>
 
 	<main id="main">
-		<section class="section" aria-labelledby="community-heading">
-			<div class="container">
-				<h2 id="community-heading">Community</h2>
-				<div class="prose section-intro">
-					<p>Silen is a small project run by Avren with help from <a href="https://github.com/pb9e" target="_blank" rel="noopener">pb9e</a> and the <a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">source code</a> and <a href="https://github.com/SilenLinux/SilenLinux/releases" target="_blank" rel="noopener">releases</a> live on GitHub so if you need a hand or found a bug just open an issue or come ask on <a href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Discord</a></p>
-					<p>Issues PRs and discussions are always welcome</p>
+		<section class="page-head" aria-labelledby="community-title">
+			<div class="wrap">
+				<p class="eyebrow">Community / Get involved</p>
+				<h1 id="community-title">Community</h1>
+				<p class="lead">Silen is a small open project. Source code, package recipes and SPK are on GitHub, releases are published there, and questions or bug reports are welcome on Discord.</p>
+				<div class="page-head__meta">
+					<span>Issues and pull requests</span>
+					<span>Discord</span>
+					<span>Public releases</span>
+					<span>Hardware reports welcome</span>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="where" aria-labelledby="where-heading">
+			<div class="wrap community-grid">
+				<div>
+					<p class="eyebrow">Where to find us</p>
+					<h2 id="where-heading">Open source, small team.</h2>
+					<div class="prose mt-md">
+						<p>Silen is maintained by Avren, with website redesign work and contributions from <a href="https://github.com/pb9e" target="_blank" rel="noopener">pb9e</a>. The project does not have a company or support contract behind it; development happens in the open on GitHub.</p>
+						<p>For bugs, include the Silen version, hardware details and relevant logs, but remove network names, addresses, serial numbers and passwords first. Hardware test reports are especially useful while physical GPU, Wi-Fi and Secure Boot work is still pending.</p>
+					</div>
+					<div class="btn-row">
+						<a class="btn btn--primary" href="https://github.com/SilenLinux/SilenLinux/issues" target="_blank" rel="noopener">Open an issue</a>
+						<a class="btn" href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Join Discord</a>
+					</div>
+				</div>
+				<div class="repo-list" aria-label="Project links">
+					<a class="repo-row" href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">
+						<span class="repo-row__name">GitHub source</span>
+						<span class="repo-row__desc">Distribution source, build system, installer and release tags.</span>
+						<span class="arrow-link">Open <span aria-hidden="true">&rarr;</span></span>
+					</a>
+					<a class="repo-row" href="https://github.com/SilenLinux/packages" target="_blank" rel="noopener">
+						<span class="repo-row__name">Packages</span>
+						<span class="repo-row__desc">SPKBUILD recipes, desktop configurations and repository publication.</span>
+						<span class="arrow-link">Open <span aria-hidden="true">&rarr;</span></span>
+					</a>
+					<a class="repo-row" href="https://github.com/SilenLinux/spk" target="_blank" rel="noopener">
+						<span class="repo-row__name">SPK</span>
+						<span class="repo-row__desc">Package manager source, archive format and release tooling.</span>
+						<span class="arrow-link">Open <span aria-hidden="true">&rarr;</span></span>
+					</a>
+					<a class="repo-row" href="https://github.com/SilenLinux/SilenLinux/releases" target="_blank" rel="noopener">
+						<span class="repo-row__name">Releases</span>
+						<span class="repo-row__desc">Event Horizon 2.0 ISOs, checksums and previous releases.</span>
+						<span class="arrow-link">Open <span aria-hidden="true">&rarr;</span></span>
+					</a>
+					<a class="repo-row" href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">
+						<span class="repo-row__name">Discord</span>
+						<span class="repo-row__desc">Ask questions, discuss development and share test results.</span>
+						<span class="arrow-link">Join <span aria-hidden="true">&rarr;</span></span>
+					</a>
+				</div>
+			</div>
+		</section>
+
+		<section class="section section--soft" id="contribute" aria-labelledby="contribute-heading">
+			<div class="wrap">
+				<div class="section-head">
+					<div>
+						<p class="eyebrow">Contributing</p>
+						<h2 id="contribute-heading">Useful ways to help.</h2>
+					</div>
+					<div class="section-head__body prose">
+						<p>You do not need to be a distribution developer to make a useful contribution. Clear reports and focused pull requests help a small project a lot.</p>
+					</div>
+				</div>
+				<div class="ledger">
+					<div class="ledger__row">
+						<div class="ledger__num">01</div>
+						<h3 class="ledger__title">Report issues</h3>
+						<p class="ledger__body">Open an issue on the SilenLinux repository with steps to reproduce, expected and actual behavior, and the relevant logs. Say whether you are on a live session or an installed system.</p>
+					</div>
+					<div class="ledger__row">
+						<div class="ledger__num">02</div>
+						<h3 class="ledger__title">Test hardware</h3>
+						<p class="ledger__body">Reports from real GPUs, Wi-Fi adapters and UEFI firmware are useful because physical hardware testing is still pending. Share the image profile, kernel and driver details from the documentation's hardware checks.</p>
+					</div>
+					<div class="ledger__row">
+						<div class="ledger__num">03</div>
+						<h3 class="ledger__title">Send pull requests</h3>
+						<p class="ledger__body">Fixes and improvements to the distribution, packages recipes, SPK or this website are welcome on GitHub. Keep changes focused and explain what was tested.</p>
+					</div>
+					<div class="ledger__row">
+						<div class="ledger__num">04</div>
+						<h3 class="ledger__title">Try unreleased desktops carefully</h3>
+						<p class="ledger__body">Development editions for Hyprland, Niri and Umbriel-Noctalia are not public downloads. Follow the <a class="text-link" href="afterglow.html">Afterglow page</a> for status instead of treating test artifacts as releases.</p>
+					</div>
+				</div>
+				<div class="doc-links">
+					<a href="https://github.com/SilenLinux/SilenLinux/issues" target="_blank" rel="noopener">
+						<strong>Issues</strong>
+						<span>Report bugs and hardware results.</span>
+					</a>
+					<a href="https://github.com/SilenLinux/SilenLinux/pulls" target="_blank" rel="noopener">
+						<strong>Pull requests</strong>
+						<span>Contribute fixes to the distribution.</span>
+					</a>
+					<a href="docs.html#build">
+						<strong>Build guide</strong>
+						<span>Build images and test locally.</span>
+					</a>
+					<a href="about.html#contributors">
+						<strong>Contributors</strong>
+						<span>Who works on the project.</span>
+					</a>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="conduct" aria-labelledby="conduct-heading">
+			<div class="wrap split">
+				<div>
+					<p class="eyebrow">Good reports</p>
+					<h2 id="conduct-heading">Keep it specific and safe.</h2>
+				</div>
+				<div class="prose">
+					<p>Keep discussion focused on the technical problem. Include the image name, whether it is a live session or installed system, and the commands or logs that show the issue. For installer problems, mention the disk layout and whether UEFI boot worked.</p>
+					<p>Do not paste passwords, Wi-Fi names, IP addresses, serial numbers or other private system data into public issues or chat. If a log contains them, remove those lines before sharing.</p>
+					<p>Keep collaboration respectful and focused on the problem being solved.</p>
 				</div>
 			</div>
 		</section>
 	</main>
 
 	<footer class="site-footer" id="footer">
-		<div class="container footer-inner">
+		<div class="wrap footer-grid">
 			<div class="footer-brand">
-				<a class="brand brand-footer" href="index.html" aria-label="Silen Linux home">
-					<img src="assets/silen-icon-96.png?v=2" alt="" width="28" height="28">
-					<span>Silen Linux</span>
+				<a class="brand" href="index.html" aria-label="Silen Linux home">
+					<img src="assets/silen-icon-96.png?v=3" alt="" width="28" height="28">
+					<span><span class="brand-name">Silen Linux</span><span class="brand-tag">Independent Linux</span></span>
 				</a>
-				<p class="footer-slogan">Reliable by default powerful when you want it</p>
+				<p class="footer-slogan">Reliable by default. Powerful when you want it.</p>
 			</div>
-			<nav class="footer-nav" aria-label="Footer">
-				<a href="about.html">About</a>
+			<div>
+				<h2 class="footer-heading">Project</h2>
+				<ul class="footer-list">
+					<li><a href="about.html">About</a></li>
+					<li><a href="desktop.html">Desktops</a></li>
+					<li><a href="afterglow.html">Afterglow 2.5</a></li>
+					<li><a href="docs.html">Documentation</a></li>
+				</ul>
+			</div>
+			<div>
+				<h2 class="footer-heading">Software</h2>
+				<ul class="footer-list">
+					<li><a href="download.html">Downloads</a></li>
+					<li><a href="packages/">Packages</a></li>
+					<li><a href="docs.html#spk">SPK commands</a></li>
+					<li><a href="search/">Web search</a></li>
+				</ul>
+			</div>
+			<div>
+				<h2 class="footer-heading">Community</h2>
+				<ul class="footer-list">
+					<li><a href="community.html">Community</a></li>
+					<li><a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">GitHub</a></li>
+					<li><a href="https://github.com/SilenLinux/packages" target="_blank" rel="noopener">Package recipes</a></li>
+					<li><a href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Discord</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="wrap footer-bottom">
+			<p>&copy; Silen Linux</p>
+			<nav aria-label="Footer">
 				<a href="download.html">Downloads</a>
 				<a href="packages/">Packages</a>
-				<a href="search.html">Search</a>
-				<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">GitHub</a>
-				<a href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Discord</a>
+				<a href="docs.html">Documentation</a>
+				<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">Source</a>
 			</nav>
-		</div>
-		<div class="container footer-meta">
-			<p>&copy; Silen Linux</p>
 		</div>
 	</footer>
 
-	<script src="js/main.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>

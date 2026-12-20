@@ -13,6 +13,7 @@
 		records: [],
 		filtered: [],
 		details: {},
+		error: ''
 	};
 
 	const els = {};
@@ -39,6 +40,8 @@
 		els.fileMeta = id('pkg-file-meta');
 		els.fileList = id('pkg-file-list');
 		els.fileEmpty = id('pkg-file-empty');
+		els.fileSection = id('pkg-file-section');
+		els.browseSection = id('pkg-browse-section');
 	}
 
 	function esc(html) {
@@ -51,57 +54,94 @@
 		const params = new URLSearchParams(window.location.search);
 		const name = params.get('name');
 		const branch = params.get('branch');
+		const query = params.get('q');
 		if (branch && ['main', 'testing', 'experimental'].includes(branch)) {
 			state.branch = branch;
 			if (els.branch) els.branch.value = branch;
+		}
+		if (query && els.search) {
+			state.query = query;
+			els.search.value = query;
+			if (els.clear) els.clear.hidden = false;
 		}
 		return name;
 	}
 
 	function syncMeta(sync) {
-		if (!sync) return;
+		if (!sync || !sync.branches) return;
 		const b = sync.branches[state.branch];
-		if (els.count) els.count.textContent = b ? b.count : '?';
+		if (els.count) els.count.textContent = b && b.count != null ? b.count : (state.records.length || 0);
 		if (els.synced && sync.last_sync) {
-			els.synced.textContent = 'Synced ' + new Date(sync.last_sync).toUTCString();
-		}
-		if (b && !b.available) {
-			els.status.textContent = 'Branch unavailable: ' + (b.error || 'unknown');
-			els.status.className = 'packages-status error';
-		} else if (els.status) {
-			els.status.textContent = '';
+			const date = new Date(sync.last_sync);
+			els.synced.textContent = 'Index synced ' + (Number.isNaN(date.getTime()) ? sync.last_sync : date.toUTCString());
 		}
 	}
 
+	let descriptions = null;
+	async function loadDescriptions() {
+		if (descriptions) return descriptions;
+		try {
+			const res = await fetch(`${BASE}/search/packages.json`);
+			if (!res.ok) throw new Error('search index unavailable');
+			const rows = await res.json();
+			const map = {};
+			for (const row of rows) {
+				if (row && row.name && row.description) map[row.branch + ':' + row.name] = row.description;
+			}
+			descriptions = map;
+		} catch (error) {
+			descriptions = {};
+		}
+		return descriptions;
+	}
+
 	async function loadBranch() {
-		if (els.status) { els.status.textContent = 'Loading&#8230;'; els.status.className = 'packages-status'; }
+		if (els.status) { els.status.textContent = 'Loading...'; els.status.className = 'packages-status'; }
+		state.error = '';
 		let sync = null;
 		try {
-			const [idxRes, syncRes] = await Promise.all([
-				fetch(`${BASE}/${state.branch}/index.json`),
-				fetch(`${BASE}/sync.json`)
-			]);
-			if (!idxRes.ok) throw new Error('index unavailable');
-			const index = await idxRes.json();
-			state.records = index.packages || [];
+			const syncRes = await fetch(`${BASE}/sync.json`);
 			if (syncRes.ok) sync = await syncRes.json();
+			const branchInfo = sync && sync.branches ? sync.branches[state.branch] : null;
+			if (branchInfo && branchInfo.available === false) {
+				throw new Error(branchInfo.error || 'branch unavailable');
+			}
+			const [idxRes, descMap] = await Promise.all([
+				fetch(`${BASE}/${state.branch}/index.json`),
+				loadDescriptions()
+			]);
+			if (!idxRes.ok) {
+				throw new Error('index unavailable');
+			}
+			const index = await idxRes.json();
+			state.records = (index.packages || []).map((rec) => ({
+				...rec,
+				description: (descMap && descMap[state.branch + ':' + rec.name]) || rec.description || ''
+			}));
 		} catch (error) {
+			state.records = [];
+			state.error = error && error.message ? error.message : 'Unable to load package index.';
 			if (els.status) {
-				els.status.textContent = 'Unable to load package index.';
+				const unavailable = sync && sync.branches && sync.branches[state.branch] && !sync.branches[state.branch].available;
+				els.status.textContent = unavailable
+					? 'Branch unavailable: ' + state.error
+					: 'Unable to load package index.';
 				els.status.className = 'packages-status error';
+				if (sync) syncMeta(sync);
 			}
 			render();
 			return;
 		}
 		state.page = 1;
 		syncMeta(sync);
+		if (els.status) { els.status.textContent = ''; els.status.className = 'packages-status'; }
 		render();
 	}
 
 	function matchQuery(rec) {
 		const q = state.query;
 		if (!q) return true;
-		const hay = (rec.name + ' ' + (rec.version || '') + ' ' + (rec.depends || []).join(' ')).toLowerCase();
+		const hay = (rec.name + ' ' + (rec.version || '') + ' ' + (rec.description || '') + ' ' + (rec.depends || []).join(' ')).toLowerCase();
 		const ql = q.toLowerCase();
 		return hay.includes(ql);
 	}
@@ -117,6 +157,15 @@
 	}
 
 	function render() {
+		if (state.error) {
+			if (els.list) els.list.innerHTML = '';
+			if (els.empty) els.empty.hidden = true;
+			if (els.pagination) els.pagination.hidden = true;
+			if (els.count) els.count.textContent = '0';
+			updateSortButtons();
+			return;
+		}
+
 		const filtered = state.records.filter(matchQuery);
 		state.filtered = filtered;
 		const sorted = sortRecords(filtered);
@@ -167,6 +216,7 @@
 			a.href = '#';
 			a.textContent = label;
 			a.className = p === state.page ? 'packages-page-current' : '';
+			if (p === state.page) a.setAttribute('aria-current', 'page');
 			a.addEventListener('click', (e) => {
 				e.preventDefault();
 				if (p !== state.page) { state.page = p; render(); }
@@ -175,9 +225,19 @@
 		};
 		show(1, 'First');
 		const lo = Math.max(1, state.page - 2), hi = Math.min(pages, state.page + 2);
-		if (lo > 1) { const d = document.createElement('span'); d.textContent = '&#8230;'; d.style.padding='0 8px'; d.style.color='var(--muted)'; d.style.fontSize='13px'; els.pagination.appendChild(d); }
+		if (lo > 1) {
+			const d = document.createElement('span');
+			d.textContent = '...';
+			d.className = 'packages-ellipsis';
+			els.pagination.appendChild(d);
+		}
 		for (let p = lo; p <= hi; p++) show(p, String(p));
-		if (hi < pages) { const d = document.createElement('span'); d.textContent = '&#8230;'; d.style.padding='0 8px'; d.style.color='var(--muted)'; d.style.fontSize='13px'; els.pagination.appendChild(d); }
+		if (hi < pages) {
+			const d = document.createElement('span');
+			d.textContent = '...';
+			d.className = 'packages-ellipsis';
+			els.pagination.appendChild(d);
+		}
 		show(pages, 'Last');
 	}
 
@@ -186,13 +246,21 @@
 		for (const btn of els.sort.querySelectorAll('.packages-sort-btn')) {
 			const active = btn.dataset.sort === state.sort && btn.dataset.dir === state.dir;
 			btn.classList.toggle('is-active', active);
-			btn.querySelector('.packages-sort-arrow').textContent =
-				active ? (state.dir === 'asc' ? '&#9660;' : '&#9654;') : '&#9654;';
+			btn.setAttribute('aria-pressed', String(active));
+			const arrow = btn.querySelector('.packages-sort-arrow');
+			if (arrow) arrow.textContent = active ? (state.dir === 'asc' ? '▼' : '▶') : '▶';
 		}
+	}
+
+	function setDetailMode(open) {
+		document.body.classList.toggle('pkg-detail-open', open);
+		if (els.browseSection) els.browseSection.hidden = open;
+		if (els.fileSection) els.fileSection.hidden = open;
 	}
 
 	async function loadDetail(name) {
 		if (!els.detailContent) return;
+		setDetailMode(true);
 		els.detailSection.hidden = false;
 		els.detailInner.hidden = false;
 		els.detailContent.hidden = true;
@@ -201,11 +269,16 @@
 		window.scrollTo({ top: 0, behavior: 'smooth' });
 
 		try {
-			const res = await fetch(`${BASE}/${state.branch}/${name}.json`);
+			const res = await fetch(`${BASE}/${state.branch}/${encodeURIComponent(name)}.json`);
 			if (!res.ok) throw new Error('package not found');
 			const d = await res.json();
 			state.details[name] = d;
 			renderDetail(d);
+			const params = new URLSearchParams(window.location.search);
+			params.set('name', d.name || name);
+			params.set('branch', state.branch);
+			params.delete('q');
+			window.history.replaceState(null, '', '?' + params.toString());
 		} catch (error) {
 			els.detailLoading.hidden = true;
 			els.detailError.hidden = false;
@@ -214,7 +287,7 @@
 	}
 
 	function formatSize(bytes) {
-		if (bytes == null || bytes <= 0) return '—';
+		if (bytes == null || bytes <= 0) return 'Not available';
 		const units = ['B', 'kB', 'MB', 'GB'];
 		let i = 0, v = bytes;
 		while (v >= 1024 && i < units.length - 1) { v /= 1024; i++; }
@@ -225,54 +298,86 @@
 		return `<a class="packages-dep-link" href="?name=${esc(text)}&branch=${esc(state.branch)}">${esc(text)}</a>`;
 	}
 
+	function copyCommand(text, button) {
+		const done = (label, ok) => {
+			button.textContent = label;
+			button.classList.add(ok ? 'copied' : 'error');
+			window.setTimeout(() => {
+				button.textContent = 'Copy';
+				button.classList.remove('copied', 'error');
+			}, 1600);
+		};
+		const fallback = () => {
+			const area = document.createElement('textarea');
+			area.value = text;
+			area.setAttribute('readonly', '');
+			area.style.position = 'fixed';
+			area.style.opacity = '0';
+			document.body.appendChild(area);
+			area.select();
+			let ok = false;
+			try { ok = document.execCommand('copy'); } catch (error) { ok = false; }
+			area.remove();
+			done(ok ? 'Copied' : 'Copy failed', ok);
+		};
+		if (navigator.clipboard && window.isSecureContext) {
+			navigator.clipboard.writeText(text).then(() => done('Copied', true)).catch(fallback);
+		} else {
+			fallback();
+		}
+	}
+
 	function renderDetail(d) {
 		if (!els.detailContent) return;
 		els.detailLoading.hidden = true;
 		els.detailContent.hidden = false;
 
-		const depends = (d.depends || []).map(depLink).join(', ') || '—';
+		const depends = (d.depends || []).map(depLink).join(', ') || 'None';
 		const buildDepends = (d.build_depends || []).map(depLink).join(', ') || 'None';
-		const reverse = (d.reverse_depends || []).map(depLink).join(', ') || '—';
+		const reverse = (d.reverse_depends || []).map(depLink).join(', ') || 'None';
 
 		let html = `
-			<h2 class="packages-detail-title">${esc(d.name)}</h2>
-			<p class="packages-detail-sub">${esc(d.version)}-${esc(d.release)} &bull; ${esc(d.arch)} &bull; ${esc(d.branch)}</p>
-
-			<div class="packages-detail-meta">
-				<span>${esc(d.arch)}</span>
-				<span>${esc(d.branch)}</span>
-				<span>${d.license ? esc(d.license) : '—'}</span>
-				${d.download_size ? `<span>Download ${formatSize(d.download_size)}</span>` : ''}
-				${d.installed_size ? `<span>Installed ${formatSize(d.installed_size)}</span>` : ''}
-				${d.file_count ? `<span>${d.file_count} files</span>` : ''}
+			<div class="packages-detail-head">
+				<p class="eyebrow">Package detail / ${esc(d.branch || state.branch)}</p>
+				<h2 class="packages-detail-title">${esc(d.name)}</h2>
+				<p class="packages-detail-sub">${esc(d.version)}-${esc(d.release)} &middot; ${esc(d.arch)} &middot; ${esc(d.branch || state.branch)}</p>
+				${d.description ? `<p class="packages-detail-desc">${esc(d.description)}</p>` : ''}
+				<div class="packages-detail-meta">
+					<span>${esc(d.arch)}</span>
+					<span>${esc(d.branch || state.branch)}</span>
+					${d.license ? `<span>${esc(d.license)}</span>` : ''}
+					${d.download_size ? `<span>Download ${formatSize(d.download_size)}</span>` : ''}
+					${d.installed_size ? `<span>Installed ${formatSize(d.installed_size)}</span>` : ''}
+					${d.file_count ? `<span>${esc(d.file_count)} files</span>` : ''}
+				</div>
 			</div>
 
-			${d.description ? `<p class="packages-detail-spec"><strong>Description.</strong> ${esc(d.description)}</p>` : ''}
-			${d.license ? `<p class="packages-detail-spec"><strong>License.</strong> ${esc(d.license)}</p>` : ''}
-			${d.upstream_url ? `<p class="packages-detail-spec"><strong>Upstream.</strong> <a href="${esc(d.upstream_url)}" target="_blank" rel="noopener">${esc(d.upstream_url)}</a></p>` : ''}
-			${d.recipe_url ? `<p class="packages-detail-spec"><strong>Recipe.</strong> <a href="${esc(d.recipe_url)}" target="_blank" rel="noopener">SPKBUILD on GitHub</a></p>` : ''}
-			${d.url ? `<p class="packages-detail-spec"><strong>Package archive.</strong> <a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.filename)}</a> <span style="color:var(--faint);">(${esc(d.sha256)})</span></p>` : ''}
-			${d.sha256 ? `<p class="packages-detail-spec"><strong>SHA-256.</strong> <code>${esc(d.sha256)}</code></p>` : ''}
-		`;
-
-		const depsSection = `
-			<div class="packages-detail-spec">
-				<h3>Dependencies</h3>
-				<p>${depends}</p>
-				<h3>Build dependencies</h3>
-				<p>${buildDepends}</p>
-				<h3>Required by</h3>
-				<p>${reverse}</p>
-			</div>
-		`;
-		html += depsSection;
-
-		html += `
-			<div class="packages-install">
-				<p class="packages-detail-spec"><strong>Install.</strong></p>
-				<div class="packages-cmd">
-					<code>sudo spk get ${esc(d.name)}</code>
-					<button class="packages-copy" id="pkg-copy" type="button" aria-label="Copy install command">Copy</button>
+			<div class="packages-detail-grid">
+				<div class="packages-detail-column">
+					<div class="packages-detail-spec">
+						<h3>Dependencies</h3>
+						<p>${depends}</p>
+						<h3>Build dependencies</h3>
+						<p>${buildDepends}</p>
+						<h3>Required by</h3>
+						<p>${reverse}</p>
+					</div>
+				</div>
+				<div class="packages-detail-column">
+					<dl class="spec-table packages-detail-facts">
+						${d.license ? `<div class="spec-table__row"><dt>License</dt><dd>${esc(d.license)}</dd></div>` : ''}
+						${d.upstream_url ? `<div class="spec-table__row"><dt>Upstream</dt><dd><a href="${esc(d.upstream_url)}" target="_blank" rel="noopener">${esc(d.upstream_url)}</a></dd></div>` : ''}
+						${d.recipe_url ? `<div class="spec-table__row"><dt>Recipe</dt><dd><a href="${esc(d.recipe_url)}" target="_blank" rel="noopener">SPKBUILD on GitHub</a></dd></div>` : ''}
+						${d.url ? `<div class="spec-table__row"><dt>Archive</dt><dd><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.filename)}</a></dd></div>` : ''}
+						${d.sha256 ? `<div class="spec-table__row"><dt>SHA-256</dt><dd><code>${esc(d.sha256)}</code></dd></div>` : ''}
+					</dl>
+					<div class="packages-install">
+						<p class="packages-detail-spec"><strong>Install on Silen</strong></p>
+						<div class="packages-cmd">
+							<code>sudo spk get ${esc(d.name)}</code>
+							<button class="packages-copy" id="pkg-copy" type="button" aria-label="Copy install command">Copy</button>
+						</div>
+					</div>
 				</div>
 			</div>
 		`;
@@ -281,17 +386,9 @@
 
 		const copyBtn = id('pkg-copy');
 		if (copyBtn) {
-			copyBtn.addEventListener('click', () => {
-				const cmd = `sudo spk get ${d.name}`;
-				navigator.clipboard.writeText(cmd).then(() => {
-					copyBtn.textContent = 'Copied';
-					copyBtn.classList.add('copied');
-					setTimeout(() => { copyBtn.textContent = 'Copy'; copyBtn.classList.remove('copied'); }, 1600);
-				});
-			});
+			copyBtn.addEventListener('click', () => copyCommand(`sudo spk get ${d.name}`, copyBtn));
 		}
 
-		// wire dependency links
 		els.detailContent.querySelectorAll('.packages-dep-link').forEach((a) => {
 			a.addEventListener('click', (e) => {
 				e.preventDefault();
@@ -302,6 +399,7 @@
 	}
 
 	function showDetail() {
+		setDetailMode(false);
 		if (els.detailSection) els.detailSection.hidden = true;
 	}
 
@@ -310,9 +408,12 @@
 			els.branch.addEventListener('change', () => {
 				state.branch = els.branch.value;
 				state.page = 1;
+				state.records = [];
+				if (els.status) { els.status.textContent = ''; els.status.className = 'packages-status'; }
 				const params = new URLSearchParams(window.location.search);
 				params.set('branch', state.branch);
 				params.delete('name');
+				params.delete('q');
 				window.history.replaceState(null, '', '?' + params.toString());
 				loadBranch();
 			});
@@ -322,6 +423,12 @@
 				state.query = els.search.value.trim();
 				if (els.clear) els.clear.hidden = state.query.length === 0;
 				state.page = 1;
+				const params = new URLSearchParams(window.location.search);
+				if (state.query) params.set('q', state.query);
+				else params.delete('q');
+				params.delete('name');
+				window.history.replaceState(null, '', params.toString() ? '?' + params.toString() : window.location.pathname);
+				if (!state.records.length && !state.error) return;
 				render();
 			});
 		}
@@ -331,6 +438,10 @@
 				state.query = '';
 				els.clear.hidden = true;
 				state.page = 1;
+				const params = new URLSearchParams(window.location.search);
+				params.delete('q');
+				params.delete('name');
+				window.history.replaceState(null, '', params.toString() ? '?' + params.toString() : window.location.pathname);
 				render();
 				els.search.focus();
 			});
@@ -348,11 +459,11 @@
 		}
 		if (els.back) {
 			els.back.addEventListener('click', () => {
-				els.detailSection.hidden = true;
+				showDetail();
 				const params = new URLSearchParams(window.location.search);
 				params.delete('name');
-				window.history.replaceState(null, '', '?' + params.toString());
-				showDetail();
+				window.history.replaceState(null, '', params.toString() ? '?' + params.toString() : window.location.pathname);
+				if (!state.records.length && !state.error) loadBranch();
 			});
 		}
 	}
@@ -391,19 +502,26 @@
 			return;
 		}
 		const index = await loadFileIndex();
+		const hasIndex = index && Object.keys(index).length > 0;
 		const matches = [];
-		for (const [path, pkgs] of Object.entries(index)) {
-			if (path.toLowerCase().includes(q)) {
-				for (const pkg of pkgs) {
-					matches.push({ path, pkg });
+		if (hasIndex) {
+			for (const [path, pkgs] of Object.entries(index)) {
+				if (path.toLowerCase().includes(q)) {
+					for (const pkg of pkgs) {
+						matches.push({ path, pkg });
+					}
 				}
 			}
 		}
 		matches.sort((a, b) => a.path.localeCompare(b.path) || a.pkg.localeCompare(b.pkg));
-		if (els.fileMeta) els.fileMeta.textContent = matches.length + ' match' + (matches.length === 1 ? '' : 'es');
+		if (els.fileMeta) {
+			els.fileMeta.textContent = hasIndex
+				? matches.length + ' match' + (matches.length === 1 ? '' : 'es')
+				: 'Published file index is empty';
+		}
 		if (els.fileList) {
 			els.fileList.innerHTML = '';
-			els.fileList.hidden = false;
+			els.fileList.hidden = !hasIndex || matches.length === 0;
 			for (const m of matches.slice(0, 200)) {
 				const [branch, name] = m.pkg.split(':');
 				const row = document.createElement('a');
@@ -423,15 +541,19 @@
 				els.fileList.appendChild(row);
 			}
 		}
-		if (els.fileEmpty) els.fileEmpty.hidden = matches.length > 0;
+		if (els.fileEmpty) {
+			els.fileEmpty.hidden = hasIndex && matches.length > 0;
+			if (!hasIndex) {
+				els.fileEmpty.innerHTML = '<p>No published file index is available yet.</p><p class="packages-empty-note">Package names, versions, descriptions and dependencies are searchable above. File manifests are added when the signed repository sync publishes them.</p>';
+			}
+		}
 	}
 
 	initEls();
-	readURL();
+	const initialName = readURL();
 	initListEvents();
 	initFileSearch();
 
-	const initialName = readURL();
 	if (initialName) {
 		loadDetail(initialName);
 	} else {
@@ -442,7 +564,7 @@
 		window.addEventListener('popstate', () => {
 			const name = readURL();
 			if (name) loadDetail(name);
-			else { showDetail(); loadBranch(); }
+			else { showDetail(); if (!state.records.length) loadBranch(); else render(); }
 		});
 	}
 })();

@@ -4,7 +4,7 @@
 const root = document.documentElement;
 const body = document.body;
 const REDUCED = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)').matches : false;
-const MOBILE_NAV_MAX = 860;
+const MOBILE_NAV_MAX = 1060;
 
 const nav = document.getElementById('nav');
 const navToggle = document.getElementById('nav-toggle');
@@ -194,8 +194,56 @@ const navLinks = document.getElementById('nav-links');
 		applyFromUrl();
 	}
 
+
+	function copyText(text) {
+		if (navigator.clipboard && window.isSecureContext) {
+			return navigator.clipboard.writeText(text);
+		}
+		return new Promise((resolve, reject) => {
+			const area = document.createElement('textarea');
+			area.value = text;
+			area.setAttribute('readonly', '');
+			area.style.position = 'fixed';
+			area.style.opacity = '0';
+			document.body.appendChild(area);
+			area.select();
+			try {
+				if (document.execCommand('copy')) resolve();
+				else reject(new Error('copy failed'));
+			} catch (error) {
+				reject(error);
+			} finally {
+				area.remove();
+			}
+		});
+	}
+
+	function initCopyButtons() {
+		document.querySelectorAll('.copy-btn[data-copy]').forEach((button) => {
+			button.addEventListener('click', () => {
+				const value = button.getAttribute('data-copy') || '';
+				if (!value) return;
+				const original = button.textContent;
+				copyText(value)
+					.then(() => {
+						button.textContent = 'Copied';
+						button.classList.add('is-copied');
+						window.setTimeout(() => {
+							button.textContent = original;
+							button.classList.remove('is-copied');
+						}, 1600);
+					})
+					.catch(() => {
+						button.textContent = 'Copy failed';
+						window.setTimeout(() => { button.textContent = original; }, 1600);
+					});
+			});
+		});
+	}
+
 	initNavigation();
 	initScrollSpy();
 	initAnchorScrolling();
 	initIsoHighlight();
+	initCopyButtons();
 })();

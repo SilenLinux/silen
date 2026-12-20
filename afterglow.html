@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Afterglow 2.5 is the next Silen Linux release and is in development. Follow Hyprland, Quickshell, Niri, Umbriel-Noctalia, SPK and installer work. No Afterglow ISO is published yet.">
+	<meta name="theme-color" content="#0b0a0d">
+	<meta name="color-scheme" content="dark">
+	<link rel="icon" type="image/png" sizes="16x16" href="assets/silen-icon-16.png?v=3">
+	<link rel="icon" type="image/png" sizes="32x32" href="assets/silen-icon-32.png?v=3">
+	<link rel="icon" type="image/png" sizes="96x96" href="assets/silen-icon-96.png?v=3">
+	<link rel="apple-touch-icon" sizes="180x180" href="assets/silen-icon-180.png?v=3">
+	<link rel="manifest" href="manifest.json?v=3">
+	<title>Afterglow 2.5 - Silen Linux</title>
+	<link rel="canonical" href="https://silenlinux.org/afterglow.html">
+	<meta property="og:title" content="Afterglow 2.5 - Silen Linux">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://silenlinux.org/afterglow.html">
+	<meta property="og:description" content="Afterglow 2.5 is the next Silen Linux release and is in development. Follow Hyprland, Quickshell, Niri, Umbriel-Noctalia, SPK and installer work. No Afterglow ISO is published yet.">
+	<meta property="og:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Silen Linux preview card with the pulsar logo and site summary">
+	<meta property="og:site_name" content="Silen Linux">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Afterglow 2.5 - Silen Linux">
+	<meta name="twitter:description" content="Afterglow 2.5 is the next Silen Linux release and is in development. Follow Hyprland, Quickshell, Niri, Umbriel-Noctalia, SPK and installer work. No Afterglow ISO is published yet.">
+	<meta name="twitter:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
+	<meta name="twitter:image:alt" content="Silen Linux preview card with the pulsar logo and site summary">
+	<link rel="stylesheet" href="css/style.css?v=3">
+	<noscript>
+		<style>
+			@media (max-width: 1060px) {
+				.site-header { position: static; }
+				.header-inner { height: auto; min-height: var(--header-h); flex-wrap: wrap; gap: 0.5rem 1.5rem; padding-block: 0.65rem; }
+				.nav-toggle { display: none; }
+				.primary-nav { position: static; display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; width: 100%; max-height: none; padding: 0; border-bottom: 0; overflow: visible; }
+				.primary-nav a { padding: 0.35rem 0; border-bottom: 0; font-family: var(--font-body); font-size: 0.82rem; }
+			}
+		</style>
+	</noscript>
+</head>
+<body class="afterglow-page">
+	<a class="skip-link" href="#main">Skip to content</a>
+
+	<header class="site-header" id="nav">
+		<div class="header-inner">
+			<a class="brand" href="index.html" aria-label="Silen Linux home">
+				<img src="assets/silen-icon-96.png?v=3" alt="" width="28" height="28">
+				<span><span class="brand-name">Silen Linux</span><span class="brand-tag">Independent Linux</span></span>
+			</a>
+			<button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
+				<span class="nav-toggle-line"></span>
+				<span class="nav-toggle-line"></span>
+			</button>
+			<nav class="primary-nav" id="nav-links" aria-label="Primary">
+				<a href="index.html">Home</a>
+				<a href="download.html">Downloads</a>
+				<a href="packages/">Packages</a>
+				<a href="desktop.html">Desktops</a>
+				<a href="about.html">About</a>
+				<a href="docs.html">Documentation</a>
+				<a href="community.html">Community</a>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main">
+		<section class="page-head" aria-labelledby="afterglow-title">
+			<div class="wrap">
+				<p class="eyebrow eyebrow--violet">Afterglow / Version 2.5</p>
+				<h1 class="afterglow-title" id="afterglow-title">Afterglow <span>2.5</span></h1>
+				<p class="status status--dev">In development</p>
+				<p class="lead mt-md">Afterglow is the codename for Silen Linux 2.5, the next release after Event Horizon 2.0. It is in development. No public ISO has been published, and everything below describes active work rather than finished release features.</p>
+			</div>
+		</section>
+
+		<section class="wrap" aria-label="Afterglow summary">
+			<dl class="release-meta-row">
+				<div>
+					<dt>Status</dt>
+					<dd>In development <span>No progress percentage is claimed</span></dd>
+				</div>
+				<div>
+					<dt>Public downloads</dt>
+					<dd>Not published <span>Event Horizon 2.0 is current</span></dd>
+				</div>
+				<div>
+					<dt>Release date</dt>
+					<dd>Not announced <span>Details can change</span></dd>
+				</div>
+				<div>
+					<dt>Main work areas</dt>
+					<dd>Desktops <span>Hyprland, Niri, Umbriel-Noctalia, Quickshell</span></dd>
+				</div>
+			</dl>
+		</section>
+
+		<section class="section" id="status" aria-labelledby="status-heading">
+			<div class="wrap split">
+				<div>
+					<p class="eyebrow eyebrow--violet">Status board</p>
+					<h2 id="status-heading">What is ready, and what is not.</h2>
+					<div class="prose mt-md">
+						<p>Event Horizon 2.0 is released and available to download. Afterglow 2.5 is a development cycle, not a downloadable release. The labels below separate published pieces from work in progress and experimental builds.</p>
+						<p>There are no progress bars or percentage estimates because the work is not a single linear pipeline. A feature can be present in a local build and still be excluded from public downloads while packaging and testing are unfinished.</p>
+					</div>
+					<div class="btn-row">
+						<a class="btn btn--primary" href="download.html">Download Event Horizon 2.0</a>
+						<a class="btn" href="desktop.html">Desktop availability</a>
+					</div>
+				</div>
+				<div>
+					<ul class="afterglow-list">
+						<li>
+							<span><strong>Event Horizon 2.0</strong><br>Current public release with three ISO images and COSMIC.</span>
+							<span class="status status--available">Available</span>
+						</li>
+						<li>
+							<span><strong>Afterglow 2.5</strong><br>Next release cycle. No public image has been published.</span>
+							<span class="status status--dev">In development</span>
+						</li>
+						<li>
+							<span><strong>Hyprland edition</strong><br>Build targets and desktop configuration in the project sources.</span>
+							<span class="status status--dev">In development</span>
+						</li>
+						<li>
+							<span><strong>Quickshell integration</strong><br>Experimental shell build. Excluded from the public release.</span>
+							<span class="status status--dev">Experimental</span>
+						</li>
+						<li>
+							<span><strong>Niri and Umbriel-Noctalia</strong><br>Wayland editions tested locally in VM images.</span>
+							<span class="status status--soon">Coming soon</span>
+						</li>
+						<li>
+							<span><strong>Public Afterglow ISO</strong><br>Not available. Do not expect a download link here yet.</span>
+							<span class="status status--soon">Not published</span>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section class="section section--soft" id="work" aria-labelledby="work-heading">
+			<div class="wrap">
+				<div class="section-head">
+					<div>
+						<p class="eyebrow eyebrow--violet">Work in progress</p>
+						<h2 id="work-heading">What the 2.5 cycle covers.</h2>
+					</div>
+					<div class="section-head__body prose">
+						<p>These items are in various stages of development. Software listed as experimental or coming soon is not part of the public 2.0 images and should not be treated as released.</p>
+					</div>
+				</div>
+
+				<div class="ledger">
+					<div class="ledger__row">
+						<div class="ledger__num">01</div>
+						<div>
+							<h3 class="ledger__title">Hyprland edition</h3>
+							<p class="status status--dev">In development</p>
+						</div>
+						<div class="ledger__body">
+							<p>The build system has targets for a Hyprland edition on standard graphics, NVIDIA 610 and NVIDIA Legacy 580. Local VM images can select Hyprland in the installer. No Hyprland ISO has been published as a formal release yet.</p>
+						</div>
+					</div>
+					<div class="ledger__row">
+						<div class="ledger__num">02</div>
+						<div>
+							<h3 class="ledger__title">Quickshell integration</h3>
+							<p class="status status--dev">Experimental</p>
+						</div>
+						<div class="ledger__body">
+							<p>A Quickshell <code>0.3.2</code> package was built against a private Qt 6.12.1 SDK and loaded a QML configuration offscreen during recovery testing. The Qt and Quickshell archives remain excluded from public release while packaging and real Wayland testing are unverified. No Quickshell desktop is shipped in Event Horizon 2.0.</p>
+						</div>
+					</div>
+					<div class="ledger__row">
+						<div class="ledger__num">03</div>
+						<div>
+							<h3 class="ledger__title">Niri</h3>
+							<p class="status status--soon">Coming soon</p>
+						</div>
+						<div class="ledger__body">
+							<p>The scrollable tiling Wayland edition is available in local project builds with desktop packages staged on the image. It is not in the public signed repository or available as a public download.</p>
+						</div>
+					</div>
+					<div class="ledger__row">
+						<div class="ledger__num">04</div>
+						<div>
+							<h3 class="ledger__title">Umbriel and Noctalia</h3>
+							<p class="status status--soon">Coming soon</p>
+						</div>
+						<div class="ledger__body">
+							<p>Umbriel is a compositor from the Noctalia project. Silen's Umbriel-Noctalia edition is prepared in local build artifacts and is not yet published as an ISO or signed packages.</p>
+						</div>
+					</div>
+					<div class="ledger__row">
+						<div class="ledger__num">05</div>
+						<div>
+							<h3 class="ledger__title">SPK package management</h3>
+							<p class="status status--dev">In development</p>
+						</div>
+						<div class="ledger__body">
+							<p>SPK work continues alongside the desktop editions: package packaging, repository index sync, branch handling and upgrades. Main and testing indexes are published; the experimental index is not currently published. Check the package finder for the live counts and available packages.</p>
+						</div>
+					</div>
+					<div class="ledger__row">
+						<div class="ledger__num">06</div>
+						<div>
+							<h3 class="ledger__title">Installer and desktop integration</h3>
+							<p class="status status--dev">In development</p>
+						</div>
+						<div class="ledger__body">
+							<p>Work continues on keeping desktop selection, shared Wayland packages and installer behavior consistent across editions. Development images test desktop choices in the installer, while public 2.0 images remain fixed COSMIC profiles.</p>
+						</div>
+					</div>
+					<div class="ledger__row">
+						<div class="ledger__num">07</div>
+						<div>
+							<h3 class="ledger__title">Hardware validation and Secure Boot</h3>
+							<p class="status status--dev">In development</p>
+						</div>
+						<div class="ledger__body">
+							<p>Physical GPU and Wi-Fi testing and Secure Boot signing remain open items carried forward from 2.0. The tested path so far is virtual machines and project build checks, not universal hardware support.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="evidence" aria-labelledby="evidence-heading">
+			<div class="wrap split">
+				<figure class="figure">
+					<img src="assets/web/hyprland-installer.webp" width="1280" height="800" loading="lazy" alt="Installer showing Hyprland selected as the desktop to install in a development VM">
+					<figcaption><span class="fig-tag fig-tag--violet">Development VM capture</span> Hyprland selected in the installer during local VM testing. This is a development artifact, not a published Afterglow release.</figcaption>
+				</figure>
+				<div>
+					<p class="eyebrow eyebrow--violet">How to read this page</p>
+					<h2 id="evidence-heading">Status, not speculation.</h2>
+					<div class="prose mt-md">
+						<p>The screenshots on this page come from local development VM captures. They are included to show real work in progress, not to imply that the editions are available to download.</p>
+						<p>When Afterglow is ready, its ISOs, checksums and release notes will be published on the downloads page and the GitHub releases page. Until then, the Event Horizon 2.0 images are the supported public downloads.</p>
+					</div>
+					<ul class="plain-list">
+						<li><strong>Experimental</strong> means a component exists in testing only and is excluded from public release.</li>
+						<li><strong>Coming soon</strong> means project work exists in local builds without a published download.</li>
+						<li><strong>In development</strong> means active work for 2.5 that is not finished or released.</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section class="section section--tight" aria-labelledby="current-heading">
+			<div class="wrap">
+				<div class="cta-panel">
+					<div>
+						<p class="eyebrow">Use what is available now</p>
+						<h2 id="current-heading">Event Horizon 2.0 is ready today.</h2>
+						<p class="prose">Download the Standard, NVIDIA or NVIDIA Legacy image, verify its SHA-256 checksum, and install COSMIC offline from the live image.</p>
+					</div>
+					<div class="btn-row">
+						<a class="btn btn--primary" href="download.html">Download 2.0</a>
+						<a class="btn" href="packages/">Browse packages</a>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer" id="footer">
+		<div class="wrap footer-grid">
+			<div class="footer-brand">
+				<a class="brand" href="index.html" aria-label="Silen Linux home">
+					<img src="assets/silen-icon-96.png?v=3" alt="" width="28" height="28">
+					<span><span class="brand-name">Silen Linux</span><span class="brand-tag">Independent Linux</span></span>
+				</a>
+				<p class="footer-slogan">Reliable by default. Powerful when you want it.</p>
+			</div>
+			<div>
+				<h2 class="footer-heading">Project</h2>
+				<ul class="footer-list">
+					<li><a href="about.html">About</a></li>
+					<li><a href="desktop.html">Desktops</a></li>
+					<li><a href="afterglow.html">Afterglow 2.5</a></li>
+					<li><a href="docs.html">Documentation</a></li>
+				</ul>
+			</div>
+			<div>
+				<h2 class="footer-heading">Software</h2>
+				<ul class="footer-list">
+					<li><a href="download.html">Downloads</a></li>
+					<li><a href="packages/">Packages</a></li>
+					<li><a href="docs.html#spk">SPK commands</a></li>
+					<li><a href="search/">Web search</a></li>
+				</ul>
+			</div>
+			<div>
+				<h2 class="footer-heading">Community</h2>
+				<ul class="footer-list">
+					<li><a href="community.html">Community</a></li>
+					<li><a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">GitHub</a></li>
+					<li><a href="https://github.com/SilenLinux/packages" target="_blank" rel="noopener">Package recipes</a></li>
+					<li><a href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Discord</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="wrap footer-bottom">
+			<p>&copy; Silen Linux</p>
+			<nav aria-label="Footer">
+				<a href="download.html">Downloads</a>
+				<a href="packages/">Packages</a>
+				<a href="docs.html">Documentation</a>
+				<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">Source</a>
+			</nav>
+		</div>
+	</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
