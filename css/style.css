@@ -820,6 +820,24 @@ h3 {
 	margin: 0;
 }
 
+/* Clickable cards (e.g. hardware ISO profiles) */
+a.card {
+	display: block;
+	text-decoration: none;
+}
+
+a.card:hover h3 {
+	color: var(--accent-strong);
+}
+
+.card-cta {
+	display: inline-block;
+	margin-top: 14px;
+	color: var(--accent);
+	font-size: 13px;
+	font-weight: 600;
+}
+
 /* ---------- NVIDIA section ---------- */
 .nvidia-section {
 	background: linear-gradient(180deg, rgba(160,122,229,0.04) 0%, rgba(160,122,229,0.01) 100%);
