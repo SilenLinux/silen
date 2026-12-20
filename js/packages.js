@@ -50,20 +50,24 @@
 		})[c]);
 	}
 
+	function setStatus(text, isError) {
+		if (!els.status) return;
+		els.status.textContent = text;
+		els.status.className = isError ? 'pkg-status error' : 'pkg-status';
+	}
+
 	function readURL() {
 		const params = new URLSearchParams(window.location.search);
 		const name = params.get('name');
 		const branch = params.get('branch');
-		const query = params.get('q');
+		const query = params.get('q') || '';
 		if (branch && ['main', 'testing', 'experimental'].includes(branch)) {
 			state.branch = branch;
 			if (els.branch) els.branch.value = branch;
 		}
-		if (query && els.search) {
-			state.query = query;
-			els.search.value = query;
-			if (els.clear) els.clear.hidden = false;
-		}
+		state.query = query;
+		if (els.search) els.search.value = query;
+		if (els.clear) els.clear.hidden = query.length === 0;
 		return name;
 	}
 
@@ -96,8 +100,14 @@
 	}
 
 	async function loadBranch() {
-		if (els.status) { els.status.textContent = 'Loading...'; els.status.className = 'packages-status'; }
+		setStatus('Loading packages...');
 		state.error = '';
+		if (els.list) els.list.innerHTML = '';
+		if (els.empty) els.empty.hidden = true;
+		if (els.pagination) els.pagination.hidden = true;
+		if (els.count) els.count.textContent = '0';
+		updateSortButtons();
+
 		let sync = null;
 		try {
 			const syncRes = await fetch(`${BASE}/sync.json`);
@@ -111,7 +121,7 @@
 				loadDescriptions()
 			]);
 			if (!idxRes.ok) {
-				throw new Error('index unavailable');
+				throw new Error('repository index not published');
 			}
 			const index = await idxRes.json();
 			state.records = (index.packages || []).map((rec) => ({
@@ -121,20 +131,15 @@
 		} catch (error) {
 			state.records = [];
 			state.error = error && error.message ? error.message : 'Unable to load package index.';
-			if (els.status) {
-				const unavailable = sync && sync.branches && sync.branches[state.branch] && !sync.branches[state.branch].available;
-				els.status.textContent = unavailable
-					? 'Branch unavailable: ' + state.error
-					: 'Unable to load package index.';
-				els.status.className = 'packages-status error';
-				if (sync) syncMeta(sync);
-			}
+			const unavailable = sync && sync.branches && sync.branches[state.branch] && sync.branches[state.branch].available === false;
+			setStatus(unavailable ? 'Branch unavailable: ' + state.error : 'Unable to load package index.', true);
+			if (sync) syncMeta(sync);
 			render();
 			return;
 		}
 		state.page = 1;
 		syncMeta(sync);
-		if (els.status) { els.status.textContent = ''; els.status.className = 'packages-status'; }
+		setStatus('');
 		render();
 	}
 
@@ -142,8 +147,7 @@
 		const q = state.query;
 		if (!q) return true;
 		const hay = (rec.name + ' ' + (rec.version || '') + ' ' + (rec.description || '') + ' ' + (rec.depends || []).join(' ')).toLowerCase();
-		const ql = q.toLowerCase();
-		return hay.includes(ql);
+		return hay.includes(q.toLowerCase());
 	}
 
 	function sortRecords(list) {
@@ -156,10 +160,16 @@
 		});
 	}
 
+	function showEmpty(message, note) {
+		if (!els.empty) return;
+		els.empty.innerHTML = '<p>' + esc(message) + '</p><p class="pkg-empty-note">' + esc(note) + '</p>';
+		els.empty.hidden = false;
+	}
+
 	function render() {
 		if (state.error) {
 			if (els.list) els.list.innerHTML = '';
-			if (els.empty) els.empty.hidden = true;
+			showEmpty(state.error, 'Try another branch or reload the page.');
 			if (els.pagination) els.pagination.hidden = true;
 			if (els.count) els.count.textContent = '0';
 			updateSortButtons();
@@ -181,24 +191,28 @@
 		if (els.list) {
 			els.list.innerHTML = '';
 			if (page.length === 0) {
-				if (els.empty) els.empty.hidden = false;
+				showEmpty('No packages match this search.', 'Try another keyword, change branch or clear the search. The experimental index is not published yet.');
 				if (els.pagination) els.pagination.hidden = true;
 			} else {
 				if (els.empty) els.empty.hidden = true;
 				if (els.pagination) els.pagination.hidden = false;
 				for (const rec of page) {
 					const row = document.createElement('a');
-					row.className = 'packages-row';
+					row.className = 'pkg-row';
 					row.href = `?name=${encodeURIComponent(rec.name)}&branch=${state.branch}`;
 					row.setAttribute('role', 'option');
 					row.setAttribute('aria-label', rec.name + ' ' + rec.version + '-' + rec.release);
 					row.innerHTML = `
-						<div class="packages-name">${esc(rec.name)}</div>
-						<div class="packages-version">${esc(rec.version)}-${esc(rec.release)}</div>
-						<div class="packages-desc">${esc(rec.description || '')}</div>
-						<div class="packages-arch">${esc(rec.arch)}</div>
-						<div class="packages-branch">${esc(state.branch)}</div>
+						<span class="pkg-name">${esc(rec.name)}</span>
+						<span class="pkg-version">${esc(rec.version)}-${esc(rec.release)}</span>
+						<span class="pkg-branch">${esc(state.branch)}</span>
+						<span class="pkg-desc">${esc(rec.description || '')}</span>
 					`;
+					row.addEventListener('click', (e) => {
+						if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+						e.preventDefault();
+						loadDetail(rec.name);
+					});
 					els.list.appendChild(row);
 				}
 				renderPagination(total, pages);
@@ -215,7 +229,7 @@
 			const a = document.createElement('a');
 			a.href = '#';
 			a.textContent = label;
-			a.className = p === state.page ? 'packages-page-current' : '';
+			a.className = p === state.page ? 'pkg-page-current' : '';
 			if (p === state.page) a.setAttribute('aria-current', 'page');
 			a.addEventListener('click', (e) => {
 				e.preventDefault();
@@ -228,14 +242,14 @@
 		if (lo > 1) {
 			const d = document.createElement('span');
 			d.textContent = '...';
-			d.className = 'packages-ellipsis';
+			d.className = 'pkg-ellipsis';
 			els.pagination.appendChild(d);
 		}
 		for (let p = lo; p <= hi; p++) show(p, String(p));
 		if (hi < pages) {
 			const d = document.createElement('span');
 			d.textContent = '...';
-			d.className = 'packages-ellipsis';
+			d.className = 'pkg-ellipsis';
 			els.pagination.appendChild(d);
 		}
 		show(pages, 'Last');
@@ -243,12 +257,12 @@
 
 	function updateSortButtons() {
 		if (!els.sort) return;
-		for (const btn of els.sort.querySelectorAll('.packages-sort-btn')) {
+		for (const btn of els.sort.querySelectorAll('.pkg-sort-btn')) {
 			const active = btn.dataset.sort === state.sort && btn.dataset.dir === state.dir;
 			btn.classList.toggle('is-active', active);
 			btn.setAttribute('aria-pressed', String(active));
-			const arrow = btn.querySelector('.packages-sort-arrow');
-			if (arrow) arrow.textContent = active ? (state.dir === 'asc' ? '▼' : '▶') : '▶';
+			const arrow = btn.querySelector('.pkg-sort-arrow');
+			if (arrow) arrow.textContent = active ? (state.dir === 'asc' ? '▼' : '▲') : '▶';
 		}
 	}
 
@@ -258,15 +272,25 @@
 		if (els.fileSection) els.fileSection.hidden = open;
 	}
 
-	async function loadDetail(name) {
+	function detailUrl(name) {
+		const params = new URLSearchParams(window.location.search);
+		if (state.query) params.set('q', state.query);
+		else params.delete('q');
+		params.set('name', name);
+		params.set('branch', state.branch);
+		return '?' + params.toString();
+	}
+
+	async function loadDetail(name, options) {
 		if (!els.detailContent) return;
+		const replace = options && options.replace;
 		setDetailMode(true);
 		els.detailSection.hidden = false;
 		els.detailInner.hidden = false;
 		els.detailContent.hidden = true;
 		els.detailError.hidden = true;
 		els.detailLoading.hidden = false;
-		window.scrollTo({ top: 0, behavior: 'smooth' });
+		window.scrollTo({ top: 0, behavior: 'auto' });
 
 		try {
 			const res = await fetch(`${BASE}/${state.branch}/${encodeURIComponent(name)}.json`);
@@ -274,15 +298,13 @@
 			const d = await res.json();
 			state.details[name] = d;
 			renderDetail(d);
-			const params = new URLSearchParams(window.location.search);
-			params.set('name', d.name || name);
-			params.set('branch', state.branch);
-			params.delete('q');
-			window.history.replaceState(null, '', '?' + params.toString());
+			const url = detailUrl(d.name || name);
+			if (replace) window.history.replaceState(null, '', url);
+			else window.history.pushState(null, '', url);
 		} catch (error) {
 			els.detailLoading.hidden = true;
 			els.detailError.hidden = false;
-			els.detailError.textContent = 'Unable to load package details.';
+			els.detailError.textContent = 'Unable to load package details for ' + name + '.';
 		}
 	}
 
@@ -295,7 +317,7 @@
 	}
 
 	function depLink(text) {
-		return `<a class="packages-dep-link" href="?name=${esc(text)}&branch=${esc(state.branch)}">${esc(text)}</a>`;
+		return `<a class="pkg-dep-link" href="?name=${encodeURIComponent(text)}&branch=${encodeURIComponent(state.branch)}">${esc(text)}</a>`;
 	}
 
 	function copyCommand(text, button) {
@@ -332,19 +354,19 @@
 		els.detailLoading.hidden = true;
 		els.detailContent.hidden = false;
 
+		const branch = d.branch || state.branch;
 		const depends = (d.depends || []).map(depLink).join(', ') || 'None';
 		const buildDepends = (d.build_depends || []).map(depLink).join(', ') || 'None';
 		const reverse = (d.reverse_depends || []).map(depLink).join(', ') || 'None';
 
 		let html = `
-			<div class="packages-detail-head">
-				<p class="eyebrow">Package detail / ${esc(d.branch || state.branch)}</p>
-				<h2 class="packages-detail-title">${esc(d.name)}</h2>
-				<p class="packages-detail-sub">${esc(d.version)}-${esc(d.release)} &middot; ${esc(d.arch)} &middot; ${esc(d.branch || state.branch)}</p>
-				${d.description ? `<p class="packages-detail-desc">${esc(d.description)}</p>` : ''}
-				<div class="packages-detail-meta">
+			<div class="pkg-detail-head">
+				<h2 class="pkg-detail-title">${esc(d.name)}</h2>
+				<p class="pkg-detail-sub">${esc(d.version)}-${esc(d.release)} / ${esc(d.arch)} / ${esc(branch)}</p>
+				${d.description ? `<p class="pkg-detail-desc">${esc(d.description)}</p>` : ''}
+				<div class="pkg-detail-meta">
 					<span>${esc(d.arch)}</span>
-					<span>${esc(d.branch || state.branch)}</span>
+					<span>${esc(branch)}</span>
 					${d.license ? `<span>${esc(d.license)}</span>` : ''}
 					${d.download_size ? `<span>Download ${formatSize(d.download_size)}</span>` : ''}
 					${d.installed_size ? `<span>Installed ${formatSize(d.installed_size)}</span>` : ''}
@@ -352,30 +374,34 @@
 				</div>
 			</div>
 
-			<div class="packages-detail-grid">
-				<div class="packages-detail-column">
-					<div class="packages-detail-spec">
+			<div class="pkg-detail-grid">
+				<div>
+					<div class="pkg-detail-block">
 						<h3>Dependencies</h3>
-						<p>${depends}</p>
+						<p class="pkg-deps">${depends}</p>
+					</div>
+					<div class="pkg-detail-block">
 						<h3>Build dependencies</h3>
-						<p>${buildDepends}</p>
+						<p class="pkg-deps">${buildDepends}</p>
+					</div>
+					<div class="pkg-detail-block">
 						<h3>Required by</h3>
-						<p>${reverse}</p>
+						<p class="pkg-deps">${reverse}</p>
 					</div>
 				</div>
-				<div class="packages-detail-column">
-					<dl class="spec-table packages-detail-facts">
-						${d.license ? `<div class="spec-table__row"><dt>License</dt><dd>${esc(d.license)}</dd></div>` : ''}
-						${d.upstream_url ? `<div class="spec-table__row"><dt>Upstream</dt><dd><a href="${esc(d.upstream_url)}" target="_blank" rel="noopener">${esc(d.upstream_url)}</a></dd></div>` : ''}
-						${d.recipe_url ? `<div class="spec-table__row"><dt>Recipe</dt><dd><a href="${esc(d.recipe_url)}" target="_blank" rel="noopener">SPKBUILD on GitHub</a></dd></div>` : ''}
-						${d.url ? `<div class="spec-table__row"><dt>Archive</dt><dd><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.filename)}</a></dd></div>` : ''}
-						${d.sha256 ? `<div class="spec-table__row"><dt>SHA-256</dt><dd><code>${esc(d.sha256)}</code></dd></div>` : ''}
+				<div>
+					<dl class="pkg-detail-facts">
+						${d.license ? `<div class="pkg-detail-fact"><dt>License</dt><dd>${esc(d.license)}</dd></div>` : ''}
+						${d.upstream_url ? `<div class="pkg-detail-fact"><dt>Upstream</dt><dd><a href="${esc(d.upstream_url)}" target="_blank" rel="noopener">${esc(d.upstream_url)}</a></dd></div>` : ''}
+						${d.recipe_url ? `<div class="pkg-detail-fact"><dt>Recipe</dt><dd><a href="${esc(d.recipe_url)}" target="_blank" rel="noopener">SPKBUILD on GitHub</a></dd></div>` : ''}
+						${d.url ? `<div class="pkg-detail-fact"><dt>Archive</dt><dd><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.filename || 'Download archive')}</a></dd></div>` : ''}
+						${d.sha256 ? `<div class="pkg-detail-fact"><dt>SHA-256</dt><dd><code>${esc(d.sha256)}</code></dd></div>` : ''}
 					</dl>
-					<div class="packages-install">
-						<p class="packages-detail-spec"><strong>Install on Silen</strong></p>
-						<div class="packages-cmd">
+					<div class="pkg-install">
+						<h3>Install on Silen</h3>
+						<div class="pkg-cmd">
 							<code>sudo spk get ${esc(d.name)}</code>
-							<button class="packages-copy" id="pkg-copy" type="button" aria-label="Copy install command">Copy</button>
+							<button class="pkg-copy" id="pkg-copy" type="button" aria-label="Copy install command">Copy</button>
 						</div>
 					</div>
 				</div>
@@ -389,7 +415,7 @@
 			copyBtn.addEventListener('click', () => copyCommand(`sudo spk get ${d.name}`, copyBtn));
 		}
 
-		els.detailContent.querySelectorAll('.packages-dep-link').forEach((a) => {
+		els.detailContent.querySelectorAll('.pkg-dep-link').forEach((a) => {
 			a.addEventListener('click', (e) => {
 				e.preventDefault();
 				const name = a.textContent.trim();
@@ -409,11 +435,10 @@
 				state.branch = els.branch.value;
 				state.page = 1;
 				state.records = [];
-				if (els.status) { els.status.textContent = ''; els.status.className = 'packages-status'; }
 				const params = new URLSearchParams(window.location.search);
 				params.set('branch', state.branch);
 				params.delete('name');
-				params.delete('q');
+				if (state.query) params.set('q', state.query);
 				window.history.replaceState(null, '', '?' + params.toString());
 				loadBranch();
 			});
@@ -448,7 +473,7 @@
 		}
 		if (els.sort) {
 			els.sort.addEventListener('click', (e) => {
-				const btn = e.target.closest('.packages-sort-btn');
+				const btn = e.target.closest('.pkg-sort-btn');
 				if (!btn) return;
 				const s = btn.dataset.sort;
 				if (s === state.sort) state.dir = state.dir === 'asc' ? 'desc' : 'asc';
@@ -464,11 +489,11 @@
 				params.delete('name');
 				window.history.replaceState(null, '', params.toString() ? '?' + params.toString() : window.location.pathname);
 				if (!state.records.length && !state.error) loadBranch();
+				else render();
 			});
 		}
 	}
 
-	// File search (lazy-loaded)
 	let fileIndexLoaded = false;
 	let fileIndex = null;
 	async function loadFileIndex() {
@@ -525,12 +550,12 @@
 			for (const m of matches.slice(0, 200)) {
 				const [branch, name] = m.pkg.split(':');
 				const row = document.createElement('a');
-				row.className = 'packages-file-match';
+				row.className = 'pkg-file-match';
 				row.href = `?name=${encodeURIComponent(name)}&branch=${encodeURIComponent(branch)}`;
 				row.innerHTML = `
-					<div class="packages-file-path">${esc(m.path)}</div>
-					<div class="packages-file-pkg">${esc(name)}</div>
-					<div class="packages-file-branch">${esc(branch)}</div>
+					<span class="pkg-file-path">${esc(m.path)}</span>
+					<span class="pkg-file-pkg">${esc(name)}</span>
+					<span class="pkg-file-branch">${esc(branch)}</span>
 				`;
 				row.addEventListener('click', (e) => {
 					e.preventDefault();
@@ -544,7 +569,7 @@
 		if (els.fileEmpty) {
 			els.fileEmpty.hidden = hasIndex && matches.length > 0;
 			if (!hasIndex) {
-				els.fileEmpty.innerHTML = '<p>No published file index is available yet.</p><p class="packages-empty-note">Package names, versions, descriptions and dependencies are searchable above. File manifests are added when the signed repository sync publishes them.</p>';
+				els.fileEmpty.innerHTML = '<p>No published file index is available yet.</p><p class="pkg-empty-note">Package names, versions, descriptions and dependencies are searchable above. File manifests are added when the signed repository sync publishes them.</p>';
 			}
 		}
 	}
@@ -555,7 +580,7 @@
 	initFileSearch();
 
 	if (initialName) {
-		loadDetail(initialName);
+		loadDetail(initialName, { replace: true });
 	} else {
 		loadBranch();
 	}
@@ -563,8 +588,12 @@
 	if ('popstate' in window) {
 		window.addEventListener('popstate', () => {
 			const name = readURL();
-			if (name) loadDetail(name);
-			else { showDetail(); if (!state.records.length) loadBranch(); else render(); }
+			if (name) loadDetail(name, { replace: true });
+			else {
+				showDetail();
+				if (!state.records.length) loadBranch();
+				else render();
+			}
 		});
 	}
 })();

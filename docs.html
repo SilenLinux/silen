@@ -3,8 +3,8 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Silen Linux documentation: install Event Horizon 2.0, use SPK commands and branches, understand package finder data, desktop editions, NVIDIA profiles, source builds and known limitations.">
-	<meta name="theme-color" content="#0b0a0d">
+	<meta name="description" content="Silen Linux 2.0 documentation: install from the live image, SPK package commands, repository branches, desktops, NVIDIA profiles, building ISOs and known limitations.">
+	<meta name="theme-color" content="#080B10">
 	<meta name="color-scheme" content="dark">
 	<link rel="icon" type="image/png" sizes="16x16" href="assets/silen-icon-16.png?v=3">
 	<link rel="icon" type="image/png" sizes="32x32" href="assets/silen-icon-32.png?v=3">
@@ -16,26 +16,22 @@
 	<meta property="og:title" content="Documentation - Silen Linux">
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="https://silenlinux.org/docs.html">
-	<meta property="og:description" content="Silen Linux documentation: install Event Horizon 2.0, use SPK commands and branches, understand package finder data, desktop editions, NVIDIA profiles, source builds and known limitations.">
+	<meta property="og:description" content="Silen Linux 2.0 documentation: install from the live image, SPK package commands, repository branches, desktops, NVIDIA profiles, building ISOs and known limitations.">
 	<meta property="og:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
-	<meta property="og:image:alt" content="Silen Linux preview card with the pulsar logo and site summary">
 	<meta property="og:site_name" content="Silen Linux">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="Documentation - Silen Linux">
-	<meta name="twitter:description" content="Silen Linux documentation: install Event Horizon 2.0, use SPK commands and branches, understand package finder data, desktop editions, NVIDIA profiles, source builds and known limitations.">
+	<meta name="twitter:description" content="Silen Linux 2.0 documentation: install from the live image, SPK package commands, repository branches, desktops, NVIDIA profiles, building ISOs and known limitations.">
 	<meta name="twitter:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
-	<meta name="twitter:image:alt" content="Silen Linux preview card with the pulsar logo and site summary">
-	<link rel="stylesheet" href="css/style.css?v=3">
+	<link rel="preload" href="assets/fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="css/style.css?v=4">
 	<noscript>
 		<style>
-			@media (max-width: 1060px) {
-				.site-header { position: static; }
-				.header-inner { height: auto; min-height: var(--header-h); flex-wrap: wrap; gap: 0.5rem 1.5rem; padding-block: 0.65rem; }
-				.nav-toggle { display: none; }
-				.primary-nav { position: static; display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; width: 100%; max-height: none; padding: 0; border-bottom: 0; overflow: visible; }
-				.primary-nav a { padding: 0.35rem 0; border-bottom: 0; font-family: var(--font-body); font-size: 0.82rem; }
+			.nav-toggle { display: none; }
+			@media (max-width: 820px) {
+				.primary-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 8px 0 12px; }
 			}
 		</style>
 	</noscript>
@@ -46,8 +42,8 @@
 	<header class="site-header" id="nav">
 		<div class="header-inner">
 			<a class="brand" href="index.html" aria-label="Silen Linux home">
-				<img src="assets/silen-icon-96.png?v=3" alt="" width="28" height="28">
-				<span><span class="brand-name">Silen Linux</span><span class="brand-tag">Independent Linux</span></span>
+				<img src="assets/silen-icon-96.png?v=3" alt="" width="26" height="26">
+				<span>Silen Linux</span>
 			</a>
 			<button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
 				<span class="nav-toggle-line"></span>
@@ -58,8 +54,8 @@
 				<a href="download.html">Downloads</a>
 				<a href="packages/">Packages</a>
 				<a href="desktop.html">Desktops</a>
-				<a href="about.html">About</a>
 				<a href="docs.html" aria-current="page">Documentation</a>
+				<a href="about.html">About</a>
 				<a href="community.html">Community</a>
 			</nav>
 		</div>
@@ -67,22 +63,15 @@
 
 	<main id="main">
 		<section class="page-head" aria-labelledby="docs-title">
-			<div class="wrap wrap--narrow">
-				<p class="eyebrow">Documentation / Silen Linux 2.0</p>
-				<h1 class="page-title--wide" id="docs-title">Documentation</h1>
+			<div class="wrap">
+				<h1 id="docs-title">Documentation</h1>
 				<p class="lead">Practical notes for installing Event Horizon 2.0, using SPK, managing desktops and building images from the SilenLinux source tree.</p>
-				<div class="page-head__meta">
-					<span>Installer</span>
-					<span>SPK 0.2.0</span>
-					<span>Build system</span>
-					<span>Known limitations</span>
-				</div>
 			</div>
 		</section>
 
-		<section class="section section--tight" aria-label="Documentation sections">
+		<section class="section section--compact" aria-label="Documentation sections">
 			<div class="wrap docs-layout">
-				<nav class="docs-toc" aria-label="On this page">
+				<nav class="docs-nav" aria-label="On this page">
 					<h2>On this page</h2>
 					<a href="#start">Start here</a>
 					<a href="#install">Install and live session</a>
@@ -97,8 +86,7 @@
 
 				<div>
 					<section class="doc-section" id="start">
-						<p class="eyebrow">01 / Start here</p>
-						<h2>Download, verify, install.</h2>
+						<h2>Start here</h2>
 						<div class="prose">
 							<p>Silen Linux 2.0 (Event Horizon) is the current release. There are three x86_64 UEFI images: Standard for open-source graphics, NVIDIA for the 610 driver branch, and NVIDIA Legacy for the 580 branch.</p>
 							<p>Download the ISO and <code>SHA256SUMS</code> from the <a href="download.html">downloads page</a>, then check the image before writing it to USB. The full sizes and hashes are listed on the downloads page.</p>
@@ -110,7 +98,7 @@
 						<div class="prose">
 							<p>Write the verified image to a USB drive, boot the target machine in UEFI mode, and use Install Silen from the live desktop. The installer works offline from files already inside the image.</p>
 						</div>
-						<div class="doc-links">
+						<div class="link-list mt-md">
 							<a href="download.html">
 								<strong>Downloads</strong>
 								<span>ISOs, sizes, SHA-256 checksums and release notes.</span>
@@ -127,8 +115,7 @@
 					</section>
 
 					<section class="doc-section" id="install">
-						<p class="eyebrow">02 / Install and live session</p>
-						<h2>Running the live image.</h2>
+						<h2>Install and live session</h2>
 						<div class="prose">
 							<p>UEFI starts GRUB, which loads Linux and its matching Dracut initramfs. The live image mounts a SquashFS root with a writable overlay and starts systemd. Changes made in the live session are temporary.</p>
 							<p>The live console login is <code>silen</code> with password <code>silen</code>. The root account is locked. On tty1 the live image starts the desktop and opens Install Silen once; you can reopen it from the application launcher. Use <code>Ctrl+Alt+F2</code> for a regular console.</p>
@@ -155,99 +142,38 @@
 					</section>
 
 					<section class="doc-section" id="spk">
-						<p class="eyebrow">03 / SPK</p>
-						<h2>SPK command reference.</h2>
+						<h2>SPK commands</h2>
 						<div class="prose">
 							<p>SPK is the Silen package manager. It checks the Ed25519 signature on the repository index and the SHA-256 of the selected archive before installation. Main is the default branch; testing is also published. The experimental index is not published, and the SPK branch command accepts <code>main</code> or <code>testing</code>.</p>
 							<p>Search, info and <code>ls -a</code> can read the synced index as a regular user. Syncing, installing, removing and updating require root on Silen.</p>
 						</div>
-						<dl class="spec-table">
-							<div class="spec-table__row">
-								<dt>Check active branch</dt>
-								<dd><code>spk branch</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>Search packages</dt>
-								<dd><code>spk search firefox</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>Show package details</dt>
-								<dd><code>spk info firefox</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>List available packages</dt>
-								<dd><code>spk ls -a</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>List registered packages</dt>
-								<dd><code>sudo spk ls</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>Refresh the active branch</dt>
-								<dd><code>sudo spk sync</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>Install a package</dt>
-								<dd><code>sudo spk get firefox</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>Install from another branch</dt>
-								<dd><code>sudo spk get firefox --branch testing</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>Change the default branch</dt>
-								<dd><code>sudo spk branch testing</code> or <code>sudo spk branch main</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>Upgrade packages</dt>
-								<dd><code>sudo spk update</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>Remove a package</dt>
-								<dd><code>sudo spk rm firefox</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>Verify a local archive</dt>
-								<dd><code>spk verify ./NAME.spk</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>Install a local archive</dt>
-								<dd><code>sudo spk get ./NAME.spk</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>Update SPK itself</dt>
-								<dd><code>sudo spk up</code> or <code>sudo spk self-update</code></dd>
-							</div>
-							<div class="spec-table__row">
-								<dt>Script-friendly output</dt>
-								<dd><code>spk --plain COMMAND</code></dd>
-							</div>
-						</dl>
+						<div class="commands">
+							<div class="command"><code>spk branch</code><span>Check the active branch</span></div>
+							<div class="command"><code>spk search firefox</code><span>Search packages</span></div>
+							<div class="command"><code>spk info firefox</code><span>Show package details</span></div>
+							<div class="command"><code>spk ls -a</code><span>List available packages</span></div>
+							<div class="command"><code>sudo spk ls</code><span>List registered packages</span></div>
+							<div class="command"><code>sudo spk sync</code><span>Refresh the active branch</span></div>
+							<div class="command"><code>sudo spk get firefox</code><span>Install a package</span></div>
+							<div class="command"><code>sudo spk get firefox --branch testing</code><span>Install from another branch</span></div>
+							<div class="command"><code>sudo spk branch testing</code><span>Change the default branch</span></div>
+							<div class="command"><code>sudo spk update</code><span>Upgrade packages</span></div>
+							<div class="command"><code>sudo spk rm firefox</code><span>Remove a package</span></div>
+							<div class="command"><code>spk verify ./NAME.spk</code><span>Verify a local archive</span></div>
+							<div class="command"><code>sudo spk get ./NAME.spk</code><span>Install a local archive</span></div>
+							<div class="command"><code>sudo spk up</code><span>Update SPK itself</span></div>
+							<div class="command"><code>spk --plain COMMAND</code><span>Script-friendly output</span></div>
+						</div>
 						<h3>Branches and updates</h3>
 						<div class="prose">
 							<p><code>sudo spk get NAME --branch testing</code> resolves one request against testing without changing the active branch selection. After switching branches, run <code>sudo spk sync</code> to refresh that branch's signed index.</p>
 							<p><code>sudo spk update</code> upgrades from the synced active branch. SPK refuses automatic downgrades and holds kernel upgrades until the boot files can be updated together. Edited configuration is preserved when the upstream file is unchanged; if both versions changed, reconcile the local configuration before retrying.</p>
-						</div>
-						<h3>Example session</h3>
-						<div class="terminal">
-							<div class="terminal__bar"><span>silen / spk</span><span>examples</span></div>
-							<div class="terminal__body">
-								<div class="term-line"><span class="term-prompt">$</span><span class="term-cmd">spk branch</span></div>
-								<div class="term-line"><span class="term-prompt">$</span><span class="term-cmd">sudo spk sync</span></div>
-								<div class="term-line"><span class="term-prompt">$</span><span class="term-cmd">spk search firefox</span></div>
-								<div class="term-line"><span class="term-prompt">$</span><span class="term-cmd">spk info firefox</span></div>
-								<div class="term-line"><span class="term-prompt">$</span><span class="term-cmd">sudo spk get firefox</span></div>
-								<div class="term-line"><span class="term-prompt">$</span><span class="term-cmd">sudo spk update</span></div>
-							</div>
-						</div>
-						<div class="prose">
 							<p>To install the current updater alongside the copy provided by older Silen images, install the <code>spk</code> package and run <code>sudo spk-next update</code>, then use <code>sudo spk up</code> for self-updates. See the <a href="https://github.com/SilenLinux/spk" target="_blank" rel="noopener">SPK README</a> for archive format and signing details.</p>
 						</div>
 					</section>
 
 					<section class="doc-section" id="packages">
-						<p class="eyebrow">04 / Packages and repository</p>
-						<h2>Package data and the finder.</h2>
+						<h2>Packages and repository</h2>
 						<div class="prose">
 							<p>The <a href="packages/">package finder</a> reads JSON metadata generated from the published signed SPK repository indexes. It supports branch selection, name, version and dependency search, sorting, pagination, file search and a detail view with dependencies, reverse dependencies and the install command.</p>
 							<p>Main and testing are published with their own signed indexes and shared package archives. The experimental branch is listed in the finder but reports that its repository index is not published when selected.</p>
@@ -262,8 +188,7 @@
 					</section>
 
 					<section class="doc-section" id="desktops">
-						<p class="eyebrow">05 / Desktops</p>
-						<h2>Desktop editions and status.</h2>
+						<h2>Desktops</h2>
 						<div class="prose">
 							<p>Public Event Horizon 2.0 images ship COSMIC. InstantWM is the current lightweight desktop option. Hyprland is in development for Afterglow 2.5. Umbriel-Noctalia and Niri are coming soon and are not public downloads.</p>
 							<p>Development builds for additional Wayland desktops share a base with Mesa, XWayland, PipeWire, WirePlumber, SPK, Flatpak and the Qt installer. The builder keeps Files and its icons from COSMIC and replaces the COSMIC session, panel, launcher and portal with the selected edition.</p>
@@ -274,8 +199,7 @@
 					</section>
 
 					<section class="doc-section" id="nvidia">
-						<p class="eyebrow">06 / Graphics</p>
-						<h2>NVIDIA profiles.</h2>
+						<h2>NVIDIA profiles</h2>
 						<div class="prose">
 							<p>The NVIDIA 610 image includes packages for GPUs on the current proprietary branch. The NVIDIA Legacy 580 image targets older cards on the legacy branch. Choose by NVIDIA's supported products lists before downloading.</p>
 						</div>
@@ -285,40 +209,39 @@
 							<li><strong>Virtual machines.</strong> Virtual graphics test the fallback path when the guest has no supported NVIDIA GPU. Physical acceleration still needs hardware testing.</li>
 						</ul>
 						<h3>Useful checks</h3>
-						<div class="code-block">modinfo -F version nvidia
+						<pre class="code-block"><code>modinfo -F version nvidia
 cat /proc/driver/nvidia/version
-nvidia-smi</div>
+nvidia-smi</code></pre>
 						<p class="prose">On a running NVIDIA image with a compatible card, those commands report the loaded driver version and GPU state. With no supported GPU, the image falls back in virtual machines but physical acceleration is not validated yet.</p>
 					</section>
 
 					<section class="doc-section" id="build">
-						<p class="eyebrow">07 / Build from source</p>
-						<h2>Building ISOs.</h2>
+						<h2>Build from source</h2>
 						<div class="prose">
 							<p>Building requires GNU Make, Bash, Git, rootless Podman, curl, GnuPG with gpgv, Python 3, tar, XZ, Zstandard, Coreutils, systemd-hwdb and util-linux with flock. The first build prepares the development container and compiles the independent system; later builds reuse valid artifacts. Set <code>JOBS=4</code> to limit parallel compile jobs.</p>
 						</div>
-						<div class="code-block">git clone --recurse-submodules https://github.com/SilenLinux/SilenLinux.git
+						<pre class="code-block"><code>git clone --recurse-submodules https://github.com/SilenLinux/SilenLinux.git
 cd SilenLinux
 make help
-make iso</div>
+make iso</code></pre>
 						<div class="prose">
 							<p>The ISO and its SHA-256 sidecar are written under <code>out/iso/</code>. Additional targets build NVIDIA, Wayland edition and kernel updates:</p>
 						</div>
-						<div class="code-block">make nvidia-iso
+						<pre class="code-block"><code>make nvidia-iso
 make nvidia-iso-legacy
 make iso umbriel
 make iso niri
 make iso hyprland
 make nvidia-iso hyprland
 make nvidia-iso-legacy hyprland
-make kernel</div>
+make kernel</code></pre>
 						<ul class="plain-list">
 							<li><strong>Wayland edition packages.</strong> Stage the SPKs listed in <code>config/wayland/common.list</code> and the edition lists under <code>out/packages/</code>. These packages stay local until signed repository publication.</li>
 							<li><strong>Image names.</strong> Standard is <code>silen-linux-x86_64.iso</code>; NVIDIA images add <code>-nvidia</code> or <code>-nvidia-legacy</code>; editions use names such as <code>silen-linux-hyprland-x86_64.iso</code>.</li>
 							<li><strong>Verify a local build.</strong> Run <code>sha256sum -c silen-linux-x86_64.iso.sha256</code> from <code>out/iso/</code>, substituting the image name.</li>
 							<li><strong>Clean targets.</strong> <code>make clean</code> removes temporary build files and obsolete images while keeping current artifacts; <code>make distclean</code> removes all of <code>out/</code>.</li>
 						</ul>
-						<div class="doc-links">
+						<div class="link-list mt-md">
 							<a href="https://github.com/SilenLinux/SilenLinux/blob/main/docs/build.md" target="_blank" rel="noopener">
 								<strong>Build guide</strong>
 								<span>Full prerequisites, edition staging and VM test details.</span>
@@ -331,8 +254,7 @@ make kernel</div>
 					</section>
 
 					<section class="doc-section" id="limits">
-						<p class="eyebrow">08 / Known limitations</p>
-						<h2>What is not finished yet.</h2>
+						<h2>Known limitations</h2>
 						<div class="prose">
 							<p>Silen 2.0 is a real release, but some areas are still being validated. These limits are listed so expectations stay accurate.</p>
 						</div>
@@ -348,12 +270,11 @@ make kernel</div>
 					</section>
 
 					<section class="doc-section" id="links">
-						<p class="eyebrow">09 / Source documents</p>
-						<h2>Read the upstream project docs.</h2>
+						<h2>Source documents</h2>
 						<div class="prose">
 							<p>These links point to the source repositories where the detailed build, package and architecture documentation lives.</p>
 						</div>
-						<div class="doc-links">
+						<div class="link-list">
 							<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">
 								<strong>SilenLinux</strong>
 								<span>Distribution source, installer, build system and releases.</span>
@@ -386,49 +307,21 @@ make kernel</div>
 	</main>
 
 	<footer class="site-footer" id="footer">
-		<div class="wrap footer-grid">
+		<div class="wrap footer-inner">
 			<div class="footer-brand">
 				<a class="brand" href="index.html" aria-label="Silen Linux home">
-					<img src="assets/silen-icon-96.png?v=3" alt="" width="28" height="28">
-					<span><span class="brand-name">Silen Linux</span><span class="brand-tag">Independent Linux</span></span>
+					<img src="assets/silen-icon-96.png?v=3" alt="" width="26" height="26">
+					<span>Silen Linux</span>
 				</a>
-				<p class="footer-slogan">Reliable by default. Powerful when you want it.</p>
+				<p>&copy; Silen Linux. Independent Linux distribution.</p>
 			</div>
-			<div>
-				<h2 class="footer-heading">Project</h2>
-				<ul class="footer-list">
-					<li><a href="about.html">About</a></li>
-					<li><a href="desktop.html">Desktops</a></li>
-					<li><a href="afterglow.html">Afterglow 2.5</a></li>
-					<li><a href="docs.html">Documentation</a></li>
-				</ul>
-			</div>
-			<div>
-				<h2 class="footer-heading">Software</h2>
-				<ul class="footer-list">
-					<li><a href="download.html">Downloads</a></li>
-					<li><a href="packages/">Packages</a></li>
-					<li><a href="docs.html#spk">SPK commands</a></li>
-					<li><a href="search/">Web search</a></li>
-				</ul>
-			</div>
-			<div>
-				<h2 class="footer-heading">Community</h2>
-				<ul class="footer-list">
-					<li><a href="community.html">Community</a></li>
-					<li><a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">GitHub</a></li>
-					<li><a href="https://github.com/SilenLinux/packages" target="_blank" rel="noopener">Package recipes</a></li>
-					<li><a href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Discord</a></li>
-				</ul>
-			</div>
-		</div>
-		<div class="wrap footer-bottom">
-			<p>&copy; Silen Linux</p>
-			<nav aria-label="Footer">
+			<nav class="footer-links" aria-label="Footer">
 				<a href="download.html">Downloads</a>
 				<a href="packages/">Packages</a>
 				<a href="docs.html">Documentation</a>
-				<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">Source</a>
+				<a href="search/">Search</a>
+				<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">GitHub</a>
+				<a href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Discord</a>
 			</nav>
 		</div>
 	</footer>

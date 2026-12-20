@@ -4,8 +4,8 @@
 	"description": "Silen Linux 2.0 Event Horizon. An independent rolling-release Linux distribution with SPK, a signed software repository, COSMIC desktop and an offline graphical installer.",
 	"start_url": "/",
 	"display": "standalone",
-	"background_color": "#0b0a0d",
-	"theme_color": "#0b0a0d",
+	"background_color": "#080B10",
+	"theme_color": "#080B10",
 	"orientation": "portrait",
 	"icons": [
 		{

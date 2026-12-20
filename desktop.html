@@ -3,8 +3,8 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Silen Linux desktop options: COSMIC is the default, InstantWM is the current lightweight option, Hyprland is in development for Afterglow 2.5, and Umbriel-Noctalia and Niri are coming soon.">
-	<meta name="theme-color" content="#0b0a0d">
+	<meta name="description" content="Silen Linux desktops: COSMIC is the default on Event Horizon 2.0, InstantWM is the lightweight option, Hyprland is in development for Afterglow 2.5, and Umbriel-Noctalia and Niri are coming soon.">
+	<meta name="theme-color" content="#080B10">
 	<meta name="color-scheme" content="dark">
 	<link rel="icon" type="image/png" sizes="16x16" href="assets/silen-icon-16.png?v=3">
 	<link rel="icon" type="image/png" sizes="32x32" href="assets/silen-icon-32.png?v=3">
@@ -16,26 +16,22 @@
 	<meta property="og:title" content="Desktops - Silen Linux">
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="https://silenlinux.org/desktop.html">
-	<meta property="og:description" content="Silen Linux desktop options: COSMIC is the default, InstantWM is the current lightweight option, Hyprland is in development for Afterglow 2.5, and Umbriel-Noctalia and Niri are coming soon.">
+	<meta property="og:description" content="Silen Linux desktops: COSMIC is the default on Event Horizon 2.0, InstantWM is the lightweight option, Hyprland is in development for Afterglow 2.5, and Umbriel-Noctalia and Niri are coming soon.">
 	<meta property="og:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
-	<meta property="og:image:alt" content="Silen Linux preview card with the pulsar logo and site summary">
 	<meta property="og:site_name" content="Silen Linux">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="Desktops - Silen Linux">
-	<meta name="twitter:description" content="Silen Linux desktop options: COSMIC is the default, InstantWM is the current lightweight option, Hyprland is in development for Afterglow 2.5, and Umbriel-Noctalia and Niri are coming soon.">
+	<meta name="twitter:description" content="Silen Linux desktops: COSMIC is the default on Event Horizon 2.0, InstantWM is the lightweight option, Hyprland is in development for Afterglow 2.5, and Umbriel-Noctalia and Niri are coming soon.">
 	<meta name="twitter:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
-	<meta name="twitter:image:alt" content="Silen Linux preview card with the pulsar logo and site summary">
-	<link rel="stylesheet" href="css/style.css?v=3">
+	<link rel="preload" href="assets/fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="css/style.css?v=4">
 	<noscript>
 		<style>
-			@media (max-width: 1060px) {
-				.site-header { position: static; }
-				.header-inner { height: auto; min-height: var(--header-h); flex-wrap: wrap; gap: 0.5rem 1.5rem; padding-block: 0.65rem; }
-				.nav-toggle { display: none; }
-				.primary-nav { position: static; display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; width: 100%; max-height: none; padding: 0; border-bottom: 0; overflow: visible; }
-				.primary-nav a { padding: 0.35rem 0; border-bottom: 0; font-family: var(--font-body); font-size: 0.82rem; }
+			.nav-toggle { display: none; }
+			@media (max-width: 820px) {
+				.primary-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 8px 0 12px; }
 			}
 		</style>
 	</noscript>
@@ -46,8 +42,8 @@
 	<header class="site-header" id="nav">
 		<div class="header-inner">
 			<a class="brand" href="index.html" aria-label="Silen Linux home">
-				<img src="assets/silen-icon-96.png?v=3" alt="" width="28" height="28">
-				<span><span class="brand-name">Silen Linux</span><span class="brand-tag">Independent Linux</span></span>
+				<img src="assets/silen-icon-96.png?v=3" alt="" width="26" height="26">
+				<span>Silen Linux</span>
 			</a>
 			<button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
 				<span class="nav-toggle-line"></span>
@@ -58,8 +54,8 @@
 				<a href="download.html">Downloads</a>
 				<a href="packages/">Packages</a>
 				<a href="desktop.html" aria-current="page">Desktops</a>
-				<a href="about.html">About</a>
 				<a href="docs.html">Documentation</a>
+				<a href="about.html">About</a>
 				<a href="community.html">Community</a>
 			</nav>
 		</div>
@@ -68,240 +64,147 @@
 	<main id="main">
 		<section class="page-head" aria-labelledby="desktops-title">
 			<div class="wrap">
-				<p class="eyebrow">Desktops / Availability</p>
 				<h1 id="desktops-title">Desktops</h1>
 				<p class="lead">COSMIC is the default desktop on Event Horizon 2.0. InstantWM is the current lightweight option. Hyprland is in development for Afterglow 2.5, and Umbriel-Noctalia and Niri are coming soon.</p>
 				<div class="status-legend" aria-label="Status labels">
-					<span class="status status--available">Available</span>
-					<span class="status status--dev">In development</span>
-					<span class="status status--soon">Coming soon</span>
+					<span class="badge badge--available">Available</span>
+					<span class="badge badge--dev">In development</span>
+					<span class="badge badge--soon">Coming soon</span>
 				</div>
 			</div>
 		</section>
 
-		<section class="section section--tight" aria-label="Desktop options">
-			<div class="wrap">
-				<div class="desktop-row" id="cosmic">
-					<div>
-						<div class="desktop-row__head">
+		<section class="section section--compact" aria-label="Desktop options">
+			<div class="wrap desktop-list">
+				<article class="desktop-item" id="cosmic">
+					<figure class="screenshot">
+						<img src="assets/web/cosmic-launcher.webp" width="1280" height="800" loading="lazy" alt="COSMIC application launcher showing installed applications on Silen Linux">
+						<figcaption>COSMIC 1.12 application launcher on Silen 2.0.</figcaption>
+					</figure>
+					<div class="desktop-body">
+						<div class="desktop-head">
 							<h2>COSMIC</h2>
-							<span class="status status--available">Available / Default</span>
+							<span class="badge badge--available">Available / Default</span>
 						</div>
-						<p class="desktop-row__meta">Wayland / default on Event Horizon 2.0</p>
 						<div class="prose">
-							<p>COSMIC is the default Silen desktop, built from COSMIC 1.12 packages in the published repository. It provides a modern Wayland session with tiling and floating windows, an application launcher, a customisable panel and dock, and an integrated settings application.</p>
+							<p>COSMIC is the default Silen desktop, built from COSMIC 1.12 packages in the published repository. It provides a Wayland session with tiling and floating windows, an application launcher, a customizable panel and dock, and integrated settings.</p>
 							<p>The live and installed images include Firefox, COSMIC Files, COSMIC Edit, COSMIC Settings, COSMIC Terminal, PipeWire audio with WirePlumber, and NetworkManager networking.</p>
 						</div>
-						<ul class="tag-list" aria-label="COSMIC traits">
-							<li>Wayland</li>
-							<li>Tiling</li>
-							<li>Floating windows</li>
-							<li>Default</li>
-						</ul>
 						<div class="btn-row">
 							<a class="btn btn--primary" href="download.html">Download 2.0</a>
 							<a class="btn" href="download.html?iso=standard#iso-standard">Standard ISO</a>
 						</div>
 					</div>
-					<figure class="figure desktop-row__media">
-						<img src="assets/web/cosmic-launcher.webp" width="1280" height="800" loading="lazy" alt="COSMIC application launcher showing installed applications on Silen Linux">
-						<figcaption><span class="fig-tag">COSMIC on Silen 2.0</span> Application launcher over the COSMIC desktop.</figcaption>
-					</figure>
-				</div>
+				</article>
 
-				<div class="desktop-row desktop-row--flip" id="instantwm">
-					<div>
-						<div class="desktop-row__head">
-							<h2>InstantWM</h2>
-							<span class="status status--available">Available / Lightweight</span>
-						</div>
-						<p class="desktop-row__meta">Lightweight tiling / current option</p>
-						<div class="prose">
-							<p>InstantWM is the current lightweight tiling desktop option in the Silen lineup. It is aimed at users who want a compact window manager session without the full COSMIC stack.</p>
-							<p>The available screenshot is from the Silen 1.5 era, showing InstantWM 0.9.0. A dedicated current 2.0-era screenshot has not been captured, so the image is preserved here as a historical reference rather than a claim about the exact current build.</p>
-						</div>
-						<ul class="tag-list" aria-label="InstantWM traits">
-							<li>Lightweight</li>
-							<li>Tiling</li>
-							<li>Current option</li>
-						</ul>
-					</div>
-					<figure class="figure desktop-row__media">
+				<article class="desktop-item" id="instantwm">
+					<figure class="screenshot">
 						<img src="assets/web/instantwm-desktop.webp" width="1280" height="800" loading="lazy" alt="InstantWM desktop from the Silen 1.5 era with a dark terminal and tiled windows">
-						<figcaption><span class="fig-tag fig-tag--violet">Historical screenshot</span> InstantWM 0.9.0 on Silen 1.5. Current 2.0 visuals may differ.</figcaption>
+						<figcaption>Historical screenshot: InstantWM 0.9.0 on Silen 1.5. Current 2.0 visuals may differ.</figcaption>
 					</figure>
-				</div>
-
-				<div class="desktop-row" id="hyprland">
-					<div>
-						<div class="desktop-row__head">
-							<h2>Hyprland</h2>
-							<span class="status status--dev">In development / Afterglow</span>
+					<div class="desktop-body">
+						<div class="desktop-head">
+							<h2>InstantWM</h2>
+							<span class="badge badge--available">Available / Lightweight</span>
 						</div>
-						<p class="desktop-row__meta">Dynamic tiling / planned for Afterglow 2.5</p>
+						<div class="prose">
+							<p>InstantWM is the current lightweight tiling desktop option in the Silen lineup, aimed at users who want a compact window manager session without the full COSMIC stack.</p>
+							<p>The available screenshot is from the Silen 1.5 era and shows InstantWM 0.9.0. A current 2.0-era screenshot has not been captured, so the image is kept as a historical reference rather than a claim about the exact current build.</p>
+						</div>
+					</div>
+				</article>
+
+				<article class="desktop-item" id="hyprland">
+					<figure class="screenshot">
+						<img src="assets/web/hyprland-dev.webp" width="1280" height="800" loading="lazy" alt="Hyprland desktop session inside a QEMU development image">
+						<figcaption>Development artifact: Hyprland edition in a QEMU test image. Not a published 2.0 download.</figcaption>
+					</figure>
+					<div class="desktop-body">
+						<div class="desktop-head">
+							<h2>Hyprland</h2>
+							<span class="badge badge--dev">In development / Afterglow</span>
+						</div>
 						<div class="prose">
 							<p>Hyprland is a dynamic tiling Wayland compositor. A Silen Hyprland edition is being prepared for Afterglow 2.5, with build targets for standard graphics, NVIDIA 610 and NVIDIA Legacy 580.</p>
 							<p>It is not available in the public Event Horizon 2.0 downloads. The development configuration uses the upstream example configuration, with Super+Q for Kitty, Super+C to close a window and Super with a number to switch workspaces.</p>
 						</div>
-						<ul class="tag-list" aria-label="Hyprland traits">
-							<li>Wayland</li>
-							<li>Dynamic tiling</li>
-							<li>In development</li>
-							<li>Afterglow</li>
-						</ul>
 						<div class="btn-row">
 							<a class="btn" href="afterglow.html">Afterglow 2.5 status</a>
 						</div>
 					</div>
-					<figure class="figure desktop-row__media">
-						<img src="assets/web/hyprland-dev.webp" width="1280" height="800" loading="lazy" alt="Hyprland desktop session inside a QEMU development image">
-						<figcaption><span class="fig-tag fig-tag--violet">Development artifact</span> Hyprland edition in a QEMU test image. This is not a published 2.0 download.</figcaption>
-					</figure>
-				</div>
+				</article>
 
-				<div class="desktop-row desktop-row--flip" id="umbriel">
-					<div>
-						<div class="desktop-row__head">
-							<h2>Umbriel-Noctalia</h2>
-							<span class="status status--soon">Coming soon</span>
-						</div>
-						<p class="desktop-row__meta">Wayland compositor / Noctalia project</p>
-						<div class="prose">
-							<p>Umbriel is a compositor from Noctalia, not a Silen project. Silen's Umbriel-Noctalia edition is being prepared as a future Wayland desktop option with recipes in the packages repository and local build targets for testing.</p>
-							<p>No public ISO or signed package publication is available yet. The screenshot is from a local development VM and shows the current work, not a released edition.</p>
-						</div>
-						<ul class="tag-list" aria-label="Umbriel traits">
-							<li>Wayland</li>
-							<li>Noctalia</li>
-							<li>Coming soon</li>
-						</ul>
-					</div>
-					<figure class="figure desktop-row__media">
+				<article class="desktop-item" id="umbriel">
+					<figure class="screenshot">
 						<img src="assets/web/umbriel-dev.webp" width="1280" height="800" loading="lazy" alt="Umbriel edition test image in QEMU with a launcher and terminal">
-						<figcaption><span class="fig-tag fig-tag--violet">Development artifact</span> Umbriel test image in QEMU. Not part of the public 2.0 release.</figcaption>
+						<figcaption>Development artifact: Umbriel test image in QEMU. Not part of the public 2.0 release.</figcaption>
 					</figure>
-				</div>
-
-				<div class="desktop-row" id="niri">
-					<div>
-						<div class="desktop-row__head">
-							<h2>Niri</h2>
-							<span class="status status--soon">Coming soon</span>
+					<div class="desktop-body">
+						<div class="desktop-head">
+							<h2>Umbriel-Noctalia</h2>
+							<span class="badge badge--soon">Coming soon</span>
 						</div>
-						<p class="desktop-row__meta">Scrollable tiling / not published</p>
+						<div class="prose">
+							<p>Umbriel is a compositor from the Noctalia project, not a Silen project. Silen's Umbriel-Noctalia edition is being prepared as a future Wayland desktop option with recipes in the packages repository and local build targets for testing.</p>
+							<p>No public ISO or signed package publication is available yet. The screenshot is from a local development VM and shows current work, not a released edition.</p>
+						</div>
+					</div>
+				</article>
+
+				<article class="desktop-item" id="niri">
+					<figure class="screenshot">
+						<img src="assets/web/niri-dev.webp" width="1280" height="800" loading="lazy" alt="Niri edition test image in QEMU showing a desktop session">
+						<figcaption>Development artifact: Niri test image in QEMU. Not part of the public 2.0 release.</figcaption>
+					</figure>
+					<div class="desktop-body">
+						<div class="desktop-head">
+							<h2>Niri</h2>
+							<span class="badge badge--soon">Coming soon</span>
+						</div>
 						<div class="prose">
 							<p>Niri is a scrollable tiling Wayland compositor. The Silen Niri edition exists in the project build system for local testing. It shares the Wayland base with the other editions and starts XWayland through xwayland-satellite.</p>
 							<p>No public ISO or signed package publication is available yet. The screenshot is from a local development VM and does not represent a published release.</p>
 						</div>
-						<ul class="tag-list" aria-label="Niri traits">
-							<li>Wayland</li>
-							<li>Scrollable tiling</li>
-							<li>Coming soon</li>
-						</ul>
 					</div>
-					<figure class="figure desktop-row__media">
-						<img src="assets/web/niri-dev.webp" width="1280" height="800" loading="lazy" alt="Niri edition test image in QEMU showing a desktop session">
-						<figcaption><span class="fig-tag fig-tag--violet">Development artifact</span> Niri test image in QEMU. Not part of the public 2.0 release.</figcaption>
-					</figure>
-				</div>
+				</article>
 			</div>
 		</section>
 
-		<section class="section section--soft" id="shared-base" aria-labelledby="shared-base-heading">
+		<section class="section section--alt" id="shared-base" aria-labelledby="shared-base-heading">
 			<div class="wrap split">
 				<div>
-					<p class="eyebrow">Shared foundation</p>
-					<h2 id="shared-base-heading">One Wayland base for every edition.</h2>
+					<h2 id="shared-base-heading">Shared Wayland base</h2>
 				</div>
-				<div class="prose">
-					<p>COSMIC, Umbriel, Niri and Hyprland share a Wayland base with Mesa, XWayland, PipeWire, WirePlumber, SPK, Flatpak and the Qt installer. The development editions also use Mako for notifications, the GTK portal for file selection and settings, and the wlr portal for screenshot and screen sharing requests.</p>
-					<p>Public Event Horizon 2.0 images ship COSMIC. The additional editions are built locally during development and will become public when their packages and images are published.</p>
-				</div>
-			</div>
-		</section>
-
-		<section class="section" id="labels" aria-labelledby="labels-heading">
-			<div class="wrap">
-				<div class="section-head">
-					<div>
-						<p class="eyebrow">Status labels</p>
-						<h2 id="labels-heading">What each label means.</h2>
+				<div>
+					<div class="prose">
+						<p>COSMIC, Umbriel, Niri and Hyprland share a Wayland base with Mesa, XWayland, PipeWire, WirePlumber, SPK, Flatpak and the Qt installer. The development editions also use Mako for notifications, the GTK portal for file selection and settings, and the wlr portal for screenshot and screen sharing requests.</p>
+						<p>Public Event Horizon 2.0 images ship COSMIC. The additional editions are built locally during development and will become public when their packages and images are published.</p>
 					</div>
-					<div class="section-head__body prose">
-						<p>Desktop status labels describe what exists today, not what is planned. A development artifact or test image is not a public download.</p>
+					<div class="btn-row">
+						<a class="btn btn--primary" href="download.html">Download Event Horizon 2.0</a>
+						<a class="btn" href="docs.html#desktops">Desktop documentation</a>
 					</div>
-				</div>
-				<dl class="spec-table">
-					<div class="spec-table__row">
-						<dt>Available / Default</dt>
-						<dd><strong>COSMIC.</strong> Ships on Event Horizon 2.0 and is the desktop you get by default.</dd>
-					</div>
-					<div class="spec-table__row">
-						<dt>Available / Lightweight</dt>
-						<dd><strong>InstantWM.</strong> The current lightweight tiling option in the Silen desktop lineup.</dd>
-					</div>
-					<div class="spec-table__row">
-						<dt>In development</dt>
-						<dd><strong>Hyprland.</strong> Active work for Afterglow 2.5. Build targets and configuration exist in the project, but no public ISO is published.</dd>
-					</div>
-					<div class="spec-table__row">
-						<dt>Coming soon</dt>
-						<dd><strong>Umbriel-Noctalia and Niri.</strong> Wayland editions in local development builds. They are not available as public downloads or published packages yet.</dd>
-					</div>
-				</dl>
-				<div class="btn-row">
-					<a class="btn btn--primary" href="download.html">Download Event Horizon 2.0</a>
-					<a class="btn" href="afterglow.html">Afterglow 2.5 status</a>
-					<a class="btn" href="docs.html#desktops">Desktop documentation</a>
 				</div>
 			</div>
 		</section>
 	</main>
 
 	<footer class="site-footer" id="footer">
-		<div class="wrap footer-grid">
+		<div class="wrap footer-inner">
 			<div class="footer-brand">
 				<a class="brand" href="index.html" aria-label="Silen Linux home">
-					<img src="assets/silen-icon-96.png?v=3" alt="" width="28" height="28">
-					<span><span class="brand-name">Silen Linux</span><span class="brand-tag">Independent Linux</span></span>
+					<img src="assets/silen-icon-96.png?v=3" alt="" width="26" height="26">
+					<span>Silen Linux</span>
 				</a>
-				<p class="footer-slogan">Reliable by default. Powerful when you want it.</p>
+				<p>&copy; Silen Linux. Independent Linux distribution.</p>
 			</div>
-			<div>
-				<h2 class="footer-heading">Project</h2>
-				<ul class="footer-list">
-					<li><a href="about.html">About</a></li>
-					<li><a href="desktop.html">Desktops</a></li>
-					<li><a href="afterglow.html">Afterglow 2.5</a></li>
-					<li><a href="docs.html">Documentation</a></li>
-				</ul>
-			</div>
-			<div>
-				<h2 class="footer-heading">Software</h2>
-				<ul class="footer-list">
-					<li><a href="download.html">Downloads</a></li>
-					<li><a href="packages/">Packages</a></li>
-					<li><a href="docs.html#spk">SPK commands</a></li>
-					<li><a href="search/">Web search</a></li>
-				</ul>
-			</div>
-			<div>
-				<h2 class="footer-heading">Community</h2>
-				<ul class="footer-list">
-					<li><a href="community.html">Community</a></li>
-					<li><a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">GitHub</a></li>
-					<li><a href="https://github.com/SilenLinux/packages" target="_blank" rel="noopener">Package recipes</a></li>
-					<li><a href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Discord</a></li>
-				</ul>
-			</div>
-		</div>
-		<div class="wrap footer-bottom">
-			<p>&copy; Silen Linux</p>
-			<nav aria-label="Footer">
+			<nav class="footer-links" aria-label="Footer">
 				<a href="download.html">Downloads</a>
 				<a href="packages/">Packages</a>
 				<a href="docs.html">Documentation</a>
-				<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">Source</a>
+				<a href="search/">Search</a>
+				<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">GitHub</a>
+				<a href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Discord</a>
 			</nav>
 		</div>
 	</footer>

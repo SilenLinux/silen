@@ -4,7 +4,7 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta name="description" content="Silen Linux 2.0 Event Horizon is an independent rolling-release Linux for x86_64 UEFI systems with SPK, a signed repository, COSMIC desktop and an offline graphical installer.">
-	<meta name="theme-color" content="#0b0a0d">
+	<meta name="theme-color" content="#080B10">
 	<meta name="color-scheme" content="dark">
 	<link rel="icon" type="image/png" sizes="16x16" href="assets/silen-icon-16.png?v=3">
 	<link rel="icon" type="image/png" sizes="32x32" href="assets/silen-icon-32.png?v=3">
@@ -20,22 +20,18 @@
 	<meta property="og:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
-	<meta property="og:image:alt" content="Silen Linux preview card with the pulsar logo and site summary">
 	<meta property="og:site_name" content="Silen Linux">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="Silen Linux - Independent Rolling-Release Distribution">
 	<meta name="twitter:description" content="Silen Linux 2.0 Event Horizon is an independent rolling-release Linux for x86_64 UEFI systems with SPK, a signed repository, COSMIC desktop and an offline graphical installer.">
 	<meta name="twitter:image" content="https://silenlinux.org/assets/silen-preview.png?v=3">
-	<meta name="twitter:image:alt" content="Silen Linux preview card with the pulsar logo and site summary">
-	<link rel="stylesheet" href="css/style.css?v=3">
+	<link rel="preload" href="assets/fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="css/style.css?v=4">
 	<noscript>
 		<style>
-			@media (max-width: 1060px) {
-				.site-header { position: static; }
-				.header-inner { height: auto; min-height: var(--header-h); flex-wrap: wrap; gap: 0.5rem 1.5rem; padding-block: 0.65rem; }
-				.nav-toggle { display: none; }
-				.primary-nav { position: static; display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; width: 100%; max-height: none; padding: 0; border-bottom: 0; overflow: visible; }
-				.primary-nav a { padding: 0.35rem 0; border-bottom: 0; font-family: var(--font-body); font-size: 0.82rem; }
+			.nav-toggle { display: none; }
+			@media (max-width: 820px) {
+				.primary-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 8px 0 12px; }
 			}
 		</style>
 	</noscript>
@@ -46,8 +42,8 @@
 	<header class="site-header" id="nav">
 		<div class="header-inner">
 			<a class="brand" href="index.html" aria-label="Silen Linux home">
-				<img src="assets/silen-icon-96.png?v=3" alt="" width="28" height="28">
-				<span><span class="brand-name">Silen Linux</span><span class="brand-tag">Independent Linux</span></span>
+				<img src="assets/silen-icon-96.png?v=3" alt="" width="26" height="26">
+				<span>Silen Linux</span>
 			</a>
 			<button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
 				<span class="nav-toggle-line"></span>
@@ -58,8 +54,8 @@
 				<a href="download.html">Downloads</a>
 				<a href="packages/">Packages</a>
 				<a href="desktop.html">Desktops</a>
-				<a href="about.html">About</a>
 				<a href="docs.html">Documentation</a>
+				<a href="about.html">About</a>
 				<a href="community.html">Community</a>
 			</nav>
 		</div>
@@ -68,492 +64,231 @@
 	<main id="main">
 		<section class="hero" id="top" aria-labelledby="hero-title">
 			<div class="wrap hero-grid">
-				<div class="hero-copy">
-					<p class="eyebrow">Silen Linux 2.0 / Event Horizon</p>
-					<h1 id="hero-title">An independent Linux, <span class="hero-title-accent">built from the package up.</span></h1>
-					<p class="lead hero-lead">A rolling-release x86_64 distribution with its own package manager, signed repository, offline installer and COSMIC desktop.</p>
+				<div>
+					<h1 id="hero-title">Silen Linux</h1>
+					<p class="lead hero-lead">An independent rolling-release Linux distribution for x86_64 UEFI systems. Built on its own base, with the SPK package manager, a signed repository, an offline graphical installer and the COSMIC desktop.</p>
 					<div class="hero-actions">
 						<a class="btn btn--primary" href="download.html">Download 2.0</a>
 						<a class="btn" href="packages/">Search packages</a>
 					</div>
-					<div class="hero-meta">
-						<span><strong>Release</strong> 2.0 Event Horizon</span>
-						<span><strong>Target</strong> x86_64, UEFI</span>
-						<span><strong>Desktop</strong> COSMIC</span>
-					</div>
-				</div>
-				<div class="hero-media">
-					<figure class="figure">
-						<img src="assets/web/cosmic-workspaces.webp" width="1280" height="800" alt="COSMIC workspace overview with open application windows on Silen Linux" fetchpriority="high">
-						<figcaption><span class="fig-tag">COSMIC on Silen 2.0</span> Default desktop with tiling, floating windows and a workspace overview.</figcaption>
-					</figure>
-				</div>
-			</div>
-		</section>
-
-		<section class="wrap" aria-label="Project facts">
-			<div class="fact-row">
-				<div class="fact">
-					<p class="fact__value">2.0</p>
-					<p class="fact__label">Event Horizon release</p>
-				</div>
-				<div class="fact">
-					<p class="fact__value">3</p>
-					<p class="fact__label">ISO images</p>
-				</div>
-				<div class="fact">
-					<p class="fact__value">2</p>
-					<p class="fact__label">Published SPK branches</p>
-				</div>
-				<div class="fact">
-					<p class="fact__value">x86_64</p>
-					<p class="fact__label">UEFI target</p>
-				</div>
-			</div>
-		</section>
-
-		<section class="section" id="about" aria-labelledby="about-heading">
-			<div class="wrap split">
-				<div>
-					<p class="eyebrow">01 / Independent by design</p>
-					<h2 id="about-heading">Our own system, not a remix.</h2>
-				</div>
-				<div class="prose">
-					<p>Silen is not based on another distribution. The base, toolchain, packaging, repository signing and system tools are built and maintained by the project.</p>
-					<p>Event Horizon 2.0 moved Silen off its Fedora-based 1.x history. It is a rolling release for x86_64 PCs with UEFI, built on glibc, Bash and systemd with a merged <code>/usr</code>.</p>
-					<p>SPK installs native binary packages from a signed repository. The index uses Ed25519 signatures and every selected archive is checked by SHA-256 before installation. Flatpak runs alongside native packages rather than replacing them.</p>
-					<p><a class="arrow-link" href="about.html">More about Silen <span aria-hidden="true">&rarr;</span></a></p>
-				</div>
-			</div>
-		</section>
-
-		<section class="section section--soft" id="event-horizon" aria-labelledby="event-horizon-heading">
-			<div class="wrap">
-				<div class="release-feature">
-					<div>
-						<p class="eyebrow">02 / Current release</p>
-						<p class="release-number" aria-hidden="true">2<span>.0</span></p>
-						<p class="mono">Event Horizon / released 17 December 2026</p>
-					</div>
-					<div class="release-body">
-						<p class="status status--available">Available</p>
-						<h2 id="event-horizon-heading">Event Horizon 2.0</h2>
-						<p class="lead mt-md">The first independent Silen release: its own base and package manager, a signed repository, a graphical offline installer and a working COSMIC desktop.</p>
-						<dl class="release-meta-row">
-							<div>
-								<dt>Images</dt>
-								<dd>3 <span>Standard, NVIDIA and NVIDIA Legacy</span></dd>
-							</div>
-							<div>
-								<dt>Package manager</dt>
-								<dd>SPK 0.2.0 <span>Native packages, branches and updates</span></dd>
-							</div>
-							<div>
-								<dt>Desktop</dt>
-								<dd>COSMIC <span>Wayland session by default</span></dd>
-							</div>
-						</dl>
-						<div class="btn-row">
-							<a class="btn btn--primary" href="download.html">Download 2.0</a>
-							<a class="btn" href="https://github.com/SilenLinux/SilenLinux/releases/tag/2.0" target="_blank" rel="noopener">Release notes on GitHub</a>
-						</div>
-					</div>
-				</div>
-
-				<div class="split mt-lg">
-					<figure class="figure">
-						<img src="assets/web/installer-welcome.webp" width="1280" height="800" loading="lazy" alt="Install Silen welcome screen on the Event Horizon 2.0 live image">
-						<figcaption><span class="fig-tag">Offline installer</span> Install Silen opens from the live image and unpacks the prepared filesystem without downloading packages.</figcaption>
-					</figure>
-					<div>
-						<div class="prose">
-							<p>Event Horizon keeps the default application set light: Firefox, the COSMIC apps, Flatpak support, PipeWire audio and NetworkManager networking. The live session and installed system share the same Wayland base.</p>
-						</div>
-						<ul class="plain-list">
-							<li><strong>Independent base.</strong> Not derived from another distribution and no longer Fedora-based.</li>
-							<li><strong>SPK and signed repository.</strong> Ed25519 index signatures, SHA-256 archive checks, dependency resolution and ownership tracking.</li>
-							<li><strong>Graphical installer.</strong> Disk selection, partitioning, user creation, graphical login and Silen Welcome on first boot.</li>
-							<li><strong>Graphics profiles.</strong> Open-source graphics plus NVIDIA 610 and NVIDIA 580 legacy images.</li>
-							<li><strong>Rolling updates.</strong> Packages update through SPK instead of versioned distro upgrades.</li>
-						</ul>
-					</div>
-				</div>
-				<p class="note mt-lg"><strong>Hardware status:</strong> physical GPU and Wi-Fi testing is still pending, along with Secure Boot signing. The images are built and tested in virtual machines, but support on every machine is not guaranteed.</p>
-			</div>
-		</section>
-
-		<section class="section afterglow-band" id="afterglow" aria-labelledby="afterglow-heading">
-			<div class="wrap split">
-				<div class="afterglow-copy">
-					<p class="eyebrow eyebrow--violet">03 / Next release</p>
-					<h2 class="afterglow-title" id="afterglow-heading">Afterglow <span>2.5</span></h2>
-					<p class="status status--dev">In development</p>
-					<div class="prose">
-						<p>Afterglow is the codename for Silen Linux 2.5. It is the next release after Event Horizon 2.0 and is still in development. No Afterglow ISO has been published yet, so the 2.0 images remain the current downloads.</p>
-						<p>The work covers additional Wayland desktops, experimental Quickshell integration, continued SPK changes and installer and desktop integration improvements. These are development items, not finished features in 2.0.</p>
-					</div>
-					<div class="btn-row">
-						<a class="btn" href="afterglow.html">Follow Afterglow 2.5</a>
-						<a class="btn" href="desktop.html">Desktop roadmap</a>
-					</div>
-				</div>
-				<div>
-					<ul class="afterglow-list">
-						<li>
-							<span><strong>Hyprland edition</strong><br>Dynamic tiling Wayland desktop being prepared for Afterglow.</span>
-							<span class="status status--dev">In development</span>
-						</li>
-						<li>
-							<span><strong>Quickshell integration</strong><br>Experimental desktop shell work. The test builds are not part of the public release.</span>
-							<span class="status status--dev">Experimental</span>
-						</li>
-						<li>
-							<span><strong>Niri and Umbriel-Noctalia</strong><br>Additional Wayland editions in the project build system for local testing.</span>
-							<span class="status status--soon">Coming soon</span>
-						</li>
-						<li>
-							<span><strong>SPK and installer work</strong><br>Continued package manager, repository and desktop integration work.</span>
-							<span class="status status--dev">In development</span>
-						</li>
+					<ul class="inline-facts">
+						<li>Release 2.0 Event Horizon</li>
+						<li>x86_64 UEFI</li>
+						<li>COSMIC default</li>
 					</ul>
 				</div>
+				<figure class="screenshot">
+					<img src="assets/web/cosmic-workspaces.webp" width="1280" height="800" alt="COSMIC workspace overview with open application windows on Silen Linux" fetchpriority="high">
+					<figcaption>COSMIC on Silen 2.0. Default Wayland desktop with tiling, floating windows and a workspace overview.</figcaption>
+				</figure>
 			</div>
 		</section>
 
-		<section class="section" id="desktops" aria-labelledby="desktops-heading">
-			<div class="wrap">
-				<div class="section-head">
-					<div>
-						<p class="eyebrow">04 / Desktops</p>
-						<h2 id="desktops-heading">One default. More on the way.</h2>
-					</div>
-					<div class="section-head__body prose">
-						<p>COSMIC ships by default on Event Horizon 2.0. InstantWM is the current lightweight desktop option. Hyprland is in development for Afterglow 2.5, while Umbriel-Noctalia and Niri are coming soon and are not published downloads.</p>
-					</div>
-				</div>
-
-				<div class="desktop-feature">
-					<figure class="figure">
-						<img src="assets/web/cosmic-launcher.webp" width="1280" height="800" loading="lazy" alt="COSMIC application launcher showing installed applications on Silen Linux">
-						<figcaption><span class="fig-tag">COSMIC 1.12</span> Application launcher, settings, panel and dock come together in the default Silen desktop.</figcaption>
-					</figure>
-					<div class="desktop-rail" aria-label="Desktop availability">
-						<div class="desktop-item">
-							<span class="desktop-item__name">COSMIC</span>
-							<span class="status status--available">Available / Default</span>
-							<p class="desktop-item__desc">Modern Wayland desktop with tiling and floating windows, settings, launcher and panel.</p>
-						</div>
-						<div class="desktop-item">
-							<span class="desktop-item__name">InstantWM</span>
-							<span class="status status--available">Available / Lightweight</span>
-							<p class="desktop-item__desc">Current lightweight tiling option. The available screenshot is from the Silen 1.5 era.</p>
-						</div>
-						<div class="desktop-item">
-							<span class="desktop-item__name">Hyprland</span>
-							<span class="status status--dev">In development</span>
-							<p class="desktop-item__desc">Being prepared for Afterglow 2.5. Not available in the public 2.0 downloads.</p>
-						</div>
-						<div class="desktop-item">
-							<span class="desktop-item__name">Umbriel-Noctalia</span>
-							<span class="status status--soon">Coming soon</span>
-							<p class="desktop-item__desc">Umbriel from Noctalia, prepared as a Silen Wayland edition. Not published yet.</p>
-						</div>
-						<div class="desktop-item">
-							<span class="desktop-item__name">Niri</span>
-							<span class="status status--soon">Coming soon</span>
-							<p class="desktop-item__desc">Scrollable tiling Wayland desktop in local edition builds. Not published yet.</p>
-						</div>
-					</div>
-				</div>
-				<div class="btn-row">
-					<a class="btn" href="desktop.html">Compare desktops</a>
-					<a class="btn" href="afterglow.html">Afterglow 2.5 status</a>
-				</div>
-			</div>
-		</section>
-
-		<section class="section section--soft" id="spk" aria-labelledby="spk-heading">
+		<section class="section section--alt" id="release" aria-labelledby="release-heading">
 			<div class="wrap split">
 				<div>
-					<p class="eyebrow">05 / SPK</p>
-					<h2 id="spk-heading">The package manager is part of the system.</h2>
-					<div class="prose mt-md">
-						<p>SPK is Silen's package manager, written in Go. It installs native <code>.spk</code> binary packages, verifies the signed repository index, checks archive SHA-256 digests, resolves dependencies and tracks which package owns each file.</p>
-						<p>Main and testing branches are published from the signed repository. <code>spk search</code>, <code>spk info</code> and <code>spk branch</code> read repository state without root. Syncing, installing, removing and updating need root.</p>
+					<div class="heading-row">
+						<h2 id="release-heading">2.0 Event Horizon</h2>
+						<span class="badge badge--available">Available</span>
+					</div>
+					<div class="prose">
+						<p>Event Horizon is the current release, published on 17 December 2026. It is the first independent Silen release: the base, SPK, signed repository, offline installer and COSMIC desktop are all part of one system.</p>
+						<p>Three x86_64 UEFI images are available: Standard for open-source graphics, NVIDIA for the 610 driver branch and NVIDIA Legacy for the 580 branch.</p>
 					</div>
 					<div class="btn-row">
-						<a class="btn" href="docs.html#spk">SPK command reference</a>
-						<a class="btn" href="https://github.com/SilenLinux/spk" target="_blank" rel="noopener">SPK on GitHub</a>
+						<a class="btn btn--primary" href="download.html">Downloads and checksums</a>
+						<a class="btn" href="https://github.com/SilenLinux/SilenLinux/releases/tag/2.0" target="_blank" rel="noopener">Release notes on GitHub</a>
 					</div>
 				</div>
-				<div class="terminal" aria-label="Example SPK commands">
-					<div class="terminal__bar"><span>silen / spk session</span><span>spk 0.2.0</span></div>
-					<div class="terminal__body">
-						<div class="term-line"><span class="term-prompt">$</span><span class="term-cmd">spk search firefox</span></div>
-						<div class="term-line"><span class="term-comment"># queries the synced signed index</span></div>
-						<div class="term-line"><span class="term-prompt">$</span><span class="term-cmd">spk info firefox</span></div>
-						<div class="term-line"><span class="term-comment"># shows version, dependencies and package details</span></div>
-						<div class="term-line"><span class="term-prompt">#</span><span class="term-cmd">sudo spk sync</span></div>
-						<div class="term-line"><span class="term-comment"># refreshes the active branch index</span></div>
-						<div class="term-line"><span class="term-prompt">#</span><span class="term-cmd">sudo spk get firefox</span></div>
-						<div class="term-line"><span class="term-comment"># installs the package and its dependencies</span></div>
-					</div>
+				<div>
+					<dl class="facts">
+						<div class="fact">
+							<dt>Release</dt>
+							<dd><strong>2.0 Event Horizon</strong></dd>
+						</div>
+						<div class="fact">
+							<dt>Published</dt>
+							<dd>17 December 2026</dd>
+						</div>
+						<div class="fact">
+							<dt>Images</dt>
+							<dd>Standard, NVIDIA, NVIDIA Legacy</dd>
+						</div>
+						<div class="fact">
+							<dt>Desktop</dt>
+							<dd>COSMIC on Wayland</dd>
+						</div>
+						<div class="fact">
+							<dt>Package manager</dt>
+							<dd>SPK 0.2.0</dd>
+						</div>
+					</dl>
+					<p class="note mt-md"><strong>Hardware status:</strong> physical GPU and Wi-Fi testing and Secure Boot signing are still pending. The images are built and tested in virtual machines, but support on every machine is not guaranteed.</p>
 				</div>
-			</div>
-			<div class="wrap mt-md">
-				<p class="mono">Examples use the current published package index. Experimental index not published.</p>
 			</div>
 		</section>
 
-		<section class="section" id="finder" aria-labelledby="finder-heading">
+		<section class="section" id="spk" aria-labelledby="spk-heading">
 			<div class="wrap">
-				<div class="section-head">
+				<div class="split">
 					<div>
-						<p class="eyebrow">06 / Package finder</p>
-						<h2 id="finder-heading">Search the signed index.</h2>
+						<h2 id="spk-heading">SPK package manager</h2>
+						<div class="prose mt-md">
+							<p>SPK is written in Go and is the native package manager for Silen. It installs <code>.spk</code> binary packages, verifies the signed repository index, checks each archive SHA-256 digest, resolves dependencies and tracks installed files.</p>
+							<p>Main and testing branches are published from the signed repository. Search, info and branch queries work as a regular user; syncing, installing, removing and updating need root.</p>
+						</div>
+						<div class="btn-row">
+							<a class="btn" href="docs.html#spk">SPK command reference</a>
+							<a class="btn" href="https://github.com/SilenLinux/spk" target="_blank" rel="noopener">SPK on GitHub</a>
+						</div>
 					</div>
-					<div class="section-head__body prose">
-						<p>Filter the current main branch by package name, version or dependency. Open any result for dependencies, build details, archive links and the exact install command. The full finder also supports testing and branch switching.</p>
+					<div>
+						<h3 class="block-title">Common commands</h3>
+						<div class="commands">
+							<div class="command"><code>spk search firefox</code><span>Search the synced index</span></div>
+							<div class="command"><code>spk info firefox</code><span>Show version, dependencies and details</span></div>
+							<div class="command"><code>sudo spk sync</code><span>Refresh the active branch index</span></div>
+							<div class="command"><code>sudo spk get firefox</code><span>Install a package and its dependencies</span></div>
+							<div class="command"><code>sudo spk update</code><span>Upgrade installed packages</span></div>
+						</div>
 					</div>
 				</div>
 
-				<div class="finder home-finder">
-					<form class="finder__form" id="home-finder-form" role="search" action="packages/">
+				<div class="home-finder mt-lg">
+					<h3 class="block-title">Search main packages</h3>
+					<form class="finder-form" id="home-finder-form" role="search" action="packages/">
 						<label class="visually-hidden" for="home-finder-input">Search packages in main</label>
-						<span class="finder__prompt" aria-hidden="true">$</span>
-						<input class="finder__input" id="home-finder-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="spk search firefox">
-						<button class="finder__submit" type="submit">Open finder</button>
+						<input class="finder-input" id="home-finder-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search by package name, version, description or dependency">
+						<button class="btn btn--primary" type="submit">Open finder</button>
 					</form>
-					<div class="finder__chips">
-						<span class="mono">Try</span>
+					<div class="finder-chips">
+						<span>Try</span>
 						<button class="chip" type="button" data-home-query="firefox">firefox</button>
 						<button class="chip" type="button" data-home-query="cosmic">cosmic</button>
 						<button class="chip" type="button" data-home-query="git">git</button>
 						<button class="chip" type="button" data-home-query="flatpak">flatpak</button>
-						<button class="chip" type="button" data-home-query="spk">spk</button>
 					</div>
-					<div class="finder__meta" id="home-finder-meta" aria-live="polite">Loading package index.</div>
-					<ul class="finder__results" id="home-finder-list">
-						<li>
-							<a class="finder__result" href="packages/?name=firefox&amp;branch=main">
-								<span><span class="finder__name">firefox</span><span class="finder__desc">Mozilla Firefox web browser from the official Linux binary archive</span></span>
-								<span class="finder__ver">162.0-1</span>
-							</a>
-						</li>
-						<li>
-							<a class="finder__result" href="packages/?name=cosmic-comp&amp;branch=main">
-								<span><span class="finder__name">cosmic-comp</span><span class="finder__desc">Wayland compositor for COSMIC Epoch</span></span>
-								<span class="finder__ver">1.12.0-2</span>
-							</a>
-						</li>
-						<li>
-							<a class="finder__result" href="packages/?name=git&amp;branch=main">
-								<span><span class="finder__name">git</span><span class="finder__desc">Distributed version control system</span></span>
-								<span class="finder__ver">2.56.1-1</span>
-							</a>
-						</li>
-						<li>
-							<a class="finder__result" href="packages/?name=flatpak&amp;branch=main">
-								<span><span class="finder__name">flatpak</span><span class="finder__desc">Application distribution and sandboxing</span></span>
-								<span class="finder__ver">1.18.6-2</span>
-							</a>
-						</li>
-						<li>
-							<a class="finder__result" href="packages/?name=spk&amp;branch=main">
-								<span><span class="finder__name">spk</span><span class="finder__desc">Silen package manager and updater for existing installations</span></span>
-								<span class="finder__ver">0.2.0-1</span>
-							</a>
-						</li>
-					</ul>
-					<div class="btn-row">
-						<a class="btn btn--small" href="packages/">Open full package finder</a>
-						<a class="btn btn--small" href="packages/#pkg-file-section">Search package files</a>
-					</div>
+					<p class="finder-meta" id="home-finder-meta" aria-live="polite">Loading package index.</p>
+					<ul class="finder-results" id="home-finder-list"></ul>
 				</div>
 			</div>
 		</section>
 
-		<section class="section section--soft" id="features" aria-labelledby="features-heading">
+		<section class="section section--alt" id="desktops" aria-labelledby="desktops-heading">
 			<div class="wrap">
-				<div class="section-head">
-					<div>
-						<p class="eyebrow">07 / Project features</p>
-						<h2 id="features-heading">Built as one system.</h2>
-					</div>
-					<div class="section-head__body prose">
-						<p>Silen keeps the pieces connected: the base, package manager, repository, installer and desktop are developed together instead of assembled from another distribution's release cycle.</p>
-					</div>
-				</div>
-				<div class="ledger">
-					<div class="ledger__row">
-						<div class="ledger__num">01</div>
-						<h3 class="ledger__title">Independent base</h3>
-						<p class="ledger__body">glibc, Bash, systemd and a merged <code>/usr</code>, built from upstream sources with Silen's own toolchain and packaging. Not tied to another distro's release schedule.</p>
-					</div>
-					<div class="ledger__row">
-						<div class="ledger__num">02</div>
-						<h3 class="ledger__title">SPK package management</h3>
-						<p class="ledger__body">Native binary packages, dependency resolution, ownership tracking, install and remove commands, branch selection and package upgrades through one tool.</p>
-					</div>
-					<div class="ledger__row">
-						<div class="ledger__num">03</div>
-						<h3 class="ledger__title">Signed repository</h3>
-						<p class="ledger__body">Repository indexes are signed with Ed25519 and package archives are verified by SHA-256. The public index lists hundreds of packages for main and testing.</p>
-					</div>
-					<div class="ledger__row">
-						<div class="ledger__num">04</div>
-						<h3 class="ledger__title">Rolling release</h3>
-						<p class="ledger__body">Packages update as they are ready rather than waiting for a versioned distribution upgrade. Kernel changes are coordinated with boot files.</p>
-					</div>
-					<div class="ledger__row">
-						<div class="ledger__num">05</div>
-						<h3 class="ledger__title">Wayland desktop work</h3>
-						<p class="ledger__body">COSMIC is the default. InstantWM is the lightweight option, and the Wayland editions for Afterglow share Mesa, XWayland, PipeWire, WirePlumber, SPK, Flatpak and the Qt installer.</p>
-					</div>
-					<div class="ledger__row">
-						<div class="ledger__num">06</div>
-						<h3 class="ledger__title">Open source</h3>
-						<p class="ledger__body">Source code, package recipes and SPK live on GitHub. Issues and pull requests are welcome, and the package database is generated from the same signed indexes the system uses.</p>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<section class="section" id="download" aria-labelledby="download-heading">
-			<div class="wrap">
-				<div class="section-head">
-					<div>
-						<p class="eyebrow">08 / Download and install</p>
-						<h2 id="download-heading">Pick the image for your graphics stack.</h2>
-					</div>
-					<div class="section-head__body prose">
-						<p>All three Event Horizon 2.0 images target x86_64 UEFI systems. Verify the SHA-256 checksum on the downloads page before writing an image to USB.</p>
-					</div>
-				</div>
-
-				<div class="iso-list">
-					<article class="iso" id="iso-standard" aria-labelledby="home-iso-standard">
-						<div>
-							<div class="iso__head">
-								<h3 class="iso__name" id="home-iso-standard">Standard</h3>
-								<span class="iso__role">Intel, AMD and open-source graphics</span>
-							</div>
-							<p class="iso__desc">For systems using Mesa and open-source graphics drivers. This is the default image if you do not need a proprietary NVIDIA driver.</p>
-							<p class="iso__file"><code>silen-linux-x86_64.iso</code> / 1.13 GiB (1,215,166,464 bytes)</p>
-							<div class="iso__actions">
-								<a class="btn btn--primary" href="https://github.com/SilenLinux/SilenLinux/releases/download/2.0/silen-linux-x86_64.iso" target="_blank" rel="noopener">Download ISO</a>
-								<a class="btn" href="download.html?iso=standard#iso-standard">Details and checksum</a>
-							</div>
-						</div>
-						<dl class="iso__meta">
-							<dt>SHA-256</dt>
-							<dd><span class="iso__sha">2a932e5ef223a3433cfa19c2da202cc8bb605afe502e33acb678c11b8855fea9</span></dd>
-						</dl>
-					</article>
-					<article class="iso" id="iso-nvidia" aria-labelledby="home-iso-nvidia">
-						<div>
-							<div class="iso__head">
-								<h3 class="iso__name" id="home-iso-nvidia">NVIDIA</h3>
-								<span class="iso__role">NVIDIA 610 series</span>
-							</div>
-							<p class="iso__desc">For newer NVIDIA cards on the current proprietary driver branch, with the matching driver packages included on the image.</p>
-							<p class="iso__file"><code>silen-linux-nvidia-x86_64.iso</code> / 1.41 GiB (1,509,236,736 bytes)</p>
-							<div class="iso__actions">
-								<a class="btn btn--primary" href="https://github.com/SilenLinux/SilenLinux/releases/download/2.0/silen-linux-nvidia-x86_64.iso" target="_blank" rel="noopener">Download ISO</a>
-								<a class="btn" href="download.html?iso=nvidia#iso-nvidia">Details and checksum</a>
-							</div>
-						</div>
-						<dl class="iso__meta">
-							<dt>SHA-256</dt>
-							<dd><span class="iso__sha">7ed023b6a094bdfb0ac7de046ecc09417cb98ec4039dcdb2e5452a90dd0ed15e</span></dd>
-						</dl>
-					</article>
-					<article class="iso" id="iso-nvidia-legacy" aria-labelledby="home-iso-nvidia-legacy">
-						<div>
-							<div class="iso__head">
-								<h3 class="iso__name" id="home-iso-nvidia-legacy">NVIDIA Legacy</h3>
-								<span class="iso__role">NVIDIA 580 series</span>
-							</div>
-							<p class="iso__desc">For older NVIDIA cards supported by the legacy 580 driver branch. Check NVIDIA's supported products list before downloading.</p>
-							<p class="iso__file"><code>silen-linux-nvidia-legacy-x86_64.iso</code> / 1.55 GiB (1,661,859,840 bytes)</p>
-							<div class="iso__actions">
-								<a class="btn btn--primary" href="https://github.com/SilenLinux/SilenLinux/releases/download/2.0/silen-linux-nvidia-legacy-x86_64.iso" target="_blank" rel="noopener">Download ISO</a>
-								<a class="btn" href="download.html?iso=nvidia-legacy#iso-nvidia-legacy">Details and checksum</a>
-							</div>
-						</div>
-						<dl class="iso__meta">
-							<dt>SHA-256</dt>
-							<dd><span class="iso__sha">d7c614be3509dea43cac13136276e31edfb7de5fbc332c685bd7698efeccdb8a</span></dd>
-						</dl>
-					</article>
-				</div>
-
-				<div class="split mt-lg">
-					<figure class="figure">
-						<img src="assets/web/installer-review.webp" width="1280" height="800" loading="lazy" alt="Install Silen review step showing the chosen disk and installation settings">
-						<figcaption><span class="fig-tag">Review and install</span> The installer prepares the disk and unpacks the Silen filesystem straight from the live image.</figcaption>
+				<div class="split">
+					<figure class="screenshot">
+						<img src="assets/web/cosmic-launcher.webp" width="1280" height="800" loading="lazy" alt="COSMIC application launcher showing installed applications on Silen Linux">
+						<figcaption>COSMIC application launcher on Silen 2.0.</figcaption>
 					</figure>
 					<div>
-						<p class="eyebrow">Three steps to a running system</p>
-						<ol class="steps">
-							<li>
-								<h3>Verify the image</h3>
-								<p>Download one ISO and the SHA-256SUMS file from the downloads page, then check the digest before writing anything to USB.</p>
+						<h2 id="desktops-heading">Desktops</h2>
+						<ul class="item-list mt-md">
+							<li class="item">
+								<strong>COSMIC</strong>
+								<span class="badge badge--available">Available / Default</span>
+								<p>Wayland desktop with tiling and floating windows, launcher, panel, dock and settings.</p>
 							</li>
-							<li>
-								<h3>Write USB and boot UEFI</h3>
-								<p>Write the ISO to a USB drive and boot the target machine in UEFI mode. The live image starts COSMIC on tty1 and opens Install Silen once.</p>
+							<li class="item">
+								<strong>InstantWM</strong>
+								<span class="badge badge--available">Available / Lightweight</span>
+								<p>Lightweight tiling option. The available screenshot is from the Silen 1.5 era.</p>
 							</li>
-							<li>
-								<h3>Install offline</h3>
-								<p>Use the graphical installer to select the disk and create your account. The installed system boots to a graphical login and opens Silen Welcome on first boot.</p>
+							<li class="item">
+								<strong>Hyprland</strong>
+								<span class="badge badge--dev">In development</span>
+								<p>Dynamic tiling edition being prepared for Afterglow 2.5. Not in the public 2.0 downloads.</p>
 							</li>
-						</ol>
+							<li class="item">
+								<strong>Umbriel-Noctalia</strong>
+								<span class="badge badge--soon">Coming soon</span>
+								<p>Umbriel compositor from Noctalia, tested in local builds. Not published yet.</p>
+							</li>
+							<li class="item">
+								<strong>Niri</strong>
+								<span class="badge badge--soon">Coming soon</span>
+								<p>Scrollable tiling compositor in local edition builds. Not published yet.</p>
+							</li>
+						</ul>
 						<div class="btn-row">
-							<a class="btn btn--primary" href="download.html">Downloads and checksums</a>
-							<a class="btn" href="docs.html#install">Installation guide</a>
+							<a class="btn" href="desktop.html">Desktop details</a>
+							<a class="btn" href="afterglow.html">Afterglow 2.5 status</a>
 						</div>
 					</div>
 				</div>
-				<p class="note note--warn mt-md"><strong>Before you start:</strong> the installer writes to the selected disk. Back up important data first. Live session changes are temporary until you install.</p>
 			</div>
 		</section>
 
-		<section class="section section--deep" id="community" aria-labelledby="community-heading">
-			<div class="wrap community-grid">
+		<section class="section" id="afterglow" aria-labelledby="afterglow-heading">
+			<div class="wrap split">
 				<div>
-					<p class="eyebrow">09 / Community</p>
-					<h2 id="community-heading">Built in the open.</h2>
-					<div class="prose mt-md">
-						<p>Silen is a small project maintained by Avren, with website redesign work and contributions from <a href="https://github.com/pb9e" target="_blank" rel="noopener">pb9e</a>. Source code, release artifacts, package recipes and SPK are public on GitHub.</p>
-						<p>If you find a bug or want to help, open an issue or pull request on GitHub, or ask on Discord. Hardware test reports are useful while physical GPU, Wi-Fi and Secure Boot support are still being checked.</p>
+					<div class="heading-row">
+						<h2 id="afterglow-heading">Afterglow 2.5</h2>
+						<span class="badge badge--dev">In development</span>
+					</div>
+					<div class="prose">
+						<p>Afterglow is the next Silen release. It is still in development and no public ISO has been published, so Event Horizon 2.0 remains the current download.</p>
+						<p>The 2.5 cycle covers additional Wayland desktops, experimental Quickshell integration, installer and desktop integration work, and continued SPK improvements.</p>
 					</div>
 					<div class="btn-row">
-						<a class="btn btn--primary" href="community.html">Community links</a>
-						<a class="btn" href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">Source on GitHub</a>
+						<a class="btn" href="afterglow.html">Afterglow 2.5 status</a>
+					</div>
+				</div>
+				<ul class="item-list">
+					<li class="item">
+						<strong>Hyprland edition</strong>
+						<span class="badge badge--dev">In development</span>
+						<p>Build targets for Standard, NVIDIA 610 and NVIDIA Legacy 580 graphics.</p>
+					</li>
+					<li class="item">
+						<strong>Quickshell integration</strong>
+						<span class="badge badge--dev">Experimental</span>
+						<p>Test builds are excluded from public releases while packaging and Wayland testing are unfinished.</p>
+					</li>
+					<li class="item">
+						<strong>Niri and Umbriel-Noctalia editions</strong>
+						<span class="badge badge--soon">Coming soon</span>
+						<p>Additional Wayland editions tested in local VM builds, not published downloads.</p>
+					</li>
+					<li class="item">
+						<strong>SPK improvements</strong>
+						<span class="badge badge--dev">In development</span>
+						<p>Packaging, repository index sync, branch handling and upgrade work.</p>
+					</li>
+				</ul>
+			</div>
+		</section>
+
+		<section class="section section--alt" id="community" aria-labelledby="community-heading">
+			<div class="wrap split">
+				<div>
+					<h2 id="community-heading">Community</h2>
+					<div class="prose mt-md">
+						<p>Silen is a small project maintained by Avren, with website redesign work and contributions from <a href="https://github.com/pb9e" target="_blank" rel="noopener">pb9e</a>. Source code, package recipes and SPK are public on GitHub.</p>
+						<p>Issues, pull requests and hardware test reports are welcome. Physical GPU, Wi-Fi and Secure Boot testing is still pending.</p>
+					</div>
+					<div class="btn-row">
+						<a class="btn btn--primary" href="community.html">Community and contributing</a>
+						<a class="btn" href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">GitHub</a>
 						<a class="btn" href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Discord</a>
 					</div>
 				</div>
-				<div class="repo-list">
-					<a class="repo-row" href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">
-						<span class="repo-row__name">SilenLinux</span>
-						<span class="repo-row__desc">Distribution source, build system, installer and release artifacts.</span>
-						<span class="arrow-link">GitHub <span aria-hidden="true">&rarr;</span></span>
+				<div class="link-list">
+					<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">
+						<strong>SilenLinux</strong>
+						<span>Distribution source, build system, installer and releases.</span>
 					</a>
-					<a class="repo-row" href="https://github.com/SilenLinux/packages" target="_blank" rel="noopener">
-						<span class="repo-row__name">packages</span>
-						<span class="repo-row__desc">SPKBUILD recipes, desktop configuration and signed repository publication.</span>
-						<span class="arrow-link">GitHub <span aria-hidden="true">&rarr;</span></span>
+					<a href="https://github.com/SilenLinux/packages" target="_blank" rel="noopener">
+						<strong>packages</strong>
+						<span>SPKBUILD recipes, desktop configuration and repository publication.</span>
 					</a>
-					<a class="repo-row" href="https://github.com/SilenLinux/spk" target="_blank" rel="noopener">
-						<span class="repo-row__name">spk</span>
-						<span class="repo-row__desc">The Go package manager, repository tooling and archive specification.</span>
-						<span class="arrow-link">GitHub <span aria-hidden="true">&rarr;</span></span>
+					<a href="https://github.com/SilenLinux/spk" target="_blank" rel="noopener">
+						<strong>spk</strong>
+						<span>The Go package manager, archive format and release tooling.</span>
 					</a>
-					<a class="repo-row" href="https://github.com/SilenLinux/SilenLinux/releases" target="_blank" rel="noopener">
-						<span class="repo-row__name">Releases</span>
-						<span class="repo-row__desc">Current and previous ISO images, checksums and release pages.</span>
-						<span class="arrow-link">GitHub <span aria-hidden="true">&rarr;</span></span>
+					<a href="docs.html">
+						<strong>Documentation</strong>
+						<span>Installer, SPK, build and desktop notes.</span>
 					</a>
 				</div>
 			</div>
@@ -561,49 +296,21 @@
 	</main>
 
 	<footer class="site-footer" id="footer">
-		<div class="wrap footer-grid">
+		<div class="wrap footer-inner">
 			<div class="footer-brand">
 				<a class="brand" href="index.html" aria-label="Silen Linux home">
-					<img src="assets/silen-icon-96.png?v=3" alt="" width="28" height="28">
-					<span><span class="brand-name">Silen Linux</span><span class="brand-tag">Independent Linux</span></span>
+					<img src="assets/silen-icon-96.png?v=3" alt="" width="26" height="26">
+					<span>Silen Linux</span>
 				</a>
-				<p class="footer-slogan">Reliable by default. Powerful when you want it.</p>
+				<p>&copy; Silen Linux. Independent Linux distribution.</p>
 			</div>
-			<div>
-				<h2 class="footer-heading">Project</h2>
-				<ul class="footer-list">
-					<li><a href="about.html">About</a></li>
-					<li><a href="desktop.html">Desktops</a></li>
-					<li><a href="afterglow.html">Afterglow 2.5</a></li>
-					<li><a href="docs.html">Documentation</a></li>
-				</ul>
-			</div>
-			<div>
-				<h2 class="footer-heading">Software</h2>
-				<ul class="footer-list">
-					<li><a href="download.html">Downloads</a></li>
-					<li><a href="packages/">Packages</a></li>
-					<li><a href="docs.html#spk">SPK commands</a></li>
-					<li><a href="search/">Web search</a></li>
-				</ul>
-			</div>
-			<div>
-				<h2 class="footer-heading">Community</h2>
-				<ul class="footer-list">
-					<li><a href="community.html">Community</a></li>
-					<li><a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">GitHub</a></li>
-					<li><a href="https://github.com/SilenLinux/packages" target="_blank" rel="noopener">Package recipes</a></li>
-					<li><a href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Discord</a></li>
-				</ul>
-			</div>
-		</div>
-		<div class="wrap footer-bottom">
-			<p>&copy; Silen Linux</p>
-			<nav aria-label="Footer">
+			<nav class="footer-links" aria-label="Footer">
 				<a href="download.html">Downloads</a>
 				<a href="packages/">Packages</a>
 				<a href="docs.html">Documentation</a>
-				<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">Source</a>
+				<a href="search/">Search</a>
+				<a href="https://github.com/SilenLinux/SilenLinux" target="_blank" rel="noopener">GitHub</a>
+				<a href="https://discord.gg/dN5TVZDxtW" target="_blank" rel="noopener">Discord</a>
 			</nav>
 		</div>
 	</footer>

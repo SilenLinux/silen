@@ -5,7 +5,6 @@
 	const form = document.getElementById('home-finder-form');
 	const list = document.getElementById('home-finder-list');
 	const meta = document.getElementById('home-finder-meta');
-	const defaults = list ? list.innerHTML : '';
 
 	if (!input || !form || !list) return;
 
@@ -22,7 +21,7 @@
 	function defaultMeta() {
 		if (!records) return 'Loading package index.';
 		if (!records.length) return 'Package index is unavailable right now. Open the full package finder to retry.';
-		return records.length + ' packages in main. Type to filter by name, version or dependency.';
+		return records.length + ' packages in main. Search by name, version, description or dependency.';
 	}
 
 	async function loadRecords() {
@@ -63,10 +62,20 @@
 
 	function renderResults(query) {
 		if (!query) {
-			list.innerHTML = defaults;
+			list.innerHTML = '';
 			if (meta) meta.textContent = defaultMeta();
 			return;
 		}
+		if (!records) {
+			if (meta) meta.textContent = loading ? 'Loading package index.' : defaultMeta();
+			return;
+		}
+		if (!records.length) {
+			list.innerHTML = '<li class="finder-empty">Package index is unavailable right now. Open the full package finder to retry.</li>';
+			if (meta) meta.textContent = 'Package index is unavailable right now.';
+			return;
+		}
+
 		const q = query.toLowerCase();
 		const matches = records.filter((rec) => {
 			const hay = (rec.name + ' ' + (rec.version || '') + ' ' + (rec.description || '') + ' ' + (rec.depends || []).join(' ')).toLowerCase();
@@ -76,7 +85,8 @@
 		list.innerHTML = '';
 		if (!matches.length) {
 			const item = document.createElement('li');
-			item.innerHTML = '<div class="finder__result"><span class="finder__name">No matches in main</span><span class="finder__ver">Try another term</span></div>';
+			item.className = 'finder-empty';
+			item.textContent = 'No packages match "' + query + '" in main.';
 			list.appendChild(item);
 			if (meta) meta.textContent = '0 packages match "' + query + '" in main.';
 			return;
@@ -85,15 +95,16 @@
 		for (const rec of matches.slice(0, 6)) {
 			const item = document.createElement('li');
 			const link = document.createElement('a');
-			link.className = 'finder__result';
+			link.className = 'finder-result';
 			link.href = 'packages/?name=' + encodeURIComponent(rec.name) + '&branch=main';
-			const desc = rec.description || (rec.depends || []).join(', ');
-			link.innerHTML = '<span><span class="finder__name">' + esc(rec.name) + '</span><span class="finder__desc">' + esc(desc) + '</span></span><span class="finder__ver">' + esc(rec.version + '-' + rec.release) + '</span>';
+			const desc = rec.description || (rec.depends || []).join(', ') || 'No description';
+			link.innerHTML = '<span><span class="finder-name">' + esc(rec.name) + '</span><span class="finder-desc">' + esc(desc) + '</span></span><span class="finder-ver">' + esc(rec.version + '-' + rec.release) + '</span>';
 			item.appendChild(link);
 			list.appendChild(item);
 		}
 		if (meta) {
-			meta.textContent = matches.length + ' package' + (matches.length === 1 ? '' : 's') + ' match "' + query + '" in main.';
+			const shown = matches.length > 6 ? ' Showing first 6.' : '';
+			meta.textContent = matches.length + ' package' + (matches.length === 1 ? '' : 's') + ' match "' + query + '" in main.' + shown;
 		}
 	}
 
@@ -105,10 +116,6 @@
 		}
 		await loadRecords();
 		if (records === null) return;
-		if (!records.length) {
-			if (meta) meta.textContent = 'Package index is unavailable right now. Open the full package finder to retry.';
-			return;
-		}
 		renderResults(query);
 	}
 
