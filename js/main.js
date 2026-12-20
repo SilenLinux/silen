@@ -140,6 +140,31 @@ const navLinks = document.getElementById('nav-links');
 		});
 	}
 
+	function initScrollReveal() {
+		const items = document.querySelectorAll('.reveal');
+		if (!items.length) return;
+
+		if (REDUCED || !('IntersectionObserver' in window)) {
+			items.forEach((el) => el.classList.add('revealed'));
+			return;
+		}
+
+		const observer = new IntersectionObserver(
+			(entries) => {
+				entries.forEach((entry) => {
+					if (entry.isIntersecting) {
+						entry.target.classList.add('revealed');
+						observer.unobserve(entry.target);
+					}
+				});
+			},
+			{ threshold: 0.12, rootMargin: '0px 0px -80px 0px' }
+		);
+
+		items.forEach((el) => observer.observe(el));
+	}
+
+	initScrollReveal();
 	initNavigation();
 	initScrollSpy();
 	initAnchorScrolling();
