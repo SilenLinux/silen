@@ -1,1 +1,311 @@
-<h1>Niggers</h1>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Silen Linux</title>
+    <meta name="description" content="An independent rolling release Linux distribution">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+        :root {
+            --bg: #111113;
+            --fg: #e4e4e7;
+            --muted: #929298;
+            --accent: #b4a0e5;
+            --border: #29292e;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--fg);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+            padding: 0 25px;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 25px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--fg);
+        }
+
+        nav {
+            display: flex;
+            gap: 24px;
+        }
+
+        nav a {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        nav a:hover {
+            color: var(--fg);
+        }
+
+        .hero {
+            padding: 100px 0 70px;
+        }
+
+        h1 {
+            font-size: clamp(36px, 7vw, 64px);
+            font-weight: 600;
+            letter-spacing: -3px;
+            line-height: 1.2;
+            margin: 0 0 24px;
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: 500;
+            margin: 0 0 18px;
+        }
+
+        p {
+            color: var(--muted);
+            max-width: 650px;
+        }
+
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .button {
+            padding: 10px 20px;
+            border: 1px solid var(--border);
+            color: var(--fg);
+            transition: background 0.15s;
+        }
+
+        .button:hover {
+            background: var(--border);
+            text-decoration: none;
+        }
+
+        .primary {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: var(--bg);
+        }
+
+        .primary:hover {
+            background: #c6b6ed;
+        }
+
+        section {
+            padding: 35px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .details {
+            display: grid;
+            grid-template-columns: 180px 1fr;
+            gap: 12px;
+        }
+
+        .details span:nth-child(odd) {
+            color: var(--muted);
+        }
+
+        pre {
+            background: #17171a;
+            border: 1px solid var(--border);
+            padding: 20px;
+            overflow-x: auto;
+            font-family: inherit;
+            font-size: 13px;
+        }
+
+        .comment {
+            color: var(--muted);
+        }
+
+        .prompt {
+            color: var(--accent);
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 25px 0;
+            margin-top: 30px;
+            color: var(--muted);
+            font-size: 12px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 65px 0 45px;
+            }
+
+            .details {
+                grid-template-columns: 120px 1fr;
+            }
+
+            nav {
+                gap: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <header>
+            <a class="logo" href="/">silen</a>
+
+            <nav>
+                <a href="#about">about</a>
+                <a href="#spk">spk</a>
+                <a href="https://github.com/SilenLinux">github</a>
+            </nav>
+        </header>
+
+        <main>
+
+            <div class="hero">
+                <h1>silen linux</h1>
+
+                <p>
+                    an independent rolling release linux distribution
+                    built from scratch
+                </p>
+
+                <p>
+                    made for people who enjoy linux and want to
+                    configure their system however they want
+                </p>
+
+                <div class="links">
+                    <a class="button primary"
+                       href="https://github.com/SilenLinux/silen/releases">
+                        download
+                    </a>
+
+                    <a class="button"
+                       href="https://github.com/SilenLinux/silen">
+                        source code
+                    </a>
+                </div>
+            </div>
+
+            <section id="about">
+                <h2>about silen</h2>
+
+                <p>
+                    silen is an independent linux distribution with
+                    its own repositories package manager and installer
+                </p>
+
+                <p>
+                    the project is still in active development
+                    and contributions are always welcome
+                </p>
+            </section>
+
+            <section>
+                <h2>system</h2>
+
+                <div class="details">
+                    <span>architecture</span>
+                    <span>x86_64</span>
+
+                    <span>kernel</span>
+                    <span>linux</span>
+
+                    <span>init</span>
+                    <span>systemd</span>
+
+                    <span>package manager</span>
+                    <span>spk</span>
+
+                    <span>release model</span>
+                    <span>rolling release</span>
+
+                    <span>base</span>
+                    <span>independent</span>
+
+                    <span>installer</span>
+                    <span>qt6</span>
+                </div>
+            </section>
+
+            <section id="spk">
+                <h2>spk</h2>
+
+                <p>
+                    spk is the package manager developed for silen
+                    and written in go
+                </p>
+
+                <pre><span class="comment"># install a package</span>
+<span class="prompt">$</span> sudo spk get git
+
+<span class="comment"># update the system</span>
+<span class="prompt">$</span> sudo spk upgrade</pre>
+            </section>
+
+            <section>
+                <h2>development</h2>
+
+                <p>
+                    silen is open source and anyone can contribute
+                    report bugs or suggest changes on github
+                </p>
+
+                <a href="https://github.com/SilenLinux/silen">
+                    github.com/SilenLinux/silen
+                </a>
+            </section>
+
+        </main>
+
+        <footer>
+            <span>silen linux © 2026</span>
+            <a href="https://github.com/SilenLinux">github</a>
+        </footer>
+
+    </div>
+</body>
+</html>
