@@ -1,3 +1,72 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>info | silen linux</title><link rel="stylesheet" href="style.css"><script defer src="background.js"></script><script defer src="site.js"></script></head>
-<body><canvas id="rain" aria-hidden="true"></canvas><main><header><a class="brand" href="index.html">Silen Linux</a><nav aria-label="main navigation"><a href="index.html">[ home ]</a> <a href="downloads.html">[ downloads ]</a> <a href="info.html" aria-current="page">[ info ]</a> <a href="spk.html">[ spk ]</a> <a href="https://github.com/SilenLinux/silen">[ github ]</a></nav></header><article><div class="prompt">visitor@silen ~ $ cat info.txt</div><h1>about silen</h1><p>silen is an independent linux distro built from scratch with its own build system and repos</p><section><h2>system information</h2><dl class="info"><dt>architecture</dt><dd>x86_64</dd><dt>kernel</dt><dd>linux</dd><dt>init</dt><dd>systemd</dd><dt>package manager</dt><dd>spk / go</dd><dt>release model</dt><dd>rolling release</dd><dt>installer</dt><dd>qt6</dd></dl></section><section><h2>packages and updates</h2><p>spk handles package installation and system updates</p><a href="spk.html">[ spk commands ]</a></section><section><h2>desktop</h2><p>silen focuses on wayland with desktops such as hyprland and niri</p><p>desktop options depend on the iso</p></section><section><h2>development</h2><p>silen is still in development so feel free to report bugs or suggest packages on github</p><a href="https://github.com/SilenLinux/silen">[ source code ]</a> <a href="https://github.com/SilenLinux/silen/issues">[ report an issue ]</a></section></article></main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Silen Linux — Independent Rolling Release</title>
+  <meta name="description" content="Silen Linux is built from source with its own package repositories, SPK, a Qt installer and four Wayland desktops.">
+  <link rel="canonical" href="https://silenlinux.org/info.html">
+  <meta name="theme-color" content="#0b0910">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/silen-48.png">
+  <link rel="icon" href="/assets/silen.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Silen Linux">
+  <meta property="og:url" content="https://silenlinux.org/info.html">
+  <meta property="og:title" content="About Silen Linux — Independent Rolling Release">
+  <meta property="og:description" content="Silen Linux is built from source with its own package repositories, SPK, a Qt installer and four Wayland desktops.">
+  <meta property="og:image" content="https://silenlinux.org/assets/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Silen Linux purple pixel logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Silen Linux — Independent Rolling Release">
+  <meta name="twitter:description" content="Silen Linux is built from source with its own package repositories, SPK, a Qt installer and four Wayland desktops.">
+  <meta name="twitter:image" content="https://silenlinux.org/assets/social.png">
+  <meta name="twitter:image:alt" content="Silen Linux purple pixel logo">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "About Silen Linux — Independent Rolling Release", "description": "Silen Linux is built from source with its own package repositories, SPK, a Qt installer and four Wayland desktops.", "url": "https://silenlinux.org/info.html", "image": "https://silenlinux.org/assets/social.png", "publisher": {"@type": "Organization", "name": "Silen Linux", "url": "https://silenlinux.org/", "logo": "https://silenlinux.org/assets/silen-512.png", "sameAs": ["https://github.com/SilenLinux/SilenLinux"]}}</script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="background.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<main>
+  <header>
+    <a class="brand" href="./"><img src="assets/silen.svg" width="46" height="46" alt="">Silen Linux</a>
+    <nav aria-label="Main navigation">
+      <a href="./">[ home ]</a>
+      <a href="downloads.html">[ downloads ]</a>
+      <a href="info.html" aria-current="page">[ info ]</a>
+      <a href="spk.html">[ spk ]</a>
+      <a href="https://github.com/SilenLinux/SilenLinux">[ GitHub ]</a>
+    </nav>
+  </header>
+  <article>
+    <div class="prompt">visitor@silen ~ $ cat info.txt</div>
+    <h1>About Silen Linux</h1>
+    <p>Silen is an independent rolling-release Linux distribution for x86_64 computers with UEFI. It has its own build system, package repositories and package manager, SPK.</p>
+    <section>
+      <h2>System</h2>
+      <dl>
+        <dt>Kernel</dt><dd>Linux</dd>
+        <dt>Init</dt><dd>systemd</dd>
+        <dt>Audio</dt><dd>PipeWire and WirePlumber</dd>
+        <dt>Network</dt><dd>NetworkManager</dd>
+        <dt>Installer</dt><dd>Qt 6</dd>
+        <dt>Filesystem</dt><dd>ext4</dd>
+      </dl>
+      <p>Each image includes one Wayland desktop. You can try it from a USB drive and install offline.</p>
+      <div class="actions"><a href="downloads.html">[ desktop previews ]</a><a href="spk.html">[ SPK commands ]</a></div>
+    </section>
+    <section>
+      <h2>Development</h2>
+      <p>2.5 is an early release. If you report a bug, include the image name, your hardware and what happened.</p>
+      <div class="actions"><a href="https://github.com/SilenLinux/SilenLinux">[ source ]</a><a href="https://github.com/SilenLinux/SilenLinux/issues">[ report an issue ]</a></div>
+    </section>
+  </article>
+</main>
+</body>
+</html>

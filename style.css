@@ -1,4 +1,111 @@
-:root{color-scheme:dark;--bg:#0c0910;--fg:#e4dced;--accent:#c7a6fa;--muted:#a095af;--line:#382b47}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 'JetBrains Mono',ui-monospace,monospace}#rain{position:fixed;inset:0;width:100%;height:100%;opacity:.16;pointer-events:none;z-index:-1}body{isolation:isolate}main{max-width:1000px;margin:48px auto;background:#100c16f5;border:1px solid var(--line);padding:24px}header,footer,.status{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header{padding-bottom:18px}nav,.actions{display:flex;gap:12px;flex-wrap:wrap}a,button{color:var(--accent);font:inherit;text-decoration:none}button{background:none;border:0;cursor:pointer;padding:0}a:hover,button:hover{text-decoration:underline}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}nav a[aria-current]{background:var(--accent);color:var(--bg)}.brand{font-size:23px;font-weight:bold}.status{background:#21182c;padding:5px 10px;color:var(--muted);font-size:13px}article{padding:24px 8px;min-height:420px}.prompt{color:var(--accent);font-size:14px}.fetch{display:flex;align-items:center;gap:24px;margin:16px 0 30px}.logo{font:12px/1.05 ui-monospace,monospace;white-space:pre;margin:0;overflow:auto;max-width:100%}.info{display:grid;grid-template-columns:max-content 1fr;gap:4px 18px;margin:12px 0}.info dt{color:var(--accent)}.info dd{margin:0}.swatches{display:flex}.swatches i{width:24px;height:13px;background:var(--c)}h1{font-size:32px;line-height:1.2;font-weight:600;margin:22px 0}h2{font-size:17px;font-weight:500;color:var(--accent);margin:18px 0 10px}p{max-width:75ch;color:var(--muted)}section{border-top:1px solid var(--line);margin-top:24px;padding-top:10px}.primary{display:inline-block;background:var(--accent);color:var(--bg);padding:7px 12px}.actions{align-items:center;margin:24px 0}.files{display:grid;gap:6px}.files a{display:flex;gap:20px;flex-wrap:wrap}.files span,.muted{color:var(--muted)}footer{border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:12px}.command{display:flex;align-items:center;gap:12px}.command pre,section>pre{background:#191221;padding:12px;overflow:auto;margin:8px 0}.command pre{flex:1}code{font:inherit}li{margin:8px 0}@media(max-width:700px){main{margin:12px;padding:14px}article{padding:18px 0}.fetch{flex-direction:column;align-items:flex-start}.logo{font-size:clamp(6px,1.8vw,12px)}nav{gap:8px;font-size:13px}.info{gap:4px 10px}h1{font-size:26px}}
-
-/* open terminal layout */
-body{background:#0b0910}main{max-width:none;margin:0;padding:32px clamp(20px,5vw,84px) 48px;background:none;border:0}header{justify-content:flex-start;gap:32px;padding-bottom:22px;border-bottom:1px solid #382b4780}nav{gap:20px}article{padding:32px 0;min-height:0;max-width:1000px}#rain{opacity:.27}.fetch{gap:40px;margin:24px 0 34px}.command pre,section>pre{background:transparent;border:1px solid #382b4780}.primary,nav a[aria-current]{background:transparent;color:var(--accent);border:1px solid #8e6ab8;padding:4px 9px}nav a{padding:5px 10px}p{color:#bcb0ca}section{border-color:#382b4780}@media(max-width:700px){main{margin:0;padding:20px}header{gap:14px}nav{gap:4px}nav a{padding:4px}article{padding:22px 0}.fetch{gap:18px}}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("assets/jetbrains-mono.woff2") format("woff2");
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --bg: #0b0910;
+  --fg: #f5f2fa;
+  --accent: #c7a6fa;
+  --muted: #beb2ce;
+  --line: #392e47;
+}
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  color: var(--fg);
+  background: var(--bg);
+  font: 15px/1.6 "JetBrains Mono", monospace;
+  isolation: isolate;
+}
+#rain { position: fixed; inset: 0; width: 100%; height: 100%; opacity: .24; pointer-events: none; z-index: -1 }
+main { width: min(1120px, 91%); margin: auto; padding-bottom: 48px }
+header, nav, .brand, .actions, .command, .facts, .filters, .swatches { display: flex; align-items: center }
+header { gap: 48px; border-bottom: 1px solid var(--line); padding: 21px 0; flex-wrap: wrap }
+.brand { color: var(--fg); font-size: 21px; gap: 11px }
+.brand img { width: 46px; height: 46px }
+nav, .actions, .command { gap: 12px 24px; flex-wrap: wrap }
+a, button { color: var(--accent); text-decoration: none; font: inherit }
+button { padding: 0; border: 0; cursor: pointer; background: none }
+nav a { color: var(--muted); padding: 4px 0 }
+nav [aria-current] { color: var(--accent); border-bottom: 1px solid }
+nav a:last-child { white-space: nowrap }
+a:hover, button:hover { color: white; text-decoration: underline; text-underline-offset: 4px }
+:focus-visible, .filters input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 3px }
+article { padding-top: 30px }
+.prompt { color: var(--accent); font-size: 14px; margin-bottom: 12px }
+h1,h2 { font-weight: 400; line-height: 1.25; margin: 0 0 12px }
+h1 { font-size: clamp(24px, 3.2vw, 32px) }
+h2 { font-size: 21px }
+p { color: var(--muted); margin: 0 0 16px; max-width: 77ch }
+section { border-top: 1px solid var(--line); padding: 26px 0 12px; margin-top: 16px }
+.primary { display: inline-block; border: 1px solid #9777be; padding: 7px 12px; white-space: nowrap }
+.primary:hover { color: var(--bg); background: var(--accent); text-decoration: none }
+.facts { gap: 42px; margin: 18px 0 30px }
+.facts img { width: min(320px, 42%); height: auto }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 5px 20px; margin: 0 0 16px }
+dt { color: var(--accent) }
+dd { margin: 0 }
+.swatches i { background: var(--c); width: 24px; height: 13px }
+code { font: inherit; overflow-wrap: anywhere }
+.command { margin-bottom: 12px }
+.desktop {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 54px);
+  align-items: center;
+  margin: 0;
+  padding: 30px 0;
+}
+.preview { display: block; cursor: zoom-in; width: 100%; padding: 0; position: relative }
+.preview img { display: block; width: 100%; height: auto; outline: 1px solid var(--line) }
+.preview:hover img { outline-color: var(--accent) }
+.desktop h2 { font-size: 24px }
+.desktop p { font-size: 14px }
+.filters { margin: 0 0 15px; padding: 0; border: 0; flex-wrap: wrap; gap: 4px 16px }
+.filters label { position: relative; cursor: pointer }
+.filters input, .sr-only { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden }
+.filters span { display: block; padding: 5px 0; color: var(--muted); border-bottom: 2px solid transparent }
+.filters :checked + span { color: var(--accent); border-color: currentColor }
+.filters label:hover span { color: white }
+/* Keep the selected download usable even when scripts are blocked. */
+@supports selector(:has(input:checked)) {
+  .desktop [data-variant] { display: none }
+  .filters:has([value="0"]:checked) + div [data-variant="0"],
+  .filters:has([value="1"]:checked) + div [data-variant="1"],
+  .filters:has([value="2"]:checked) + div [data-variant="2"] { display: block }
+}
+[data-copy] { display: none }
+[data-copy].ready { display: inline }
+.build { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center }
+.size { font-size: 14px }
+.hash { margin-top: 12px; font-size: 13px; color: var(--muted); line-height: 1.5 }
+.hash a { margin-right: 1ch }
+.hash code { display: block; user-select: all; color: var(--fg); max-width: 32ch; word-break: break-all }
+dialog { background: var(--bg); border: 1px solid var(--line); padding: 8px; width: min(96vw, 170vh); max-width: 98vw }
+dialog::backdrop { background: #07050bf0 }
+dialog img { display: block; width: 100%; max-height: 82vh; object-fit: contain }
+dialog form { display: flex; align-items: center; justify-content: space-between; padding: 4px 6px 10px }
+@media (max-width: 900px) {
+  header { gap: 14px 28px }
+  nav { gap: 9px 16px }
+  .filters { font-size: 14px; gap: 6px 12px }
+}
+@media (max-width: 760px) {
+  main { width: min(92%, 580px) }
+  body { font-size: 14px }
+  header { display: block; padding: 12px 0 }
+  nav { margin-top: 8px; font-size: 13px; gap: 6px 14px }
+  article { padding-top: 22px }
+  .desktop { grid-template-columns: minmax(0,1fr); gap: 18px; padding: 24px 0 }
+  .filters span { padding: 9px 0 }
+  .facts { gap: 18px }
+  .hash code { max-width: 32ch; font-size: 12px }
+}
+@media (max-width: 520px) {
+  .facts { align-items: start; flex-direction: column }
+  .facts img { width: 65%; align-self: center }
+  nav { gap: 4px 12px }
+  .filters { font-size: 13px; gap: 4px 10px }
+}
